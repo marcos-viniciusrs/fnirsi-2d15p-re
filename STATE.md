@@ -2,7 +2,7 @@
 
 Estado de origem em `checkpoints/00-STATE-inicial.md`. Última rodada no topo. Ver `reports/evidencias.md` para as medidas prévias.
 
-## 32-GIT · Versionamento Git, revisão do README e repositório privado · 2026-12-26 01:56 UTC
+## 32-GIT · Versionamento Git, revisão do README e publicação no GitHub · 2026-12-26 02:20 UTC
 
 Repositório Git inicializado na branch `main` com `.gitignore` dedicado (preservando os 12 originais, fotos 4K em `repositories/frames/`, firmwares, banco SQLite, netlists, RTL, relatórios e projetos KiCad; excluindo `.venv/`, caches/locks do KiCad, binários `vendor/TD/` e clones externos reproduzíveis via `checkpoints/repositories.json`). `README.md` reescrito com panorama arquitetural completo até a R29/Rodada 31, métricas de cobertura, instruções de reprodução e limites abertos.
 
