@@ -1,0 +1,17 @@
+{
+  "luts": 14105,
+  "switches": 169476,
+  "unmatched": 13831,
+  "func": {
+    "AND_lit": 2173,
+    "LUT4": 5355,
+    "INV": 303,
+    "MUX2_lit": 1748,
+    "LUT3": 447,
+    "BUF": 666,
+    "OR_lit": 648,
+    "XOR": 2642,
+    "XNOR": 120,
+    "CONST": 3
+  }
+}

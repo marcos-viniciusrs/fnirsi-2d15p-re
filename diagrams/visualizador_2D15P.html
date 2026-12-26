@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<title>FNIRSI 2D15P — Visualizador Hierárquico Offline (FPGA EG4S20BG256 v0.7)</title>
+<style>
+  body { font-family: system-ui, -apple-system, "DejaVu Sans", sans-serif; margin: 0; background: #f1f5f9; color: #0f172a; }
+  header { background: #0f172a; color: #f8fafc; padding: 16px 24px; }
+  header h1 { margin: 0 0 4px 0; font-size: 20px; }
+  header p { margin: 0; font-size: 13px; color: #cbd5e1; }
+  nav { display: flex; gap: 6px; padding: 10px 24px; background: #1e293b; flex-wrap: wrap; }
+  nav button { background: #334155; color: #f8fafc; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 13px; }
+  nav button.active { background: #007667; }
+  main { padding: 20px 24px; max-width: 1500px; margin: 0 auto; }
+  .panel { display: none; background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+  .panel.active { display: block; }
+  .svg-wrap { overflow-x: auto; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px; background: #f8fafc; }
+  .svg-wrap svg { max-width: 100%; height: auto; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .kpi { background: #f8fafc; border-left: 4px solid #007667; padding: 10px 12px; border-radius: 6px; }
+  .kpi b { font-size: 20px; display: block; color: #007667; }
+  .kpi span { font-size: 12px; color: #475569; }
+  input.filter { padding: 7px 10px; width: 320px; border: 1px solid #cbd5e1; border-radius: 6px; margin-bottom: 10px; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th, td { border-bottom: 1px solid #e2e8f0; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; position: sticky; top: 0; font-weight: 700; }
+  tr:hover { background: #f8fafc; }
+  .badge { display: inline-block; padding: 2px 7px; border-radius: 10px; font-size: 11px; font-weight: 700; color: #fff; }
+  .bg-g { background: #007667; } .bg-b { background: #2058a4; } .bg-o { background: #c2650a; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>FNIRSI 2D15P — Engenharia Reversa Offline da FPGA Anlogic EG4S20BG256 (v0.7)</h1>
+  <p>ID 0x0A014C35 · Firmware V2.7.0.7 · 100% offline · 12.006 FFs · 15.611 LEs · 54 EMB9K · 16 EMB32K · 2 PLLs · 146 IOBs</p>
+</header>
+<nav>
+  <button class="active" onclick="showTab('t1', this)">1. Arquitetura Hierárquica (SVG)</button>
+  <button onclick="showTab('t2', this)">2. Domínios de Clock &amp; PLLs (10)</button>
+  <button onclick="showTab('t3', this)">3. Tabela de Barramentos (20)</button>
+  <button onclick="showTab('t4', this)">4. Registradores SPI (68W + 58R)</button>
+  <button onclick="showTab('t5', this)">5. IOBs &amp; Pinagem BG256 (146)</button>
+  <button onclick="showTab('t6', this)">6. Validação Gate-Level DDS+SPI</button>
+<button onclick="showTab('t7', this)">7. PCB 4K, KiCad &amp; Pendências (11)</button>
+</nav>
+<main><p><a style="color:#0284c7" href="../pcb_analysis/guia26/guia.html">Abrir guia fotográfico de continuidade</a></p>
+  <div id="t1" class="panel active">
+    <div class="kpi-grid">
+      <div class="kpi"><b>12.006</b><span>Flip-Flops roteados (10 domínios)</span></div>
+      <div class="kpi"><b>15.611</b><span>Elementos lógicos (3.540 ripple)</span></div>
+      <div class="kpi"><b>54 + 16</b><span>EMB9K + EMB32K ativos</span></div>
+      <div class="kpi"><b>68W + 58R</b><span>Escritas mapeadas e leituras MCU</span></div>
+      <div class="kpi"><b>53 + 93</b><span>IOBs SDRAM interno + Usuário</span></div>
+      <div class="kpi"><b>0 erro</b><span>Simulação gate-level DDS+SPI v0.7</span></div>
+    </div>
+    <div class="svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060">
+  <defs>
+    <marker id="arrG" orient="auto-start-reverse" markerWidth="8" markerHeight="8" refX="6" refY="4"><path d="M0,0 L8,4 L0,8 Z" fill="#007667"/></marker>
+    <marker id="arrB" orient="auto-start-reverse" markerWidth="8" markerHeight="8" refX="6" refY="4"><path d="M0,0 L8,4 L0,8 Z" fill="#2058a4"/></marker>
+    <marker id="arrO" orient="auto-start-reverse" markerWidth="8" markerHeight="8" refX="6" refY="4"><path d="M0,0 L8,4 L0,8 Z" fill="#c2650a"/></marker>
+    <style>
+      .t-h1 { font: 700 26px "DejaVu Sans", sans-serif; fill: #0f172a; }
+      .t-sub { font: 400 14px "DejaVu Sans", sans-serif; fill: #334155; }
+      .t-sec { font: 700 15px "DejaVu Sans", sans-serif; fill: #0f172a; }
+      .t-box { font: 700 14px "DejaVu Sans", sans-serif; }
+      .t-txt { font: 400 12px "DejaVu Sans", sans-serif; fill: #1e293b; }
+      .t-bus { font: 700 11px "DejaVu Sans", sans-serif; }
+      .t-note { font: 400 11px "DejaVu Sans", sans-serif; fill: #475569; }
+    </style>
+  </defs>
+  <rect width="1440" height="1060" fill="#f8fafc"/>
+
+  <!-- Header & Color Legend -->
+  <text x="32" y="42" class="t-h1">FNIRSI 2D15P — Arquitetura Reconstruída da FPGA Anlogic EG4S20BG256 (v0.7)</text>
+  <text x="32" y="64" class="t-sub">ID 0x0A014C35 · FW V2.7.0.7 · 12.006 FFs · 15.611 LEs · 54 EMB9K · 16 EMB32K · 2 PLLs · 4 Clusters DSP · 146 IOBs (93 user + 53 SDRAM interno)</text>
+
+  <rect x="32" y="78" width="1376" height="34" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <circle cx="54" cy="95" r="6" fill="#007667"/><text x="68" y="99" class="t-txt" fill="#007667" font-weight="700">Verde = Bitstream (verificado)</text>
+  <circle cx="290" cy="95" r="6" fill="#2058a4"/><text x="304" y="99" class="t-txt" fill="#2058a4" font-weight="700">Azul = Datasheet / MCU Thumb</text>
+  <circle cx="535" cy="95" r="6" fill="#c2650a"/><text x="549" y="99" class="t-txt" fill="#c2650a" font-weight="700">Laranja = Inferência</text>
+  <circle cx="725" cy="95" r="6" fill="#64748b"/><text x="739" y="99" class="t-txt" fill="#64748b" font-weight="700">Cinza = Desconhecido</text>
+  <line x1="920" y1="95" x2="965" y2="95" stroke="#475569" stroke-width="2.5" stroke-dasharray="6 4"/><text x="975" y="99" class="t-txt">Tracejado = Hipótese</text>
+
+  <!-- External Components (Left: U4, U5, U3, U2) -->
+  <rect x="32" y="132" width="230" height="118" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2.2"/>
+  <text x="46" y="156" class="t-box" fill="#007667">U5 · ADC Dual-8b CH1 (Bank0)</text>
+  <text x="46" y="176" class="t-txt">LQFP-48 (cand. AD9288/MS9288)</text>
+  <text x="46" y="194" class="t-txt">Port A: 8b + Port B: 8b (Bank 0)</text>
+  <text x="46" y="212" class="t-txt">Interleaving 2x -> 16b / clock</text>
+  <text x="46" y="232" class="t-note">32 IOBs ADC • esferas estimadas</text>
+
+  <rect x="32" y="274" width="230" height="118" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2.2"/>
+  <text x="46" y="298" class="t-box" fill="#007667">U4 · ADC Dual-8b CH2 (Bank3)</text>
+  <text x="46" y="318" class="t-txt">LQFP-48 (cand. AD9288/MS9288)</text>
+  <text x="46" y="336" class="t-txt">Port A: 8b + Port B: 8b (Bank 3)</text>
+  <text x="46" y="354" class="t-txt">Interleaving 2x -> 16b / clock</text>
+  <text x="46" y="374" class="t-note">x40y17..x40y56 (CLK8 ph-shifted)</text>
+
+  <rect x="32" y="424" width="230" height="168" rx="10" fill="#ffffff" stroke="#2058a4" stroke-width="2.2"/>
+  <text x="46" y="448" class="t-box" fill="#2058a4">U3 · MCU SWM341/34S? (LQFP100)</text>
+  <text x="46" y="468" class="t-txt">SWM341/34S? (LQFP100) + W25Q128 + 2xHC595</text>
+  <text x="46" y="486" class="t-txt">SPI0 Modo 3, MSB-first, 8 clk/B</text>
+  <text x="46" y="504" class="t-txt">68 regs W (0x01..0xA3) + 58 R</text>
+  <text x="46" y="522" class="t-txt">Leitura de linha 0x5A (400x16b)</text>
+  <text x="46" y="542" class="t-txt" fill="#2058a4" font-weight="700">0x80000000 • SDRAM lógica</text>
+  <text x="46" y="564" class="t-txt" fill="#c2650a">LCDC RGB565 (17b -> FPGA)</text>
+
+  <rect x="32" y="622" width="230" height="118" rx="10" fill="#ffffff" stroke="#2058a4" stroke-width="2.2"/>
+  <text x="46" y="646" class="t-box" fill="#2058a4">U2 · W9864G6KH-6 (PCB)</text>
+  <text x="46" y="666" class="t-txt">SDRAM externa 64 Mbit (4M x 16)</text>
+  <text x="46" y="684" class="t-txt">Controlador em aberto</text>
+  <text x="46" y="702" class="t-txt">Medir P38 CLK e P19 CS</text>
+  <text x="46" y="722" class="t-note">U1 usa die interno EG_PHY_SDRAM</text>
+
+  <rect x="32" y="770" width="230" height="90" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2.2"/>
+  <text x="46" y="794" class="t-box" fill="#007667">Y1 · 25.000 MHz [4K OK]</text>
+  <text x="46" y="814" class="t-txt">Oscilador ativo + 22Ω -> U1</text>
+  <text x="46" y="832" class="t-txt">Alimenta PLL ED0101 + ED0103</text>
+  <text x="46" y="848" class="t-note">Y2 = 12.000 MHz (MCU U3)</text>
+
+  <!-- FPGA Container (U1 EG4S20BG256) -->
+  <rect x="330" y="126" width="820" height="754" rx="14" fill="#f0fdf9" stroke="#007667" stroke-width="3"/>
+  <text x="350" y="152" class="t-sec" fill="#007667">U1 · Anlogic EG4S20BG256 (FPGA v0.7 · 10 Domínios de Clock · 100% dos 12.006 FFs mapeados)</text>
+
+  <!-- Acquisition + DISRAM FIFOs -->
+  <rect x="352" y="170" width="230" height="196" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2"/>
+  <text x="366" y="192" class="t-box" fill="#007667">Aquisição CH1/CH2 + FIFOs</text>
+  <text x="366" y="212" class="t-txt">CH1A/B: 2x 16x8 MC1_DISRAM</text>
+  <text x="366" y="228" class="t-note">x18y47..x30y46 (CLK0 125 MHz)</text>
+  <text x="366" y="250" class="t-txt">CH2A/B: 2x 16x8 Async DISRAM</text>
+  <text x="366" y="266" class="t-note">x37y53..x37y59 (CLK8 -> CLK0)</text>
+  <text x="366" y="290" class="t-txt" font-weight="700">DSP_C03 (x16y40..57 MULT18)</text>
+  <text x="366" y="308" class="t-txt">Calibração ganho/offset tempo real</text>
+  <text x="366" y="326" class="t-note">Regs SPI 0x76..0x85, 0x9C..0xA3</text>
+  <text x="366" y="348" class="t-note">Clock: CLK0_MAIN_SYS (125 MHz)</text>
+
+  <!-- Trigger, Decimation & Deep BRAM -->
+  <rect x="614" y="170" width="254" height="196" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2"/>
+  <text x="628" y="192" class="t-box" fill="#007667">Trigger, Decimação &amp; BRAM</text>
+  <text x="628" y="212" class="t-txt">CLK0_MAIN_SYS (8.974 FFs)</text>
+  <text x="628" y="232" class="t-txt">• 32x EMB9K (8Kx1 = 8Kx32b)</text>
+  <text x="628" y="250" class="t-txt">• 8x EMB9K (4Kx2 = 4Kx16b)</text>
+  <text x="628" y="268" class="t-txt">• 2x EMB9K HW FIFO</text>
+  <text x="628" y="286" class="t-txt">• 16x EMB32K (512 Kbit = 64 KB)</text>
+  <text x="628" y="308" class="t-txt">CLK3 · 0x05 nível · 02[5:4] borda</text>
+  <text x="628" y="328" class="t-txt">CLK0 · CE /1 a /1.000.000</text>
+  <text x="628" y="348" class="t-note">268 cadeias de carry em CLK0</text>
+
+  <!-- Internal SDRAM Controller -->
+  <rect x="896" y="170" width="234" height="196" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2"/>
+  <text x="910" y="192" class="t-box" fill="#007667">Controlador SDRAM Interno</text>
+  <text x="910" y="212" class="t-txt">Alvo: EG_PHY_SDRAM_2M_32</text>
+  <text x="910" y="230" class="t-txt">• DQ[31:0] (OE=x23y61.Q6)</text>
+  <text x="910" y="248" class="t-txt">• Addr/BA/RAS/CAS/WE (20b)</text>
+  <text x="910" y="266" class="t-txt">• CLK = x40y40.CLKL_9_16_27</text>
+  <text x="910" y="288" class="t-txt">CLK3_SDRAM_RD (443 FFs):</text>
+  <text x="910" y="306" class="t-txt">2x 128x18 CDC EMB9K + ptrs 21b</text>
+  <text x="910" y="326" class="t-note">Lidos 0x8C..93 -> Escritos 0x94..9A</text>
+  <text x="910" y="348" class="t-note">2^21 = 2.097.152 palavras x 32b</text>
+
+  <!-- SPI Slave & Register Bank -->
+  <rect x="352" y="402" width="230" height="200" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2.5"/>
+  <text x="366" y="424" class="t-box" fill="#007667">SPI0 Slave &amp; Regs [SIM OK]</text>
+  <text x="366" y="444" class="t-txt">CLK7_SPI_SCLK (79 FFs, 11 fall)</text>
+  <text x="366" y="462" class="t-txt">CLK2_SPI_STROBE (492 FFs)</text>
+  <text x="366" y="482" class="t-txt">• RX Shift 8b -> Bus x2y16..x5y59</text>
+  <text x="366" y="500" class="t-txt">• 68 Regs Escrita (459 FFs)</text>
+  <text x="366" y="518" class="t-txt">• Mux Leitura TX: 58 cmds MCU</text>
+  <text x="366" y="538" class="t-txt">MOSI=C7 · CS_N=B6 · MISO=D5</text>
+  <text x="366" y="560" class="t-note">Simulado gate-level: 0x866D OK</text>
+  <text x="366" y="578" class="t-note">0x5A/5B lê 1 EMB9K (512x16b)</text>
+
+  <!-- Measurement Counters -->
+  <rect x="614" y="402" width="254" height="128" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2"/>
+  <text x="628" y="424" class="t-box" fill="#007667">Medidas / Frequencímetro</text>
+  <text x="628" y="444" class="t-txt">CLK4_MEAS_CNT (354 FFs)</text>
+  <text x="628" y="462" class="t-txt">4x Contadores carry 32 bits</text>
+  <text x="628" y="480" class="t-note">(L160, L177, L211, L225)</text>
+  <text x="628" y="500" class="t-txt">CH1: SPI 0x28..0x2B (32b)</text>
+  <text x="628" y="518" class="t-txt">CH2: SPI 0x35..0x38 (32b)</text>
+
+  <!-- Display Overlay Engine -->
+  <rect x="896" y="402" width="234" height="200" rx="10" fill="#ffffff" stroke="#c2650a" stroke-width="2.2"/>
+  <text x="910" y="424" class="t-box" fill="#c2650a">Display / Overlay Fosforesc.</text>
+  <text x="910" y="444" class="t-txt">CLK1_DISPLAY_IO (1.352 FFs)</text>
+  <text x="910" y="462" class="t-txt">• 17 entradas -> delay 4 estágios</text>
+  <text x="910" y="480" class="t-txt">• 6 EMB9K (linha/persistência)</text>
+  <text x="910" y="498" class="t-txt">• DSP_C00/C01 (x16y00..33)</text>
+  <text x="910" y="516" class="t-txt">• 26 saídas registradas (B3/B2)</text>
+  <text x="910" y="538" class="t-txt" fill="#007667">• 1 EMB9K -> SPI 0x5A (400x16b)</text>
+  <text x="910" y="560" class="t-txt">Stats CH1/CH2: 0x2E..34 / 3B..41</text>
+  <text x="910" y="582" class="t-note">Mapeamento exato RGB inferido</text>
+
+  <!-- DDS Generator -->
+  <rect x="352" y="634" width="516" height="224" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2.5"/>
+  <text x="366" y="658" class="t-box" fill="#007667">Gerador DDS [BITSTREAM + SIMULAÇÃO GATE-LEVEL 100% ZERO-ERRO]</text>
+  <text x="366" y="678" class="t-txt">Domínio: CLK5_DDS (M_0_17_24 / L_7_16_18 · 152 FFs · 62,5 MHz = 5/2 × 25 MHz de PLL ED0101 ch2)</text>
+
+  <rect x="366" y="694" width="112" height="74" rx="6" fill="#ecfdf5" stroke="#007667"/>
+  <text x="374" y="714" class="t-bus" fill="#007667">Acum. Fase 31b</text>
+  <text x="374" y="730" class="t-note">x5y11..x5y14</text>
+  <text x="374" y="746" class="t-note">+FTW (0x10..13)</text>
+  <text x="374" y="760" class="t-note">phase[30:21]</text>
+
+  <rect x="498" y="694" width="114" height="74" rx="6" fill="#ecfdf5" stroke="#007667"/>
+  <text x="506" y="714" class="t-bus" fill="#007667">ROM Seno 1024x9</text>
+  <text x="506" y="730" class="t-note">x8y27.EMB3</text>
+  <text x="506" y="746" class="t-note">ED 0x002B</text>
+  <text x="506" y="760" class="t-note">DOA[7:0] 0..254</text>
+
+  <rect x="632" y="694" width="102" height="74" rx="6" fill="#ecfdf5" stroke="#007667"/>
+  <text x="640" y="714" class="t-bus" fill="#007667">Shaper / Mux</text>
+  <text x="640" y="730" class="t-note">x2..4y14..21</text>
+  <text x="640" y="746" class="t-note">Duty 0x14</text>
+  <text x="640" y="760" class="t-note">Wave 0x16</text>
+
+  <rect x="752" y="694" width="104" height="74" rx="6" fill="#ecfdf5" stroke="#007667"/>
+  <text x="760" y="714" class="t-bus" fill="#007667">DSP MULT18</text>
+  <text x="760" y="730" class="t-note">x16y13..15</text>
+  <text x="760" y="746" class="t-note">Wave × Amp</text>
+  <text x="760" y="760" class="t-note">Reg 0x15 -> P[15:8]</text>
+
+  <line x1="478" y1="731" x2="496" y2="731" stroke="#007667" stroke-width="2" marker-end="url(#arrG)"/>
+  <line x1="612" y1="731" x2="630" y2="731" stroke="#007667" stroke-width="2" marker-end="url(#arrG)"/>
+  <line x1="734" y1="731" x2="750" y2="731" stroke="#007667" stroke-width="2" marker-end="url(#arrG)"/>
+
+  <text x="366" y="794" class="t-txt">Validação: FTW 1000 Hz = 0x0000866D (f = FTW × 62,5 MHz / 2³¹ -> Δ 0,15% vs MCU) · 64 amostras max_err = 0</text>
+  <text x="366" y="814" class="t-txt">Saída 8 FFs -> Bank 0 (x22y0, x23y0, x21y0, x2y0) = Esferas A14, B14, B15, B16, C15, C16, F16, E16</text>
+  <text x="366" y="838" class="t-note">Simulado via Python gate-level (v0.7 bruto) e compilado/simulado via Icarus Verilog (iverilog).</text>
+
+  <!-- PLLs Box -->
+  <rect x="896" y="634" width="234" height="224" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2"/>
+  <text x="910" y="658" class="t-box" fill="#007667">PLLs (ED0101 &amp; ED0103)</text>
+  <text x="910" y="680" class="t-txt" font-weight="700">ED0101 (4 canais ativos):</text>
+  <text x="910" y="698" class="t-txt">• ch0: 4× (100 MHz @25M)</text>
+  <text x="910" y="716" class="t-txt">• ch1: 2/5× (10 MHz)</text>
+  <text x="910" y="734" class="t-txt" fill="#007667" font-weight="700">• ch2: 5/2× (62,5 MHz -> DDS)</text>
+  <text x="910" y="752" class="t-txt">• ch3: 1/5× (5 MHz)</text>
+  <text x="910" y="776" class="t-txt" font-weight="700">ED0103 (5 canais ativos):</text>
+  <text x="910" y="794" class="t-txt">• ch0: 1× (25M) · ch4: 1/5× (5M)</text>
+  <text x="910" y="812" class="t-txt">• ch1/2: 5× (125M, fase 3/4)</text>
+  <text x="910" y="830" class="t-txt">• ch3: 10× (250 MHz)</text>
+  <text x="910" y="848" class="t-note">Razões 100% validadas em 9 HDL</text>
+
+  <!-- Right-side External / Stacked Targets -->
+  <rect x="1196" y="170" width="212" height="196" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2.2"/>
+  <text x="1210" y="194" class="t-box" fill="#007667">Die Interno SDRAM</text>
+  <text x="1210" y="214" class="t-txt">EG_PHY_SDRAM_2M_32</text>
+  <text x="1210" y="232" class="t-txt">Empilhado no BG256</text>
+  <text x="1210" y="254" class="t-txt">64 Mbit = 2M × 32 bits</text>
+  <text x="1210" y="274" class="t-txt">53 ligações internas x=0/40</text>
+  <text x="1210" y="294" class="t-note">Confirmado por OE x23y61.Q6</text>
+  <text x="1210" y="312" class="t-note">e 32 pinos DQ bidirecionais</text>
+  <text x="1210" y="330" class="t-note">idênticos a m1a_top ref.</text>
+
+  <rect x="1196" y="410" width="212" height="160" rx="10" fill="#ffffff" stroke="#c2650a" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1210" y="434" class="t-box" fill="#c2650a">Display TFT 40P (J_TFT_40P)</text>
+  <text x="1210" y="454" class="t-txt">26 saídas de CLK1_DISPLAY_IO</text>
+  <text x="1210" y="472" class="t-txt">Bank 3 (x=40) + Bank 2 (y=71)</text>
+  <text x="1210" y="494" class="t-txt">Overlay de forma de onda</text>
+  <text x="1210" y="512" class="t-txt">+ persistência em hardware</text>
+  <text x="1210" y="534" class="t-note">FPC 40P 0.5mm confirmado 4K</text>
+
+  <rect x="1196" y="654" width="212" height="160" rx="10" fill="#ffffff" stroke="#007667" stroke-width="2.2"/>
+  <text x="1210" y="678" class="t-box" fill="#007667">DAC Paralelo 8 bits</text>
+  <text x="1210" y="698" class="t-txt">Rede SMD Z128..Z159 (R-2R)</text>
+  <text x="1210" y="718" class="t-txt">Esferas A14,B14,B15,B16,</text>
+  <text x="1210" y="736" class="t-txt">C15,C16,F16,E16 (Bank 0)</text>
+  <text x="1210" y="758" class="t-txt">Buffer SGM8091 -> BNC J107</text>
+  <text x="1210" y="780" class="t-note">Taxa: 62,5 MSPS (8b úteis)</text>
+
+  <!-- Main Interconnect Buses -->
+  <line x1="262" y1="195" x2="350" y2="195" stroke="#007667" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="270" y="187" class="t-bus" fill="#007667">16b (2×8b)</text>
+
+  <line x1="262" y1="325" x2="350" y2="275" stroke="#007667" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="266" y="318" class="t-bus" fill="#007667">16b (2×8b)</text>
+
+  <line x1="262" y1="485" x2="350" y2="485" stroke="#007667" stroke-width="2.5" marker-start="url(#arrG)" marker-end="url(#arrG)"/>
+  <text x="272" y="476" class="t-bus" fill="#007667">SPI0 4b</text>
+
+  <line x1="147" y1="592" x2="147" y2="620" stroke="#2058a4" stroke-width="2.5" marker-start="url(#arrB)" marker-end="url(#arrB)"/>
+  <text x="155" y="611" class="t-bus" fill="#2058a4">16b DQ+12b A</text>
+
+  <path d="M262,560 L306,560 L306,616 L880,616 L880,550 L894,550" fill="none" stroke="#c2650a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
+  <text x="580" y="612" class="t-bus" fill="#c2650a">17b RGB565+Sync (inferido)</text>
+
+  <line x1="582" y1="265" x2="612" y2="265" stroke="#007667" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="868" y1="265" x2="894" y2="265" stroke="#007667" stroke-width="2.5" marker-start="url(#arrG)" marker-end="url(#arrG)"/>
+
+  <line x1="1130" y1="265" x2="1194" y2="265" stroke="#007667" stroke-width="2.8" marker-start="url(#arrG)" marker-end="url(#arrG)"/>
+  <text x="1136" y="255" class="t-bus" fill="#007667">32b DQ+21</text>
+
+  <line x1="1130" y1="490" x2="1194" y2="490" stroke="#c2650a" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
+  <text x="1138" y="480" class="t-bus" fill="#c2650a">26b OUT</text>
+
+  <path d="M868,735 L1194,735" fill="none" stroke="#007667" stroke-width="2.8" marker-end="url(#arrG)"/>
+  <text x="1138" y="726" class="t-bus" fill="#007667">8b DAC</text>
+
+  <!-- Internal control arrows -->
+  <line x1="467" y1="602" x2="467" y2="632" stroke="#007667" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="474" y="622" class="t-note">0x10..16</text>
+
+  <line x1="582" y1="465" x2="612" y2="465" stroke="#007667" stroke-width="2" marker-start="url(#arrG)"/>
+  <line x1="740" y1="366" x2="740" y2="400" stroke="#007667" stroke-width="2" marker-end="url(#arrG)"/>
+
+  <!-- Footer -->
+  <rect x="32" y="902" width="1376" height="132" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="50" y="928" class="t-sec">Resumo de Domínios de Clock (100% dos 12.006 FFs) &amp; Cobertura</text>
+  <text x="50" y="950" class="t-txt">CLK0_MAIN_SYS (M_13_17_26/L_8_16_22): 8.974 FFs, 52 EMB9K, 16 EMB32K, 268 carry · CLK1_DISPLAY_IO (M_3_17_21/L_15_16_28): 1.352 FFs, 6 EMB9K, 43 IOBs</text>
+  <text x="50" y="970" class="t-txt">CLK2_SPI_STROBE (M_0_6_24_29/L_5_7_18): 492 FFs (68 regs W) · CLK3_SDRAM_RD (M_0_4_24/L_7_10_18): 443 FFs (ptrs 21b) · CLK4_MEAS_CNT: 354 FFs (4×32b)</text>
+  <text x="50" y="990" class="t-txt">CLK5_DDS (M_0_17_24/L_7_16_18): 152 FFs (62,5 MHz) · CLK6_AUX: 93 FFs · CLK7_SPI_SCLK: 79 FFs (11 fall) · CLK8_SDRAM_CH2: 43 FFs · CLK9_SLOW: 24 FFs</text>
+  <text x="50" y="1016" class="t-note">Entregáveis sincronizados: database/fnirsi_2d15p.sqlite · netlists/fnirsi_2d15p_v07.yosys.json · verilog/fnirsi_2d15p_v07_top.v · diagrams/visualizador_2D15P.html</text>
+</svg></div>
+  </div>
+
+  <div id="t2" class="panel">
+    <h2>10 Domínios de Clock Pareados (M + L = 12.006 FFs = 100%)</h2>
+    <table><thead><tr><th>domain</th><th>m_sig</th><th>l_sig</th><th>m_ffs</th><th>l_ffs</th><th>total_ffs</th><th>falling_ffs</th><th>carry_chains</th><th>emb9_sites</th><th>source_hypothesis</th><th>role</th></tr></thead><tbody><tr><td>CLK0_MAIN_SYS</td><td>M_13_17_26</td><td>L_8_16_22</td><td>4390</td><td>4584</td><td>8974</td><td>0</td><td>268</td><td>52</td><td>PLL ED0103 ch1 (5x = 125 MHz @ 25 MHz ref)</td><td>Main acquisition, CH1 FIFO, SDRAM controller, trigger, DSP, EMB9K/32K</td></tr><tr><td>CLK1_DISPLAY_IO</td><td>M_3_17_21</td><td>L_15_16_28</td><td>720</td><td>632</td><td>1352</td><td>0</td><td>19</td><td>6</td><td>PLL ED0101 ch0/ch1/ch2 or external pixel clk</td><td>17-in / 26-out subsystem (LCD/video overlay or front-end), 6 EMB9K, x16 DSPs</td></tr><tr><td>CLK2_SPI_STROBE</td><td>M_0_6_24_29</td><td>L_5_7_18</td><td>250</td><td>242</td><td>492</td><td>0</td><td>4</td><td>0</td><td>Internal SPI byte-complete strobe clock</td><td>All 68 SPI write registers (0x01..0xA3)</td></tr><tr><td>CLK3_SDRAM_RD</td><td>M_0_4_24</td><td>L_7_10_18</td><td>190</td><td>253</td><td>443</td><td>7</td><td>6</td><td>2</td><td>PLL output (candidate ED0101 ch0 100 MHz)</td><td>21-bit address counters (2M depth) &amp; 2 EMB9K</td></tr><tr><td>CLK4_MEAS_CNT</td><td>M_2_4_25</td><td>L_1_10_19</td><td>168</td><td>186</td><td>354</td><td>0</td><td>7</td><td>0</td><td>PLL output (candidate ED0103 ch0 25 MHz or ED0101 ch1)</td><td>Four 32-bit measurement/frequency counters</td></tr><tr><td>CLK5_DDS</td><td>M_0_17_24</td><td>L_7_16_18</td><td>59</td><td>93</td><td>152</td><td>0</td><td>1</td><td>1</td><td>PLL ED0101 ch2 (5/2x = 62.5 MHz @ 25 MHz ref)</td><td>31-bit DDS phase accumulator, sine ROM x8y27.EMB3, DSP x16y13..15, 8-bit DAC</td></tr><tr><td>CLK6_AUX_IO</td><td>M_3_4_21</td><td>L_10_15_28</td><td>62</td><td>31</td><td>93</td><td>0</td><td>5</td><td>0</td><td>External/PLL clk (output on x0y69.B4)</td><td>Auxiliary timing / trigger / 26-bit counter (x0y68.F0 in)</td></tr><tr><td>CLK7_SPI_SCLK</td><td>M_4_13_26</td><td>L_8_10_22</td><td>39</td><td>40</td><td>79</td><td>11</td><td>2</td><td>1</td><td>MCU SPI0 SCLK (mode 3, MSB-first)</td><td>SPI RX shift reg, cmd latch, bit counter, 11 falling-edge TX FFs -&gt; MISO</td></tr><tr><td>CLK8_SDRAM_CH2</td><td>M_14_17_20</td><td>L_9_16_27</td><td>23</td><td>20</td><td>43</td><td>0</td><td>2</td><td>0</td><td>PLL ED0103 ch2 (5x = 125 MHz phase-shifted)</td><td>Internal SDRAM CLK (x40y40.CLKL_9_16_27) &amp; CH2 ADC DISRAM FIFO write clock</td></tr><tr><td>CLK9_SLOW_AUX</td><td>M_4_14_20</td><td>L_9_10_27</td><td>12</td><td>12</td><td>24</td><td>0</td><td>1</td><td>0</td><td>PLL ch3/ch4 (1/5x = 5 MHz)</td><td>24-bit slow timer / refresh / auxiliary counter</td></tr></tbody></table>
+  </div>
+
+  <div id="t3" class="panel">
+    <h2>Barramentos Reconstruídos</h2>
+    <input class="filter" placeholder="Filtrar barramentos..." oninput="filterTable(this)"/>
+    <table><thead><tr><th>bus</th><th>width</th><th>direction</th><th>src</th><th>dst</th><th>clock</th><th>evidence</th><th>confidence</th><th>notes</th></tr></thead><tbody><tr><td>MCU_SPI0</td><td>4 (1+1+1+1)</td><td>IN/OUT</td><td>U3 SWM341 SPI0</td><td>U1 Bank0 (C7/B6/D5 + SCLK)</td><td>CLK7_SPI_SCLK + CLK2_SPI_STROBE</td><td>bitstream+MCU</td><td>alta</td><td>SPI Mode 3 MSB-first; 68 write regs + decoded read mux; CS_N=x31y0.Q1, MOSI=x29y0.Q1, MISO=x36y0.A0</td></tr><tr><td>SPI_RX_BYTE</td><td>8</td><td>INTERNAL</td><td>SPI RX shift reg (x22y6..x15y49)</td><td>68 SPI write register banks (459 FFs)</td><td>CLK2_SPI_STROBE (M_0_6_24_29/L_5_7_18)</td><td>bitstream</td><td>alta</td><td>SHIFT_Q direct and buffered paths</td></tr><tr><td>DDS_FTW</td><td>31</td><td>INTERNAL</td><td>SPI regs 0x10..0x13</td><td>Phase accum x5y11.LE4..x5y14.LE7</td><td>CLK5_DDS (62.5 MHz)</td><td>bitstream+MCU</td><td>alta</td><td>31-bit phase increment; f_out = FTW * 62.5 MHz / 2^31 matches MCU formula to 0.15%</td></tr><tr><td>DDS_ROM_ADDR</td><td>10</td><td>INTERNAL</td><td>Phase accum [30:21] (1-cycle pipe)</td><td>x8y27.EMB3 ADDRA[12:3]</td><td>CLK5_DDS (62.5 MHz)</td><td>bitstream</td><td>alta</td><td>1024-entry sine ROM ED 0x002B</td></tr><tr><td>DDS_ROM_DATA</td><td>8 (of 9)</td><td>INTERNAL</td><td>x8y27.EMB3 DOA[7:0]</td><td>Waveform shaper -&gt; DSP x16y13..14 Port A</td><td>CLK5_DDS (62.5 MHz)</td><td>bitstream</td><td>alta</td><td>Multiplied by 8-bit amplitude reg 0x15 in MULT18 DSP</td></tr><tr><td>DDS_DAC_OUT</td><td>8</td><td>OUT</td><td>DSP x16y14..15 P[15:8] -&gt; 8 FFs</td><td>U1 Bank0 (A14,B14,B15,B16,C15,C16,E16,F16)</td><td>CLK5_DDS (62.5 MHz)</td><td>bitstream+datasheet</td><td>alta</td><td>8-bit parallel DAC output next to SMD resistor matrix Z128..Z159</td></tr><tr><td>ADC_CH1A_DATA</td><td>8</td><td>IN</td><td>U5? Dual-8b ADC Port A (Bank0 y=0)</td><td>DISRAM FIFO x18y47 + x17y48 (16x8)</td><td>CLK0_MAIN_SYS (125 MHz)</td><td>bitstream</td><td>grupo lógico / CI candidato</td><td>8 parallel inputs -&gt; MC1_DISRAM 16x8 FIFO</td></tr><tr><td>ADC_CH1B_DATA</td><td>8</td><td>IN</td><td>U5? Dual-8b ADC Port B (Bank0 y=0)</td><td>DISRAM FIFO x29y45 + x30y46 (16x8)</td><td>CLK0_MAIN_SYS (125 MHz)</td><td>bitstream</td><td>grupo lógico / CI candidato</td><td>8 parallel inputs -&gt; MC1_DISRAM 16x8 FIFO (2x interleaved CH1 = 16b/clk)</td></tr><tr><td>ADC_CH2A_DATA</td><td>8</td><td>IN</td><td>U4? Dual-8b ADC Port A (Bank3 x=40)</td><td>DISRAM FIFO x37y53 + x37y54 (16x8)</td><td>CLK8_SDRAM_CH2 (125 MHz ph) -&gt; CLK0_MAIN_SYS</td><td>bitstream</td><td>grupo lógico / CI candidato</td><td>8 parallel inputs -&gt; MC1_DISRAM 16x8 async CDC FIFO</td></tr><tr><td>ADC_CH2B_DATA</td><td>8</td><td>IN</td><td>U4? Dual-8b ADC Port B (Bank3 x=40)</td><td>DISRAM FIFO x36y58 + x37y59 (16x8)</td><td>CLK8_SDRAM_CH2 (125 MHz ph) -&gt; CLK0_MAIN_SYS</td><td>bitstream</td><td>grupo lógico / CI candidato</td><td>8 parallel inputs -&gt; MC1_DISRAM 16x8 async CDC FIFO (2x interleaved CH2 = 16b/clk)</td></tr><tr><td>CAL_DSP_BUS</td><td>16+16 (multi-ch)</td><td>INTERNAL</td><td>ADC FIFOs + SPI cal regs 0x76..0x85, 0x9C..0xA3</td><td>DSP_C03 (x16y40..57 MULT18)</td><td>CLK0_MAIN_SYS (125 MHz)</td><td>bitstream</td><td>alta</td><td>Real-time vertical gain/offset calibration multipliers</td></tr><tr><td>INT_SDRAM_DQ</td><td>32</td><td>INOUT</td><td>U1 SDRAM Controller (x=0/x=40 OE=x23y61.Q6)</td><td>EG_PHY_SDRAM_2M_32 (stacked die)</td><td>CLK0_MAIN_SYS / CLK8_SDRAM_CH2 (125 MHz)</td><td>bitstream+datasheet</td><td>alta</td><td>32-bit internal 64-Mbit (2M x 32) SDRAM data bus</td></tr><tr><td>INT_SDRAM_ADDR_CTRL</td><td>20+1 CLK</td><td>OUT</td><td>U1 SDRAM Controller (SR=x23y62.Q4)</td><td>EG_PHY_SDRAM_2M_32 (stacked die)</td><td>CLK8_SDRAM_CH2 (x40y40.CLKL_9_16_27)</td><td>bitstream+datasheet</td><td>alta</td><td>ADDR[10:0], BA[1:0], RAS/CAS/WE/CS/CKE/DQM + dedicated phase-shifted CLK</td></tr><tr><td>SDRAM_RD_PTRS</td><td>21 x 2</td><td>INTERNAL</td><td>SPI regs 0x94..0x96 (21b), 0x98..0x9A (21b)</td><td>CLK3_SDRAM_RD 21-bit counters (2M depth)</td><td>CLK3_SDRAM_RD (M_0_4_24/L_7_10_18)</td><td>bitstream+MCU</td><td>alta</td><td>Modular ring-buffer read pointers matching 2^21 = 2M words of internal SDRAM</td></tr><tr><td>DEEP_BRAM_BANK</td><td>32 (8Kx32) + 16 (4Kx16)</td><td>INTERNAL</td><td>Capture/Decimation/Trigger</td><td>32 EMB9K (8Kx1) + 8 EMB9K (4Kx2) + 16 EMB32K</td><td>CLK0_MAIN_SYS (125 MHz)</td><td>bitstream</td><td>alta</td><td>On-chip waveform capture, decimation, pre/post trigger, and persistence buffers</td></tr><tr><td>DISPLAY_RGB_IN</td><td>17 (16+1)</td><td>IN</td><td>U3 MCU LCDC (inferred: Bank1 x=0 + Bank0 x5/7/9)</td><td>CLK1_DISPLAY_IO 4-stage pipeline + overlay</td><td>CLK1_DISPLAY_IO (M_3_17_21/L_15_16_28)</td><td>bitstream+inference</td><td>media</td><td>17 inputs into 4-stage FF delay line + DSP_C00/C01 blending; feeds TFT &amp; SPI 0x5A/5B line buf</td></tr><tr><td>DISPLAY_RGB_OUT</td><td>26</td><td>OUT</td><td>CLK1_DISPLAY_IO (x17..19y2..5 + 6 EMB9K)</td><td>U1 Bank3 x=40 + Bank2 y=71 -&gt; TFT LCD</td><td>CLK1_DISPLAY_IO (M_3_17_21/L_15_16_28)</td><td>bitstream+inference</td><td>media</td><td>26 registered outputs on Bank3/Bank2; 512x16 EMB9K taps line buffer to SPI M_4_13_26</td></tr><tr><td>SPI_LINE_READOUT</td><td>8 (512x16-&gt;1024x8)</td><td>INTERNAL</td><td>1 EMB9K (CLKA=M_3_17_21, CLKB=M_4_13_26)</td><td>SPI TX mux (cmd 0x5A/0x5B)</td><td>CLK1_DISPLAY_IO -&gt; CLK7_SPI_SCLK</td><td>bitstream+MCU</td><td>alta</td><td>400 words x 16-bit scanline readout observed in MCU emulation</td></tr><tr><td>MEAS_COUNTERS</td><td>32 x 4</td><td>INTERNAL</td><td>Trigger/edge detectors</td><td>4 x 32-bit carry chains (L160,L177,L211,L225)</td><td>CLK4_MEAS_CNT (M_2_4_25/L_1_10_19)</td><td>bitstream</td><td>alta</td><td>Hardware frequency/period/duty measurement counters feeding SPI read block</td></tr><tr><td>EXT_SDRAM_U2_MCU</td><td>16 DQ + 12 A + 2 BA + ctrl</td><td>?</td><td>?</td><td>U2 W9864G6KH-6 (64 Mbit 4Mx16)</td><td>?</td><td>Synwit 1.35 §5.8</td><td>aberta</td><td>Controlador de U2 ainda desconhecido</td></tr></tbody></table>
+  </div>
+
+  <div id="t4" class="panel">
+    <h2>Registradores SPI de Escrita (68 endereços, 459 FFs no domínio CLK2_SPI_STROBE)</h2>
+    <input class="filter" placeholder="Filtrar escrita (ex: 0x10, calibração)..." oninput="filterTable(this)"/>
+    <table><thead><tr><th>addr</th><th>width</th><th>bits</th><th>mode</th><th>ce_or_sel</th><th>x_mean</th><th>y_mean</th><th>sink_count</th><th>mcu_meaning</th></tr></thead><tbody><tr><td>0x01</td><td>5</td><td>0,1,2,3,4</td><td>LUT_MUX</td><td>x19y31.F0;x19y31.F1;x19y31.F2;x23y34.F0;x23y34.F1</td><td>20.6</td><td>32.2</td><td>42</td><td>Base de tempo e opção S+0</td></tr><tr><td>0x02</td><td>6</td><td>2,3,4,5,6,7</td><td>LUT_MUX</td><td>x15y48.F2;x28y53.F2;x30y49.F4;x30y49.F6;x9y52.F2;x9y52.F3</td><td>20.2</td><td>50.5</td><td>38</td><td>Controle composto, campos S+2..4 e S+3C2</td></tr><tr><td>0x03</td><td>6</td><td>0,1,2,5,6,7</td><td>LUT_MUX</td><td>x14y12.F0;x17y12.F6;x17y12.F7;x19y11.F6;x19y11.F7;x19y13.F2</td><td>17.5</td><td>11.8</td><td>31</td><td>Controle composto, campos S+5..9</td></tr><tr><td>0x04</td><td>4</td><td>0,1,6,7</td><td>LUT_MUX</td><td>x2y50.F4;x2y50.F5;x3y51.F4;x3y51.F5</td><td>2.5</td><td>50.5</td><td>9</td><td>Controle composto, campos S+A..D</td></tr><tr><td>0x05</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x6y51.F4</td><td>4.5</td><td>54.2</td><td>11</td><td>Nível de trigger ou posição em S+18, com alternativa S+42A</td></tr><tr><td>0x08</td><td>7</td><td>1,2,3,4,5,6,7</td><td>LUT_MUX</td><td>x1y12.F6;x1y12.F7;x3y12.F6;x3y12.F7;x4y11.F0;x4y11.F1;x4y13.F2</td><td>2.9</td><td>11.9</td><td>24</td><td>Controle composto S+28..2B</td></tr><tr><td>0x09</td><td>5</td><td>2,3,4,5,6</td><td>LUT_MUX</td><td>x18y46.F2;x5y30.F2;x7y53.F6;x9y15.F0;x9y15.F1</td><td>9.6</td><td>31.8</td><td>9</td><td>Estado, opções e forma de atualização</td></tr><tr><td>0x0A</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x6y29.F4</td><td>5.5</td><td>10.0</td><td>18</td><td>Parâmetro S+47</td></tr><tr><td>0x0B</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x13y30.F6</td><td>26.5</td><td>11.2</td><td>4</td><td>Escala de S+48</td></tr><tr><td>0x0E</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x6y30.F6</td><td>6.2</td><td>14.2</td><td>11</td><td>Posição provável de um traço, S+45</td></tr><tr><td>0x0F</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x6y30.F5</td><td>8.0</td><td>16.5</td><td>11</td><td>Posição provável do outro traço, S+46</td></tr><tr><td>0x10</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x5y31.F5</td><td>3.8</td><td>11.5</td><td>2</td><td>Palavra de sintonia do gerador calculada em S+454</td></tr><tr><td>0x11</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x5y31.F4</td><td>4.0</td><td>12.5</td><td>2</td><td>Palavra de sintonia do gerador calculada em S+454</td></tr><tr><td>0x12</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x6y27.F2</td><td>3.8</td><td>13.5</td><td>2</td><td>Palavra de sintonia do gerador calculada em S+454</td></tr><tr><td>0x13</td><td>7</td><td>0,1,2,3,4,5,6</td><td>LUT_MUX</td><td>x3y14.F0;x3y19.F4;x3y19.F5;x4y14.F2;x4y14.F3;x4y17.F4;x4y17.F5</td><td>3.6</td><td>16.3</td><td>5</td><td>Palavra de sintonia do gerador calculada em S+454</td></tr><tr><td>0x14</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x5y31.F0</td><td>3.8</td><td>17.5</td><td>4</td><td>Ciclo ativo do gerador, S+458</td></tr><tr><td>0x15</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x10y30.F0</td><td>12.4</td><td>15.9</td><td>5</td><td>Amplitude do gerador, S+459</td></tr><tr><td>0x16</td><td>5</td><td>0,1,2,3,7</td><td>LUT_MUX</td><td>x3y13.F6;x4y12.F4;x4y12.F5;x4y13.F3;x4y14.F6</td><td>3.8</td><td>12.8</td><td>8</td><td>Ativação e forma de onda do gerador</td></tr><tr><td>0x1A</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x26y55.F7</td><td>26.2</td><td>53.2</td><td>8</td><td>Posição temporal com sinal e escala da base de tempo</td></tr><tr><td>0x1B</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x23y53.F7</td><td>25.8</td><td>54.8</td><td>6</td><td>Posição temporal com sinal e escala da base de tempo</td></tr><tr><td>0x1C</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x26y53.F5</td><td>26.8</td><td>59.2</td><td>7</td><td>Posição temporal com sinal e escala da base de tempo</td></tr><tr><td>0x1D</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x25y54.F4</td><td>27.2</td><td>60.8</td><td>7</td><td>Posição temporal com sinal e escala da base de tempo</td></tr><tr><td>0x1E</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x4y31.F4</td><td>2.5</td><td>29.0</td><td>5</td><td>Parâmetro S+2C4</td></tr><tr><td>0x1F</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x4y50.F5</td><td>3.2</td><td>53.0</td><td>5</td><td>Parâmetro S+2C5</td></tr><tr><td>0x20</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x3y49.F2</td><td>2.1</td><td>61.9</td><td>5</td><td>Parâmetro S+2C6</td></tr><tr><td>0x21</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x11y54.F0</td><td>8.1</td><td>62.2</td><td>5</td><td>Parâmetro S+2C7</td></tr><tr><td>0x22</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x5y30.F6</td><td>2.2</td><td>26.2</td><td>3</td><td>Reenvio do valor S+2C8 lido em 67/68</td></tr><tr><td>0x23</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x5y30.F7</td><td>3.5</td><td>25.8</td><td>4</td><td>Reenvio do valor S+2C8 lido em 67/68</td></tr><tr><td>0x24</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x11y31.F3</td><td>5.5</td><td>17.5</td><td>4</td><td>Posição em relação a 200, S+430/434</td></tr><tr><td>0x25</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x11y31.F2</td><td>5.8</td><td>17.5</td><td>3</td><td>Posição em relação a 200, S+430/434</td></tr><tr><td>0x26</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x6y30.F7</td><td>7.0</td><td>16.8</td><td>5</td><td>Posição em relação a 200, S+430..43C</td></tr><tr><td>0x27</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x6y29.F5</td><td>6.0</td><td>19.8</td><td>3</td><td>Posição em relação a 200, S+430..43C</td></tr><tr><td>0x76</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x12y42.F5</td><td>12.5</td><td>39.5</td><td>5</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x77</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x12y41.F3;x4y36.F7;x9y36.F7</td><td>8.3</td><td>37.7</td><td>6</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x78</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x14y49.F2</td><td>14.8</td><td>51.2</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x79</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x3y49.F6;x5y48.F0;x5y48.F1</td><td>4.3</td><td>48.3</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x7A</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x19y49.F6</td><td>9.5</td><td>56.2</td><td>5</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x7B</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x4y55.F4;x4y55.F5;x6y53.F2</td><td>4.7</td><td>54.3</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x7C</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x17y47.F0</td><td>13.8</td><td>50.8</td><td>3</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x7D</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x15y48.F3;x20y48.F2;x20y48.F3</td><td>18.3</td><td>48.0</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x7E</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x12y39.F7</td><td>13.0</td><td>38.2</td><td>5</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x7F</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x12y41.F2;x4y36.F6;x9y36.F6</td><td>8.3</td><td>37.7</td><td>6</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x80</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x5y52.F4</td><td>13.0</td><td>52.8</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x81</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x2y49.F4;x2y49.F5;x5y48.F3</td><td>3.0</td><td>48.7</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x82</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x9y55.F6</td><td>8.0</td><td>55.2</td><td>5</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x83</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x3y54.F6;x6y53.F1;x6y53.F3</td><td>5.0</td><td>53.3</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x84</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x10y51.F5</td><td>16.0</td><td>49.8</td><td>3</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x85</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x10y52.F4;x10y52.F5;x17y51.F2</td><td>12.3</td><td>51.7</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x86</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x21y18.F3;x22y31.F6</td><td>20.0</td><td>16.2</td><td>6</td><td>Transformação de S+444</td></tr><tr><td>0x87</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x20y36.F6</td><td>19.8</td><td>15.8</td><td>7</td><td>Transformação de S+444</td></tr><tr><td>0x88</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x20y41.F5</td><td>22.5</td><td>22.8</td><td>6</td><td>Transformação de S+448</td></tr><tr><td>0x89</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x20y41.F4</td><td>21.5</td><td>23.0</td><td>7</td><td>Transformação de S+448</td></tr><tr><td>0x8A</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x26y53.F4</td><td>27.4</td><td>55.2</td><td>10</td><td>Parâmetro dependente da base de tempo</td></tr><tr><td>0x8B</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x22y53.F5</td><td>29.0</td><td>59.8</td><td>5</td><td>Parâmetro dependente da base de tempo</td></tr><tr><td>0x94</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x17y47.F1</td><td>19.2</td><td>53.0</td><td>10</td><td>Distância modular calculada pelo MCU após 8C, menos 1 se positiva</td></tr><tr><td>0x95</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x19y49.F7</td><td>18.5</td><td>52.0</td><td>9</td><td>Distância modular calculada pelo MCU após 8C, menos 1 se positiva</td></tr><tr><td>0x96</td><td>5</td><td>0,1,2,3,4</td><td>LUT_MUX</td><td>x17y56.F4;x17y56.F5;x19y53.F0;x19y58.F4;x19y58.F5</td><td>18.2</td><td>56.2</td><td>9</td><td>Distância modular calculada pelo MCU após 8C, menos 1 se positiva</td></tr><tr><td>0x98</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x21y48.F4</td><td>19.2</td><td>56.0</td><td>6</td><td>Segundo índice modular calculado pelo MCU após 8C, menos 1 se positivo</td></tr><tr><td>0x99</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x21y48.F5</td><td>16.5</td><td>57.5</td><td>5</td><td>Segundo índice modular calculado pelo MCU após 8C, menos 1 se positivo</td></tr><tr><td>0x9A</td><td>5</td><td>0,1,2,3,4</td><td>LUT_MUX</td><td>x11y53.F6;x14y58.F6;x14y58.F7;x19y53.F1;x21y53.F2</td><td>15.8</td><td>55.0</td><td>8</td><td>Segundo índice modular calculado pelo MCU após 8C, menos 1 se positivo</td></tr><tr><td>0x9C</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x10y46.F6</td><td>11.5</td><td>39.4</td><td>5</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x9D</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x12y41.F0;x13y39.F2;x13y39.F3</td><td>12.7</td><td>39.7</td><td>5</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x9E</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x20y56.F6</td><td>14.0</td><td>52.0</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0x9F</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x2y49.F6;x3y49.F7;x5y48.F2</td><td>3.3</td><td>48.7</td><td>5</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0xA0</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x11y54.F1</td><td>8.8</td><td>57.5</td><td>5</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0xA1</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x6y53.F0;x7y53.F0;x7y53.F1</td><td>6.7</td><td>53.0</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0xA2</td><td>8</td><td>0,1,2,3,4,5,6,7</td><td>CE</td><td>x7y54.F7</td><td>15.5</td><td>50.8</td><td>3</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr><tr><td>0xA3</td><td>3</td><td>0,1,2</td><td>LUT_MUX</td><td>x10y54.F4;x10y54.F5;x17y51.F3</td><td>12.3</td><td>53.0</td><td>4</td><td>Coeficiente de calibração indexado pela escala vertical</td></tr></tbody></table>
+    <h2 style="margin-top:24px;">Leitura SPI (53 endereços com expressão não nula e 5 respostas nulas no modelo)</h2>
+    <table><thead><tr><th>addr</th><th>data_sources</th><th>source_clks</th><th>sample_sources</th><th>mcu_meaning</th></tr></thead><tbody><tr><td>0x28</td><td>8</td><td>L_1_10_19:4;M_2_4_25:4</td><td>x23y39.Q6 x25y41.Q2 x25y42.Q0 x25y42.Q1 x25y42.Q4 x26y41.Q6 x26y41.Q7 x27y40.Q2</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x29</td><td>8</td><td>M_2_4_25:5;L_1_10_19:3</td><td>x25y42.Q5 x26y40.Q0 x26y40.Q1 x26y40.Q6 x26y40.Q7 x27y39.Q2 x27y39.Q3 x27y40.Q3</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x2A</td><td>8</td><td>M_2_4_25:5;L_1_10_19:3</td><td>x21y40.Q6 x21y40.Q7 x21y41.Q6 x22y40.Q0 x23y41.Q0 x23y41.Q1 x23y41.Q2 x25y41.Q3</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x2B</td><td>8</td><td>L_1_10_19:6;M_2_4_25:2</td><td>x21y40.Q4 x21y40.Q5 x21y41.Q4 x21y41.Q5 x21y41.Q7 x22y40.Q1 x23y39.Q2 x23y39.Q7</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x2C</td><td>0</td><td></td><td></td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x2D</td><td>0</td><td></td><td></td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x2E</td><td>8</td><td>L_15_16_28:4;M_3_17_21:4</td><td>x11y33.Q5 x12y32.Q7 x14y32.Q6 x14y32.Q7 x15y34.Q3 x17y33.Q1 x17y35.Q3 x19y32.Q3</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x2F</td><td>8</td><td>L_15_16_28:4;M_3_17_21:4</td><td>x11y33.Q4 x12y32.Q4 x12y32.Q5 x12y32.Q6 x15y34.Q2 x17y33.Q0 x17y35.Q2 x19y32.Q2</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x30</td><td>8</td><td>L_15_16_28:5;M_3_17_21:3</td><td>x10y33.Q7 x13y35.Q1 x13y35.Q3 x14y37.Q3 x5y34.Q4 x5y34.Q5 x7y34.Q4 x7y34.Q5</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x31</td><td>8</td><td>M_3_17_21:6;L_15_16_28:2</td><td>x11y35.Q0 x11y35.Q1 x12y37.Q2 x13y40.Q0 x13y40.Q1 x17y33.Q2 x5y33.Q6 x9y32.Q6</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x32</td><td>8</td><td>M_3_17_21:5;L_15_16_28:3</td><td>x10y35.Q6 x11y40.Q6 x11y40.Q7 x13y40.Q2 x13y40.Q3 x13y41.Q3 x14y37.Q2 x18y38.Q0</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x33</td><td>8</td><td>L_15_16_28:4;M_3_17_21:4</td><td>x12y34.Q4 x12y34.Q5 x13y35.Q2 x13y41.Q2 x22y37.Q0 x22y37.Q1 x9y34.Q7 x9y35.Q6</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x34</td><td>8</td><td>M_3_17_21:5;L_15_16_28:3</td><td>x10y32.Q4 x12y34.Q2 x12y34.Q3 x12y37.Q3 x14y35.Q0 x17y33.Q3 x3y31.Q4 x9y32.Q7</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x35</td><td>8</td><td>L_1_10_19:4;M_2_4_25:4</td><td>x12y38.Q6 x12y38.Q7 x15y39.Q4 x15y39.Q5 x18y39.Q2 x18y39.Q3 x19y39.Q2 x19y39.Q3</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x36</td><td>8</td><td>L_1_10_19:4;M_2_4_25:4</td><td>x17y39.Q6 x17y39.Q7 x18y39.Q6 x18y39.Q7 x19y38.Q2 x19y39.Q0 x19y39.Q1 x20y39.Q2</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x37</td><td>8</td><td>M_2_4_25:4;L_1_10_19:4</td><td>x19y38.Q3 x19y38.Q4 x19y38.Q5 x19y38.Q6 x19y38.Q7 x20y38.Q0 x20y38.Q1 x21y38.Q0</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x38</td><td>8</td><td>M_2_4_25:4;L_1_10_19:4</td><td>x19y36.Q0 x19y36.Q1 x20y37.Q4 x20y37.Q5 x20y37.Q6 x20y37.Q7 x21y37.Q2 x21y38.Q1</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x39</td><td>0</td><td></td><td></td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x3A</td><td>0</td><td></td><td></td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x3B</td><td>8</td><td>M_3_17_21:5;L_15_16_28:3</td><td>x12y33.Q4 x12y33.Q5 x14y31.Q4 x17y34.Q2 x19y32.Q0 x21y31.Q0 x21y31.Q1 x21y36.Q0</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x3C</td><td>8</td><td>M_3_17_21:6;L_15_16_28:2</td><td>x14y31.Q5 x19y32.Q1 x20y34.Q0 x20y34.Q1 x20y34.Q2 x20y34.Q3 x21y36.Q1 x9y33.Q4</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x3D</td><td>8</td><td>L_15_16_28:6;M_3_17_21:2</td><td>x10y33.Q6 x12y34.Q6 x12y34.Q7 x12y36.Q4 x12y36.Q5 x13y35.Q0 x22y36.Q0 x9y34.Q6</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x3E</td><td>8</td><td>L_15_16_28:5;M_3_17_21:3</td><td>x11y35.Q4 x11y35.Q5 x12y36.Q6 x13y41.Q0 x14y38.Q6 x14y42.Q2 x22y36.Q2 x9y33.Q6</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x3F</td><td>8</td><td>L_15_16_28:5;M_3_17_21:3</td><td>x10y37.Q6 x10y37.Q7 x11y35.Q6 x12y36.Q7 x13y41.Q1 x14y38.Q7 x14y42.Q0 x14y42.Q3</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x40</td><td>8</td><td>L_15_16_28:4;M_3_17_21:4</td><td>x12y33.Q6 x12y33.Q7 x14y30.Q6 x14y31.Q7 x15y37.Q0 x17y34.Q3 x17y35.Q1 x21y36.Q3</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x41</td><td>8</td><td>L_15_16_28:4;M_3_17_21:4</td><td>x13y33.Q4 x13y33.Q5 x14y31.Q6 x14y32.Q4 x17y35.Q0 x21y31.Q2 x21y31.Q3 x21y36.Q2</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x42</td><td>8</td><td>L_8_16_22:5;M_13_17_26:3</td><td>x18y26.Q7 x19y25.Q6 x19y25.Q7 x21y24.Q4 x21y24.Q5 x21y29.Q0 x21y29.Q3 x21y30.Q3</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x43</td><td>8</td><td>L_8_16_22:4;M_13_17_26:4</td><td>x18y24.Q6 x18y24.Q7 x20y24.Q7 x21y24.Q7 x21y29.Q1 x21y29.Q2 x21y30.Q2 x25y29.Q1</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x44</td><td>8</td><td>L_8_16_22:5;M_13_17_26:3</td><td>x20y24.Q6 x20y28.Q5 x21y24.Q6 x23y25.Q4 x23y25.Q5 x23y27.Q2 x23y27.Q3 x25y29.Q0</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x45</td><td>8</td><td>L_8_16_22:8</td><td>x18y16.Q6 x19y13.Q4 x19y16.Q4 x20y17.Q6 x21y14.Q4 x21y14.Q5 x21y15.Q6 x21y15.Q7</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x46</td><td>8</td><td>L_8_16_22:5;M_13_17_26:3</td><td>x21y27.Q6 x21y27.Q7 x23y25.Q6 x25y29.Q6 x25y29.Q7 x27y34.Q1 x27y35.Q3 x28y34.Q1</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x47</td><td>8</td><td>M_13_17_26:5;L_8_16_22:3</td><td>x23y25.Q7 x23y26.Q7 x25y27.Q5 x26y30.Q2 x26y31.Q3 x26y32.Q1 x27y35.Q2 x28y34.Q0</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x48</td><td>8</td><td>L_8_16_22:4;M_13_17_26:4</td><td>x23y26.Q6 x25y26.Q4 x25y26.Q5 x25y27.Q4 x26y31.Q2 x26y32.Q0 x26y34.Q0 x26y34.Q1</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x49</td><td>8</td><td>M_13_17_26:4;L_8_16_22:4</td><td>x27y37.Q0 x27y37.Q1 x28y36.Q4 x28y36.Q5 x29y40.Q4 x29y40.Q5 x31y34.Q2 x31y34.Q3</td><td>Bloco de medidas ou estado, RAM S+4B..6C</td></tr><tr><td>0x5A</td><td>7</td><td>M_4_13_26:4;L_8_10_22:3</td><td>x14y36.Q2 x18y35.Q1 x20y33.Q2 x20y33.Q3 x3y32.Q6 x6y33.Q6 x6y33.Q7</td><td>Leitura de linha de imagem para 0x80080000, espera C7</td></tr><tr><td>0x60</td><td>1</td><td>L_8_16_22:1</td><td>x26y57.Q5</td><td>Resposta comparada com 1000 e gestão de evento</td></tr><tr><td>0x61</td><td>3</td><td>M_13_17_26:2;L_8_16_22:1</td><td>x25y45.Q0 x25y45.Q2 x25y45.Q5</td><td>Estado copiado para S+44 sob condição</td></tr><tr><td>0x62</td><td>0</td><td></td><td></td><td>Atualização parcial de S+E2E</td></tr><tr><td>0x63</td><td>8</td><td>L_8_16_22:4;M_13_17_26:4</td><td>x10y29.Q5 x12y42.Q0 x12y49.Q6 x12y49.Q7 x14y44.Q2 x14y44.Q3 x19y47.Q3 x9y49.Q5</td><td>Byte de retorno em S+3BA</td></tr><tr><td>0x64</td><td>8</td><td>L_8_16_22:6;M_13_17_26:2</td><td>x10y49.Q4 x10y49.Q5 x12y42.Q2 x12y43.Q0 x2y43.Q4 x4y42.Q6 x7y47.Q6 x9y48.Q6</td><td>Byte de retorno em S+3BB</td></tr><tr><td>0x65</td><td>8</td><td>L_8_16_22:5;M_13_17_26:3</td><td>x11y44.Q1 x15y46.Q1 x2y43.Q5 x2y47.Q6 x4y49.Q7 x5y47.Q5 x6y49.Q0 x9y48.Q7</td><td>Byte de retorno em S+3BC</td></tr><tr><td>0x66</td><td>8</td><td>M_13_17_26:7;L_8_16_22:1</td><td>x10y50.Q0 x12y42.Q3 x12y43.Q1 x12y43.Q3 x15y45.Q2 x15y45.Q3 x15y46.Q0 x4y49.Q6</td><td>Byte de retorno em S+3BD</td></tr><tr><td>0x67</td><td>8</td><td>M_13_17_26:7;L_8_16_22:1</td><td>x10y50.Q0 x12y42.Q3 x12y43.Q1 x12y43.Q3 x15y45.Q2 x15y45.Q3 x15y46.Q0 x4y49.Q6</td><td>Byte alto de S+2C8</td></tr><tr><td>0x68</td><td>8</td><td>L_8_16_22:4;M_13_17_26:4</td><td>x23y26.Q6 x25y26.Q4 x25y26.Q5 x25y27.Q4 x26y31.Q2 x26y32.Q0 x26y34.Q0 x26y34.Q1</td><td>Byte baixo de S+2C8</td></tr><tr><td>0x6C</td><td>1</td><td>L_8_16_22:1</td><td>x10y19.Q6</td><td>Byte alto da posição em S+438</td></tr><tr><td>0x6D</td><td>8</td><td>L_8_16_22:4;M_13_17_26:4</td><td>x10y19.Q7 x13y31.Q2 x13y31.Q3 x15y25.Q6 x18y31.Q0 x18y31.Q1 x6y26.Q6 x6y26.Q7</td><td>Byte baixo e conversão centrada em 200</td></tr><tr><td>0x6E</td><td>8</td><td>M_13_17_26:8</td><td>x10y38.Q1 x10y38.Q2 x10y38.Q3 x10y39.Q0 x10y39.Q1 x10y39.Q2 x10y39.Q3 x10y40.Q0</td><td>Byte de retorno em S+3BE</td></tr><tr><td>0x6F</td><td>8</td><td>M_13_17_26:8</td><td>x4y43.Q1 x4y43.Q2 x4y43.Q3 x4y44.Q0 x4y44.Q1 x4y44.Q2 x4y44.Q3 x4y45.Q0</td><td>Byte de retorno em S+3BF</td></tr><tr><td>0x70</td><td>8</td><td>M_13_17_26:8</td><td>x5y38.Q1 x5y38.Q2 x5y38.Q3 x5y39.Q0 x5y39.Q1 x5y39.Q2 x5y39.Q3 x5y40.Q0</td><td>Byte de retorno em S+3C0</td></tr><tr><td>0x71</td><td>8</td><td>M_13_17_26:8</td><td>x4y32.Q1 x4y32.Q2 x4y32.Q3 x4y33.Q0 x4y33.Q1 x4y33.Q2 x4y33.Q3 x4y34.Q0</td><td>Byte de retorno em S+3C1</td></tr><tr><td>0x8C</td><td>4</td><td>L_8_16_22:4</td><td>x27y41.Q5 x27y43.Q5 x29y41.Q4 x29y41.Q5</td><td>Par de índices de 32 bits usado no cálculo de 94 e 98</td></tr><tr><td>0x8D</td><td>8</td><td>L_8_16_22:8</td><td>x18y40.Q5 x23y46.Q5 x23y48.Q6 x23y48.Q7 x25y46.Q7 x25y49.Q5 x27y37.Q6 x29y41.Q6</td><td>Par de índices de 32 bits usado no cálculo de 94 e 98</td></tr><tr><td>0x8E</td><td>8</td><td>L_8_16_22:8</td><td>x12y50.Q4 x18y48.Q6 x18y48.Q7 x21y48.Q7 x23y47.Q5 x25y45.Q4 x25y48.Q4 x25y48.Q5</td><td>Par de índices de 32 bits usado no cálculo de 94 e 98</td></tr><tr><td>0x8F</td><td>7</td><td>L_8_16_22:4;M_13_17_26:3</td><td>x20y45.Q2 x21y48.Q6 x23y47.Q4 x23y47.Q6 x23y47.Q7 x25y45.Q1 x25y45.Q3</td><td>Par de índices de 32 bits usado no cálculo de 94 e 98</td></tr><tr><td>0x90</td><td>0</td><td></td><td></td><td>Par de índices de 32 bits usado no cálculo de 94 e 98</td></tr><tr><td>0x91</td><td>5</td><td>L_7_10_18:3;M_0_4_24:2</td><td>x18y46.Q6 x18y46.Q7 x19y46.Q0 x19y46.Q1 x20y51.Q6</td><td>Par de índices de 32 bits usado no cálculo de 94 e 98</td></tr><tr><td>0x92</td><td>8</td><td>L_7_10_18:6;M_0_4_24:2</td><td>x17y44.Q4 x17y44.Q5 x18y46.Q4 x18y46.Q5 x19y46.Q2 x19y46.Q3 x20y50.Q4 x20y50.Q5</td><td>Par de índices de 32 bits usado no cálculo de 94 e 98</td></tr><tr><td>0x93</td><td>8</td><td>L_7_10_18:8</td><td>x18y43.Q4 x18y43.Q5 x19y49.Q4 x19y49.Q5 x20y51.Q4 x20y51.Q5 x22y47.Q6 x22y47.Q7</td><td>Par de índices de 32 bits usado no cálculo de 94 e 98</td></tr></tbody></table>
+  </div>
+
+  <div id="t5" class="panel">
+    <h2>IOBs Ativos e Mapeamento BG256 (146 portas: 93 Usuário + 53 SDRAM Interno)</h2>
+    <input class="filter" placeholder="Filtrar IOBs (ex: DAC, ADC, SPI, SDRAM)..." oninput="filterTable(this)"/>
+    <table><thead><tr><th>group</th><th>direction</th><th>tile</th><th>pin</th><th>ball_estimate</th><th>signal</th><th>peer</th></tr></thead><tbody><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y4</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y4.F0</td><td>x26y52.C5 x25y47.MI6</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y4</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y4.F3</td><td>x26y52.C4 x25y47.MI7</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y5</td><td>Q0</td><td>Bank1:IO_L17/18</td><td>x0y5.Q0</td><td>x1y3.MI7</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y5</td><td>Q1</td><td>Bank1:IO_L17/18</td><td>x0y5.Q1</td><td>x1y3.MI5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y7</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y7.F0</td><td>x25y48.C0 x25y46.MI6</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y7</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y7.F3</td><td>x25y48.C6 x25y49.MI4</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y8</td><td>Q0</td><td>Bank1:IO_L16P(D14)</td><td>x0y8.Q0</td><td>x1y5.MI3</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y8</td><td>Q1</td><td>Bank1:IO_L16N(D16)</td><td>x0y8.Q1</td><td>x1y5.MI5</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y10</td><td>Q1</td><td>Bank1:IO_L15N(K16)</td><td>x0y10.Q1</td><td>x1y7.MI6</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y11</td><td>Q0</td><td>Bank1:IO_L15P(J16)</td><td>x0y11.Q0</td><td>x1y7.MI7</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y11</td><td>Q1</td><td>Bank1:IO_L15N(K16)</td><td>x0y11.Q1</td><td>x1y6.MI3</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y13</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y13.F0</td><td>x25y48.C3 x18y15.D5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y13</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y13.F3</td><td>x25y48.C2 x25y45.MI6</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y14</td><td>Q0</td><td>Bank1:IO_L14P(L16)</td><td>x0y14.Q0</td><td>x1y11.MI4</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y14</td><td>Q1</td><td>Bank1:IO_L14N(M16)</td><td>x0y14.Q1</td><td>x27y15.MI1</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y17</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y17.F3</td><td>x25y48.C1 x26y45.MI6</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y20</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y20.F0</td><td>x25y48.C7 x25y45.MI7</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x0y26</td><td>Q1</td><td>Bank1:IO_L10N(N16)</td><td>x0y26.Q1</td><td>x1y21.MI6</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y49</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y49.F0</td><td>x25y52.C2 x25y47.MI4</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y49</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y49.F3</td><td>x25y52.C3 x15y42.MI5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y52</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y52.F0</td><td>x25y51.C2 x18y49.MI6</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y52</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y52.F3</td><td>x25y51.C3 x15y42.MI4</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y55</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y55.F0</td><td>x25y53.C5 x20y47.MI5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y55</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y55.F3</td><td>x26y53.C7 x14y48.MI0</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y58</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y58.F0</td><td>x26y53.C6 x14y49.MI7</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x0y58</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x0y58.F3</td><td>x25y53.C4 x23y53.MI7</td></tr><tr><td>USER_IN_OTHER</td><td>IN</td><td>x0y59</td><td>Q0</td><td>Bank1:IO_L1P(P16)</td><td>x0y59.Q0</td><td>x40y41.A1</td></tr><tr><td>USER_IN_OTHER</td><td>IN</td><td>x0y68</td><td>F0</td><td>Bank1:y68</td><td>x0y68.F0</td><td>x2y29.C7 x3y29.D4 x3y29.D5 x3y27.MI0</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x2y71</td><td>Q1</td><td>Bank2:IO_TE19N(R16)</td><td>x2y71.Q1</td><td>x6y12.D4 x27y15.MI6</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x5y0</td><td>Q0</td><td>Bank0:IO_BE2P(F12)</td><td>x5y0.Q0</td><td>x7y1.MI1</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x5y0</td><td>Q1</td><td>Bank0:IO_BE2N(E12)</td><td>x5y0.Q1</td><td>x6y1.MI1</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x7y0</td><td>Q0</td><td>Bank0:IO_BE4P(D11)</td><td>x7y0.Q0</td><td>x7y1.MI7</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x7y0</td><td>Q1</td><td>Bank0:IO_BE4N(D12)</td><td>x7y0.Q1</td><td>x6y1.MI7</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x9y0</td><td>Q0</td><td>Bank0:IO_BE5P(E11)</td><td>x9y0.Q0</td><td>x7y1.MI5</td></tr><tr><td>DOMAIN_M3_17_21_IN</td><td>IN</td><td>x9y0</td><td>Q1</td><td>Bank0:IO_BE5N(E10)</td><td>x9y0.Q1</td><td>x12y1.MI1</td></tr><tr><td>ADC_CH1A</td><td>IN</td><td>x10y0</td><td>F0</td><td>Bank0:IO_BE7P(B12)</td><td>x10y0.F0</td><td>x18y47.B5</td></tr><tr><td>ADC_CH1A</td><td>IN</td><td>x10y0</td><td>F3</td><td>Bank0:IO_BE7N(C10)</td><td>x10y0.F3</td><td>x17y48.B5</td></tr><tr><td>ADC_CH1A</td><td>IN</td><td>x12y0</td><td>F0</td><td>Bank0:IO_BE8P(C11)</td><td>x12y0.F0</td><td>x17y48.D5</td></tr><tr><td>ADC_CH1A</td><td>IN</td><td>x12y0</td><td>F3</td><td>Bank0:IO_BE8N(A11)</td><td>x12y0.F3</td><td>x18y47.A5</td></tr><tr><td>ADC_CH1A</td><td>IN</td><td>x15y0</td><td>F3</td><td>Bank0:IO_BE10N(C9)</td><td>x15y0.F3</td><td>x18y47.D5</td></tr><tr><td>ADC_CH1A</td><td>IN</td><td>x17y0</td><td>F0</td><td>Bank0:IO_BE11P(A10)</td><td>x17y0.F0</td><td>x18y47.C5</td></tr><tr><td>ADC_CH1A</td><td>IN</td><td>x26y0</td><td>F0</td><td>Bank0:IO_BE17P(A13)</td><td>x26y0.F0</td><td>x17y48.C5</td></tr><tr><td>ADC_CH1A</td><td>IN</td><td>x26y0</td><td>F3</td><td>Bank0:IO_BE17N(A12)</td><td>x26y0.F3</td><td>x17y48.A5</td></tr><tr><td>ADC_CH1B</td><td>IN</td><td>x28y0</td><td>F0</td><td>Bank0:IO_BE18P(A8)</td><td>x28y0.F0</td><td>x29y45.D5</td></tr><tr><td>ADC_CH1B</td><td>IN</td><td>x28y0</td><td>F3</td><td>Bank0:IO_BE18N(A7)</td><td>x28y0.F3</td><td>x29y45.C5</td></tr><tr><td>ADC_CH1B</td><td>IN</td><td>x29y0</td><td>F0</td><td>Bank0:IO_BE19P(C6)</td><td>x29y0.F0</td><td>x29y45.B5</td></tr><tr><td>MCU_SPI_MOSI</td><td>IN</td><td>x29y0</td><td>Q1</td><td>Bank0:IO_BE19N(C7)</td><td>x29y0.Q1</td><td>x22y6.MI4</td></tr><tr><td>ADC_CH1B</td><td>IN</td><td>x30y0</td><td>F0</td><td>Bank0:IO_BE20P(A5)</td><td>x30y0.F0</td><td>x30y46.C5</td></tr><tr><td>ADC_CH1B</td><td>IN</td><td>x30y0</td><td>F3</td><td>Bank0:IO_BE20N(A6)</td><td>x30y0.F3</td><td>x29y45.A5</td></tr><tr><td>ADC_CH1B</td><td>IN</td><td>x31y0</td><td>F0</td><td>Bank0:IO_BE21P(C5)</td><td>x31y0.F0</td><td>x30y46.D5</td></tr><tr><td>MCU_SPI_CS_N</td><td>IN</td><td>x31y0</td><td>Q1</td><td>Bank0:IO_BE21N(B6)</td><td>x31y0.Q1</td><td>x4y42.D6 x1y30.SR0 x1y31.SR0 x2y15.SR0</td></tr><tr><td>ADC_CH1B</td><td>IN</td><td>x34y0</td><td>F0</td><td>Bank0:IO_BE24P(A3)</td><td>x34y0.F0</td><td>x30y46.A5</td></tr><tr><td>ADC_CH1B</td><td>IN</td><td>x37y0</td><td>F0</td><td>Bank0:IO_BE26P(C4)</td><td>x37y0.F0</td><td>x30y46.B5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y4</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y4.F0</td><td>x25y49.C7 x31y43.MI4 x30y41.E7</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y4</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y4.F3</td><td>x26y48.C5 x31y43.MI5 x31y42.E7</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y7</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y7.F0</td><td>x25y47.C1 x27y43.MI4 x30y41.E6</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y7</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y7.F3</td><td>x25y47.C3 x26y43.MI2 x31y42.E6</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y11</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y11.F3</td><td>x25y47.C0 x30y45.MI5 x29y46.E5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y14</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y14.F0</td><td>x25y47.C2 x30y45.MI4 x29y46.E4</td></tr><tr><td>ADC_CH2A</td><td>IN</td><td>x40y17</td><td>F0</td><td>Bank3:IO_R6/7</td><td>x40y17.F0</td><td>x37y53.B5</td></tr><tr><td>ADC_CH2A</td><td>IN</td><td>x40y17</td><td>F3</td><td>Bank3:IO_R6/7</td><td>x40y17.F3</td><td>x37y53.A5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y19</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y19.F0</td><td>x26y48.C4 x27y49.MI5 x31y42.E4</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y19</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y19.F3</td><td>x25y49.C6 x30y47.MI4 x31y42.E5</td></tr><tr><td>ADC_CH2A</td><td>IN</td><td>x40y20</td><td>F0</td><td>Bank3:IO_R8/9</td><td>x40y20.F0</td><td>x37y53.D5</td></tr><tr><td>ADC_CH2A</td><td>IN</td><td>x40y20</td><td>F3</td><td>Bank3:IO_R8/9</td><td>x40y20.F3</td><td>x37y53.C5</td></tr><tr><td>ADC_CH2A</td><td>IN</td><td>x40y26</td><td>F0</td><td>Bank3:IO_R11P(H1)</td><td>x40y26.F0</td><td>x37y54.B5</td></tr><tr><td>ADC_CH2A</td><td>IN</td><td>x40y26</td><td>F3</td><td>Bank3:IO_R11N(H5)</td><td>x40y26.F3</td><td>x37y54.A5</td></tr><tr><td>ADC_CH2A</td><td>IN</td><td>x40y29</td><td>F0</td><td>Bank3:IO_R12P(K1)</td><td>x40y29.F0</td><td>x37y54.D5</td></tr><tr><td>ADC_CH2B</td><td>IN</td><td>x40y32</td><td>F0</td><td>Bank3:IO_R12/13</td><td>x40y32.F0</td><td>x36y58.D5</td></tr><tr><td>ADC_CH2B</td><td>IN</td><td>x40y34</td><td>F0</td><td>Bank3:IO_R14/15</td><td>x40y34.F0</td><td>x36y58.B5</td></tr><tr><td>ADC_CH2A</td><td>IN</td><td>x40y34</td><td>F3</td><td>Bank3:IO_R14/15</td><td>x40y34.F3</td><td>x37y54.C5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y43</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y43.F0</td><td>x25y52.C6 x20y46.MI6 x29y46.E6</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y43</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y43.F3</td><td>x26y52.C6 x21y47.MI5 x30y46.E6</td></tr><tr><td>ADC_CH2B</td><td>IN</td><td>x40y44</td><td>F0</td><td>Bank3:IO_R17P(K5)</td><td>x40y44.F0</td><td>x37y59.B5</td></tr><tr><td>ADC_CH2B</td><td>IN</td><td>x40y44</td><td>F3</td><td>Bank3:IO_R17N(J6)</td><td>x40y44.F3</td><td>x37y59.D5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y46</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y46.F0</td><td>x25y51.C1 x21y44.MI5 x30y46.E7</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y46</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y46.F3</td><td>x25y51.C0 x21y44.MI4 x29y46.E7</td></tr><tr><td>ADC_CH2B</td><td>IN</td><td>x40y47</td><td>F0</td><td>Bank3:IO_R18P(P1)</td><td>x40y47.F0</td><td>x36y58.C5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y49</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y49.F0</td><td>x26y52.C7 x30y45.MI6 x28y45.E5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y49</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y49.F3</td><td>x25y52.C7 x26y42.MI6 x28y45.E4</td></tr><tr><td>ADC_CH2B</td><td>IN</td><td>x40y52</td><td>F3</td><td>Bank3:IO_R19/20</td><td>x40y52.F3</td><td>x37y59.A5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y55</td><td>F0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y55.F0</td><td>x27y52.C3 x27y49.MI4 x30y44.E5</td></tr><tr><td>INTERNAL_SDRAM_DQ</td><td>INOUT</td><td>x40y55</td><td>F3</td><td>INTERNAL:EG_PHY_SDRAM_2M_32.DQ</td><td>x40y55.F3</td><td>x27y52.C2 x25y47.MI5 x30y44.E4</td></tr><tr><td>ADC_CH2B</td><td>IN</td><td>x40y56</td><td>F0</td><td>Bank3:IO_R21P(K6)</td><td>x40y56.F0</td><td>x36y58.A5</td></tr><tr><td>ADC_CH2B</td><td>IN</td><td>x40y56</td><td>F3</td><td>Bank3:IO_R21N(M3)</td><td>x40y56.F3</td><td>x37y59.C5</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y22</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x20y58.F1</td><td></td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y22</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x21y58.F6</td><td></td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y25</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x14y65.Q4</td><td>L_8_16_22</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y25</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x17y61.F6</td><td></td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y29</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x14y65.Q5</td><td>L_8_16_22</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y31</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x18y55.Q0</td><td>M_13_17_26</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y31</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x18y55.Q1</td><td>M_13_17_26</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y34</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x22y61.F0</td><td></td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y34</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x17y61.F7</td><td></td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y40</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x22y61.F1</td><td></td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x0y46</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x21y58.F6</td><td></td></tr><tr><td>USER_OUT_OTHER</td><td>OUT</td><td>x0y69</td><td>B4</td><td>Bank1:y68</td><td>x0y69.CLKM_3_4_21</td><td></td></tr><tr><td>DDS_DAC_OUT</td><td>OUT</td><td>x2y0</td><td>A0</td><td>Bank0:IO_BE1P(E16)</td><td>x9y5.Q7</td><td>L_7_16_18</td></tr><tr><td>DDS_DAC_OUT</td><td>OUT</td><td>x2y0</td><td>A1</td><td>Bank0:IO_BE1N(F16)</td><td>x9y5.Q6</td><td>L_7_16_18</td></tr><tr><td>USER_OUT_OTHER</td><td>OUT</td><td>x14y71</td><td>A1</td><td>Bank2:IO_TE15N(T15)</td><td>x9y6.F0</td><td></td></tr><tr><td>DDS_DAC_OUT</td><td>OUT</td><td>x21y0</td><td>A0</td><td>Bank0:IO_BE13P(C16)</td><td>x18y3.Q2</td><td>M_0_17_24</td></tr><tr><td>DDS_DAC_OUT</td><td>OUT</td><td>x21y0</td><td>A1</td><td>Bank0:IO_BE13N(C15)</td><td>x18y3.Q3</td><td>M_0_17_24</td></tr><tr><td>DDS_DAC_OUT</td><td>OUT</td><td>x22y0</td><td>A0</td><td>Bank0:IO_BE14P(B14)</td><td>x15y6.Q2</td><td>M_0_17_24</td></tr><tr><td>DDS_DAC_OUT</td><td>OUT</td><td>x22y0</td><td>A1</td><td>Bank0:IO_BE14N(A14)</td><td>x20y5.Q1</td><td>M_0_17_24</td></tr><tr><td>DDS_DAC_OUT</td><td>OUT</td><td>x23y0</td><td>A0</td><td>Bank0:IO_BE15P(B16)</td><td>x20y5.Q0</td><td>M_0_17_24</td></tr><tr><td>DDS_DAC_OUT</td><td>OUT</td><td>x23y0</td><td>A1</td><td>Bank0:IO_BE15N(B15)</td><td>x18y3.Q0</td><td>M_0_17_24</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x28y71</td><td>A1</td><td>Bank2:x28y71</td><td>x18y5.Q6</td><td>L_15_16_28</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x29y71</td><td>A0</td><td>Bank2:x29y71</td><td>x19y3.Q3</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x29y71</td><td>A1</td><td>Bank2:x29y71</td><td>x19y2.Q2</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x31y71</td><td>A1</td><td>Bank2:IO_TE3N(P5)</td><td>x19y3.Q2</td><td>M_3_17_21</td></tr><tr><td>MCU_SPI_MISO</td><td>OUT</td><td>x36y0</td><td>A0</td><td>Bank0:IO_BE25P(D5)</td><td>x34y32.F7</td><td></td></tr><tr><td>USER_OUT_OTHER</td><td>OUT</td><td>x40y0</td><td>A1</td><td>Bank0:x40y0</td><td>x38y68.F2</td><td></td></tr><tr><td>USER_OUT_OTHER</td><td>OUT</td><td>x40y2</td><td>A0</td><td>Bank3:IO_R1P(B3)</td><td>x5y61.Q0</td><td>M_3_4_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y2</td><td>A1</td><td>Bank3:IO_R1N(D3)</td><td>x18y2.Q4</td><td>L_15_16_28</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y5</td><td>A0</td><td>Bank3:IO_R2P(E3)</td><td>x18y2.Q2</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y10</td><td>A1</td><td>Bank3:IO_R4N(A2)</td><td>x19y2.Q3</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y13</td><td>A0</td><td>Bank3:IO_R5P(C3)</td><td>x18y5.Q4</td><td>L_15_16_28</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y13</td><td>A1</td><td>Bank3:IO_R5N(C2)</td><td>x18y5.Q5</td><td>L_15_16_28</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y16</td><td>A0</td><td>Bank3:IO_R6/7</td><td>x18y2.Q0</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y16</td><td>A1</td><td>Bank3:IO_R6/7</td><td>x19y3.Q7</td><td>L_15_16_28</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y22</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x25y62.Q4</td><td>L_8_16_22</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y22</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x21y58.F6</td><td></td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y23</td><td>A0</td><td>Bank3:IO_R10P(G1)</td><td>x18y5.Q7</td><td>L_15_16_28</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y23</td><td>A1</td><td>Bank3:IO_R10N(G3)</td><td>x18y4.Q6</td><td>L_15_16_28</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y25</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x30y58.F6</td><td></td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y25</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x27y62.Q5</td><td>L_8_16_22</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y28</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x35y60.F0</td><td></td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y28</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x27y62.Q4</td><td>L_8_16_22</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y29</td><td>A1</td><td>Bank3:IO_R12N(J1)</td><td>x17y2.Q2</td><td>M_3_17_21</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y31</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x31y56.Q5</td><td>L_8_16_22</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y31</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x33y54.Q1</td><td>M_13_17_26</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y35</td><td>A0</td><td>Bank3:IO_R14/15</td><td>x17y2.Q0</td><td>M_3_17_21</td></tr><tr><td>INTERNAL_SDRAM_ADDR_CTRL</td><td>OUT</td><td>x40y40</td><td>A0</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x21y58.F6</td><td></td></tr><tr><td>INTERNAL_SDRAM_CLK</td><td>OUT</td><td>x40y40</td><td>A1</td><td>INTERNAL:EG_PHY_SDRAM_2M_32</td><td>x40y40.CLKL_9_16_27</td><td></td></tr><tr><td>USER_OUT_OTHER</td><td>OUT</td><td>x40y41</td><td>A1</td><td>Bank3:IO_R16N(K2)</td><td>x0y59.Q0</td><td></td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y50</td><td>A0</td><td>Bank3:y50</td><td>x23y11.Q6</td><td>L_15_16_28</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y53</td><td>A0</td><td>Bank3:IO_R19/20</td><td>x14y6.Q0</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y53</td><td>A1</td><td>Bank3:IO_R19/20</td><td>x17y5.Q2</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y58</td><td>A0</td><td>Bank3:IO_R22/L4</td><td>x18y4.Q0</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y58</td><td>A1</td><td>Bank3:IO_R22/L4</td><td>x39y23.Q0</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y59</td><td>A1</td><td>Bank3:IO_R22/L4</td><td>x19y5.Q6</td><td>L_15_16_28</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y62</td><td>A1</td><td>Bank3:IO_R23N(N4)</td><td>x34y14.Q3</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y65</td><td>A0</td><td>Bank3:IO_R24P(N1)</td><td>x19y5.Q7</td><td>L_15_16_28</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y65</td><td>A1</td><td>Bank3:IO_R24N(M1)</td><td>x17y4.Q2</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y67</td><td>A0</td><td>Bank3:y68</td><td>x18y4.Q2</td><td>M_3_17_21</td></tr><tr><td>DOMAIN_M3_17_21_OUT</td><td>OUT</td><td>x40y67</td><td>A1</td><td>Bank3:y68</td><td>x17y5.Q0</td><td>M_3_17_21</td></tr></tbody></table>
+  </div>
+
+  <div id="t6" class="panel">
+    <h2>Validação por Simulação Gate-Level no Netlist Bruto Recuperado da v0.7</h2>
+    <p><span class="badge bg-g">PASS</span> SPI Mode-3 1 kHz FTW: esperado <code>0x0000866D</code>, obtido <code>0x0000866D</code></p>
+    <p><span class="badge bg-g">PASS</span> SPI Amplitude 0x15: esperado <code>0xA5</code>, obtido <code>0xA5</code></p>
+    <p><span class="badge bg-g">PASS</span> Acumulador de fase 31 bits (x5y11..x5y14): 68 ciclos exatos = <code>True</code></p>
+    <p><span class="badge bg-g">PASS</span> ROM Senoidal ED 0x002B (64 pontos): min=<code>0</code>, max=<code>254</code>, erro máximo vs ideal = <code>0</code></p>
+    <pre>{
+  &quot;spi_test_1kHz_expected&quot;: &quot;0x0000866D&quot;,
+  &quot;spi_test_1kHz_latched&quot;: &quot;0x0000866D&quot;,
+  &quot;spi_test_1kHz_match&quot;: true,
+  &quot;spi_test_amp_expected&quot;: &quot;0xA5&quot;,
+  &quot;spi_test_amp_latched&quot;: &quot;0xA5&quot;,
+  &quot;spi_test_amp_match&quot;: true,
+  &quot;spi_test_fast_ftw&quot;: &quot;0x02000000&quot;,
+  &quot;phase_accum_68_cycles_exact_match&quot;: true,
+  &quot;sine_64pt_peak&quot;: 254,
+  &quot;sine_64pt_trough&quot;: 0,
+  &quot;sine_64pt_max_err_vs_ideal&quot;: 0,
+  &quot;sample_points&quot;: [
+    {
+      &quot;cyc&quot;: 2,
+      &quot;phase&quot;: 67108864,
+      &quot;rom_addr&quot;: 16,
+      &quot;sine&quot;: 139,
+      &quot;dac&quot;: 138
+    },
+    {
+      &quot;cyc&quot;: 3,
+      &quot;phase&quot;: 100663296,
+      &quot;rom_addr&quot;: 32,
+      &quot;sine&quot;: 152,
+      &quot;dac&quot;: 151
+    },
+    {
+      &quot;cyc&quot;: 4,
+      &quot;phase&quot;: 134217728,
+      &quot;rom_addr&quot;: 48,
+      &quot;sine&quot;: 164,
+      &quot;dac&quot;: 163
+    },
+    {
+      &quot;cyc&quot;: 5,
+      &quot;phase&quot;: 167772160,
+      &quot;rom_addr&quot;: 64,
+      &quot;sine&quot;: 176,
+      &quot;dac&quot;: 175
+    },
+    {
+      &quot;cyc&quot;: 6,
+      &quot;phase&quot;: 201326592,
+      &quot;rom_addr&quot;: 80,
+      &quot;sine&quot;: 187,
+      &quot;dac&quot;: 186
+    },
+    {
+      &quot;cyc&quot;: 7,
+      &quot;phase&quot;: 234881024,
+      &quot;rom_addr&quot;: 96,
+      &quot;sine&quot;: 198,
+      &quot;dac&quot;: 197
+    },
+    {
+      &quot;cyc&quot;: 8,
+      &quot;phase&quot;: 268435456,
+      &quot;rom_addr&quot;: 112,
+      &quot;sine&quot;: 208,
+      &quot;dac&quot;: 207
+    },
+    {
+      &quot;cyc&quot;: 9,
+      &quot;phase&quot;: 301989888,
+      &quot;rom_addr&quot;: 128,
+      &quot;sine&quot;: 217,
+      &quot;dac&quot;: 216
+    },
+    {
+      &quot;cyc&quot;: 10,
+      &quot;phase&quot;: 335544320,
+      &quot;rom_addr&quot;: 144,
+      &quot;sine&quot;: 225,
+      &quot;dac&quot;: 224
+    },
+    {
+      &quot;cyc&quot;: 11,
+      &quot;phase&quot;: 369098752,
+      &quot;rom_addr&quot;: 160,
+      &quot;sine&quot;: 233,
+      &quot;dac&quot;: 232
+    },
+    {
+      &quot;cyc&quot;: 12,
+      &quot;phase&quot;: 402653184,
+      &quot;rom_addr&quot;: 176,
+      &quot;sine&quot;: 239,
+      &quot;dac&quot;: 238
+    },
+    {
+      &quot;cyc&quot;: 13,
+      &quot;phase&quot;: 436207616,
+      &quot;rom_addr&quot;: 192,
+      &quot;sine&quot;: 244,
+      &quot;dac&quot;: 243
+    },
+    {
+      &quot;cyc&quot;: 14,
+      &quot;phase&quot;: 469762048,
+      &quot;rom_addr&quot;: 208,
+      &quot;sine&quot;: 249,
+      &quot;dac&quot;: 248
+    },
+    {
+      &quot;cyc&quot;: 15,
+      &quot;phase&quot;: 503316480,
+      &quot;rom_addr&quot;: 224,
+      &quot;sine&quot;: 252,
+      &quot;dac&quot;: 251
+    },
+    {
+      &quot;cyc&quot;: 16,
+      &quot;phase&quot;: 536870912,
+      &quot;rom_addr&quot;: 240,
+      &quot;sine&quot;: 253,
+      &quot;dac&quot;: 252
+    },
+    {
+      &quot;cyc&quot;: 17,
+      &quot;phase&quot;: 570425344,
+      &quot;rom_addr&quot;: 256,
+      &quot;sine&quot;: 254,
+      &quot;dac&quot;: 253
+    }
+  ]
+}</pre>
+  </div>
+  <div id="t7" class="panel">
+    <h2>Evidências Fotográficas 4K (35 frames), Alinhamento, KiCad 8 &amp; Reavaliação de Pendências</h2>
+    <div class="kpi-grid">
+      <div class="kpi"><b>0,74 mm</b><span>RMS retificação Front (15 pontos)</span></div>
+      <div class="kpi"><b>1,06 mm</b><span>RMS Back espelhado (11 pontos)</span></div>
+      <div class="kpi"><b>1.062</b><span>Vias F↔B candidatas (≤1,25 mm)</span></div>
+      <div class="kpi"><b>25,000 MHz</b><span>Y1 confirmado (Y2 = 12,000 MHz)</span></div>
+      <div class="kpi"><b>566 itens</b><span>Inventário v2 (+23 novos CIs)</span></div>
+      <div class="kpi"><b>KiCad 8</b><span>.kicad_pro / .pcb / .sch / .net</span></div>
+    </div>
+    <p>Arquivos geométricos: <code>pcb_analysis/rectified/pcb_front_rectified.png</code>, <code>pcb_front_mosaic.png</code>, <code>pcb_back_rectified_mirrored.png</code>, <code>pcb_analysis/overlays/front_traces_vias.svg</code> e projeto <code>kicad/FNIRSI_2D15P/</code>.</p>
+    <table><thead><tr><th>ID</th><th>Pendência</th><th>Estado Anterior</th><th>Foto / Região</th><th>Resultado Atualizado</th><th>Conf.</th></tr></thead><tbody><tr><td>P01</td><td>Y1</td><td>25 ou 50 MHz</td><td>u1_u4_u5_00867.jpg</td><td>25 MHz provável</td><td>média</td></tr><tr><td>P02</td><td>SDRAM U2</td><td>Ligação direta a U3</td><td>Synwit §5.8</td><td>Controlador em aberto</td><td>aberta</td></tr><tr><td>P03</td><td>ADCs</td><td>CH1/CH2</td><td>iobs.csv</td><td>U5/CH1 e U4/CH2 candidatos</td><td>parcial</td></tr><tr><td>P04</td><td>Circuito do front-end analógico CH1/CH2 dentro de SH1</td><td>Totalmente oculto</td><td>u1_u4_u5_00867.jpg + fpc_topcenter_00569.jpg</td><td>RESOLVIDA COMPLETAMENTE (componentes e topologia): HFD4/3-S -&gt; KAQY214S -&gt; 6x MMBTH10 -&gt; ADA4817-1 -&gt; HC4051 -&gt; LMH6703 -&gt; U4/U5 + TLV3501.</td><td>alta</td></tr><tr><td>P05</td><td>Domínio CLK1_DISPLAY_IO (17-in / 26-out) e display TFT/Touch</td><td>Papel inferido</td><td>swm341_periph_init.json + fpc_topcenter_00569.jpg</td><td>RESOLVIDA COMPLETAMENTE (arquitetura e sinais): U3 (480x272 RGB565) -&gt; U1 (overlay 6xEMB9K + DSP) -&gt; J_TFT_40P; Touch J104 = GT911.</td><td>alta</td></tr><tr><td>P06</td><td>Saídas 595</td><td>16 sinais</td><td>00569</td><td>Teste U3 P100, P1 e P2</td><td>parcial</td></tr><tr><td>P07</td><td>Saída do gerador DDS após R-2R (U113 -&gt; BNC J107)</td><td>Apenas R-2R</td><td>panel_dds_traces.jpg + sim_validation.json</td><td>RESOLVIDA COMPLETAMENTE (arquitetura); valores ôhmicos exatos da rede R-2R (Z128..Z159) requerem multímetro.</td><td>alta</td></tr><tr><td>P08</td><td>MCU U3</td><td>Modelo exato</td><td>00569 e 00899</td><td>LQFP100, família SWM341/34S candidata</td><td>alta para contagem</td></tr><tr><td>P09</td><td>Trilhos de alimentação (+5V, -5V, +3V3, +1V2, REF) e reguladores SMD</td><td>Sem topologia</td><td>fpc_topcenter_00569.jpg + pwr_topleft_00569.jpg</td><td>RESOLVIDA PARCIALMENTE (alta): inversores/charge-pumps identificados; código &quot;LDHNA&quot; (buck SOT-23-6) requer verificação de pinagem/LCR.</td><td>alta</td></tr><tr><td>P10</td><td>B3 e J105</td><td>1 kHz</td><td>b3.json</td><td>Continuidade pendente</td><td>modelo</td></tr><tr><td>P11</td><td>9 MI</td><td>tri1</td><td>ff_open.csv</td><td>Aberta</td><td>baixa</td></tr><tr><td>P12</td><td>Saídas auxiliares x40y0.A1 (CLK9_SLOW_AUX) e x14y71.A1 (T15)</td><td>Desconhecidas</td><td>v07/nets.json + v07/ffs.csv</td><td>RESOLVIDA (lógica interna 100% decodificada); destino físico na PCB (ex.: LCD_RST / ADC_PWDN / MCU_IRQ) requer continuidade em camadas internas.</td><td>alta</td></tr></tbody></table>
+  </div>
+</main>
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function filterTable(inp) {
+  const q = inp.value.toLowerCase();
+  const tbl = inp.nextElementSibling;
+  tbl.querySelectorAll('tbody tr').forEach(tr => {
+    tr.style.display = tr.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+</script>
+
+<div id="tab-r20" class="tab-content" style="display:none;padding:16px">
+  <h3>SWM341 e revisão da FPGA</h3>
+  <ul>
+    <li><b>U3 · LQFP100</b> 72 portas de 110 entradas do mux correspondem a pads VET7/6. U2 permanece sem controlador identificado.</li>
+    <li><b>Display TFT 480×272 RGB565:</b> LCDC U3 (framebuffer <code>0x80000000</code>, HSW=5/HBP=46/VSW=5/VBP=23/VFP=22) → U1 (<code>CLK1_DISPLAY_IO</code> overlay 6×EMB9K + <code>P16→K2</code> DCLK) → <code>J_TFT_40P</code>.</li>
+    <li><b>Touch Capacitivo J104:</b> Goodix <b>GT911</b> em <code>I2C0</code> <code>0x5D</code> (<code>PA0=SDA, PA1=SCL, PA5=RST#, PD0=INT</code>).</li>
+    <li><b>Shift Registers Front-End U101/U102 (2× 74HC595):</b> 16 bits daisy-chain em <code>PC8=SER, PC5=SRCLK, PC4=RCLK</code>.</li>
+    <li><b>UARTs &amp; SPI0:</b> <code>SPI0</code>=<code>PM2/PM3/PM4/PM5</code> → U1; <code>UART3</code>=<code>PB3/PB4</code> (115200 bps, banner <code>APP / Free heap remaining: 24232 bytes</code>); <code>UART2</code>=<code>PB11/PB13</code> (9600 bps, DMM isolado).</li>
+    <li><b>B3</b> CLK6 / 10.000 com 5.001 ciclos altos. J105 e clock físico pendentes.</li>
+    <li><b>Entradas D</b> 11.997 de 12.006 mapeadas. Nove MI abertas.</li>
+    <li><b>Componentes SMD Identificados:</b> <code>SL6TA</code>=SGMICRO SGM3204YN6G (-5V), <code>HX=JE</code>=HX4004 (+5V), <code>3EM</code>=MMBTH10 (650 MHz NPN), <code>2TY</code>=S8550, <code>J3V</code>=S9013.</li>
+  </ul>
+  <div style="max-height:420px;overflow:auto;border:1px solid #334">
+    <table border="1" cellpadding="4" cellspacing="0" style="width:100%;font-size:12px;border-collapse:collapse">
+      <thead><tr><th>Pad U3</th><th>Nome VET7/6</th><th>Porta</th><th>Mux lógico</th><th>Dir. GPIO</th></tr></thead><tbody><tr><td>1</td><td>C5</td><td>PC5</td><td>GPIO</td><td>OUT</td></tr><tr><td>2</td><td>C4</td><td>PC4</td><td>GPIO</td><td>OUT</td></tr><tr><td>3</td><td>C3</td><td>PC3</td><td>LCD_G7</td><td></td></tr><tr><td>4</td><td>C2</td><td>PC2</td><td>LCD_G6</td><td></td></tr><tr><td>5</td><td>C1</td><td>PC1</td><td>LCD_G5</td><td></td></tr><tr><td>6</td><td>C0</td><td>PC0</td><td>LCD_G4</td><td></td></tr><tr><td>7</td><td>A15</td><td>PA15</td><td>LCD_G3</td><td></td></tr><tr><td>8</td><td>A14</td><td>PA14</td><td>LCD_G2</td><td></td></tr><tr><td>9</td><td>A13</td><td>PA13</td><td>GPIO</td><td>OUT</td></tr><tr><td>10</td><td>VSSIO</td><td></td><td></td><td></td></tr><tr><td>11</td><td>VDDIO</td><td></td><td></td><td></td></tr><tr><td>12</td><td>A12</td><td>PA12</td><td>GPIO</td><td>IN</td></tr><tr><td>13</td><td>A11</td><td>PA11</td><td>LCD_B7</td><td></td></tr><tr><td>14</td><td>A10</td><td>PA10</td><td>LCD_B6</td><td></td></tr><tr><td>15</td><td>A9</td><td>PA9</td><td>LCD_B5</td><td></td></tr><tr><td>16</td><td>AGND</td><td></td><td></td><td></td></tr><tr><td>17</td><td>DP</td><td></td><td></td><td></td></tr><tr><td>18</td><td>DM</td><td></td><td></td><td></td></tr><tr><td>19</td><td>VCCA</td><td></td><td></td><td></td></tr><tr><td>20</td><td>NC</td><td></td><td></td><td></td></tr><tr><td>21</td><td>VDDA12</td><td></td><td></td><td></td></tr><tr><td>22</td><td>A8</td><td>PA8</td><td>GPIO</td><td>IN</td></tr><tr><td>23</td><td>A7</td><td>PA7</td><td>GPIO</td><td>OUT</td></tr><tr><td>24</td><td>A6</td><td>PA6</td><td>GPIO</td><td>OUT</td></tr><tr><td>25</td><td>A5</td><td>PA5</td><td>GPIO</td><td>OUT</td></tr><tr><td>26</td><td>A3</td><td>PA3</td><td>XTAL_IN</td><td></td></tr><tr><td>27</td><td>A4</td><td>PA4</td><td>XTAL_OUT</td><td></td></tr><tr><td>28</td><td>VDD33</td><td></td><td></td><td></td></tr><tr><td>29</td><td>CAP</td><td></td><td></td><td></td></tr><tr><td>30</td><td>VSS33</td><td></td><td></td><td></td></tr><tr><td>31</td><td>RESETn</td><td></td><td></td><td></td></tr><tr><td>32</td><td>A2</td><td>PA2</td><td>LCD_B4</td><td></td></tr><tr><td>33</td><td>A1</td><td>PA1</td><td>I2C0_SCL</td><td></td></tr><tr><td>34</td><td>A0</td><td>PA0</td><td>I2C0_SDA</td><td></td></tr><tr><td>35</td><td>B15</td><td>PB15</td><td>LCD_B3</td><td></td></tr><tr><td>36</td><td>B14</td><td>PB14</td><td></td><td></td></tr><tr><td>37</td><td>B13</td><td>PB13</td><td>UART2_RX</td><td></td></tr><tr><td>38</td><td>B12</td><td>PB12</td><td></td><td></td></tr><tr><td>39</td><td>B11</td><td>PB11</td><td>UART2_TX</td><td></td></tr><tr><td>40</td><td>B5</td><td>PB5</td><td>LCD_RD/LCD_DCLK</td><td></td></tr><tr><td>41</td><td>B4</td><td>PB4</td><td>UART3_RX</td><td></td></tr><tr><td>42</td><td>B3</td><td>PB3</td><td>UART3_TX</td><td></td></tr><tr><td>43</td><td>B2</td><td>PB2</td><td>LCD_CS/LCD_VSYNC</td><td></td></tr><tr><td>44</td><td>B1</td><td>PB1</td><td>GPIO</td><td>IN</td></tr><tr><td>45</td><td>B0</td><td>PB0</td><td>PWM3BN</td><td></td></tr><tr><td>46</td><td>N5</td><td>PN5</td><td>PWM3A</td><td></td></tr><tr><td>47</td><td>N4</td><td>PN4</td><td>GPIO</td><td>OUT</td></tr><tr><td>48</td><td>VDDIO</td><td></td><td></td><td></td></tr><tr><td>49</td><td>VSSIO</td><td></td><td></td><td></td></tr><tr><td>50</td><td>N1</td><td>PN1</td><td>GPIO</td><td>IN</td></tr><tr><td>51</td><td>N0</td><td>PN0</td><td>TIMR1_OUT</td><td></td></tr><tr><td>52</td><td>M6</td><td>PM6</td><td>GPIO</td><td>IN</td></tr><tr><td>53</td><td>M5</td><td>PM5</td><td>SPI0_MOSI</td><td></td></tr><tr><td>54</td><td>M11</td><td>PM11</td><td>LCD_RS/LCD_DEN</td><td></td></tr><tr><td>55</td><td>M10</td><td>PM10</td><td>GPIO</td><td>IN</td></tr><tr><td>56</td><td>M9</td><td>PM9</td><td>GPIO</td><td>IN</td></tr><tr><td>57</td><td>M8</td><td>PM8</td><td>LCD_WR/LCD_HSYNC</td><td></td></tr><tr><td>58</td><td>VDDIO</td><td></td><td></td><td></td></tr><tr><td>59</td><td>D15</td><td>PD15</td><td>GPIO</td><td>IN</td></tr><tr><td>60</td><td>EFLASHVSS</td><td></td><td></td><td></td></tr><tr><td>61</td><td>EFLASHVDD</td><td></td><td></td><td></td></tr><tr><td>62</td><td>D14</td><td>PD14</td><td>GPIO</td><td>IN</td></tr><tr><td>63</td><td>M15</td><td>PM15</td><td>SDR_A12</td><td></td></tr><tr><td>64</td><td>D13</td><td>PD13</td><td>GPIO</td><td>IN</td></tr><tr><td>65</td><td>D12</td><td>PD12</td><td>GPIO</td><td>IN</td></tr><tr><td>66</td><td>M7</td><td>PM7</td><td>GPIO</td><td>IN</td></tr><tr><td>67</td><td>VDDIO</td><td></td><td></td><td></td></tr><tr><td>68</td><td>M4</td><td>PM4</td><td>SPI0_MISO</td><td></td></tr><tr><td>69</td><td>M3</td><td>PM3</td><td>GPIO</td><td>OUT</td></tr><tr><td>70</td><td>M2</td><td>PM2</td><td>SPI0_SCLK</td><td></td></tr><tr><td>71</td><td>M1</td><td>PM1</td><td>GPIO</td><td>IN</td></tr><tr><td>72</td><td>M0</td><td>PM0</td><td>GPIO</td><td>IN</td></tr><tr><td>73</td><td>D11</td><td>PD11</td><td>GPIO</td><td>OUT</td></tr><tr><td>74</td><td>VDDIO</td><td></td><td></td><td></td></tr><tr><td>75</td><td>VSSIO</td><td></td><td></td><td></td></tr><tr><td>76</td><td>D9</td><td>PD9</td><td>GPIO</td><td>IN</td></tr><tr><td>77</td><td>D8</td><td>PD8</td><td>GPIO</td><td>IN</td></tr><tr><td>78</td><td>D7</td><td>PD7</td><td>GPIO</td><td>IN</td></tr><tr><td>79</td><td>D6</td><td>PD6</td><td>GPIO</td><td>IN</td></tr><tr><td>80</td><td>D5</td><td>PD5</td><td>GPIO</td><td>IN</td></tr><tr><td>81</td><td>D4</td><td>PD4</td><td>GPIO</td><td>IN</td></tr><tr><td>82</td><td>D3</td><td>PD3</td><td>GPIO</td><td>IN</td></tr><tr><td>83</td><td>VDDIO</td><td></td><td></td><td></td></tr><tr><td>84</td><td>D2</td><td>PD2</td><td>GPIO</td><td>IN</td></tr><tr><td>85</td><td>D1</td><td>PD1</td><td>GPIO</td><td>IN</td></tr><tr><td>86</td><td>D0</td><td>PD0</td><td>GPIO</td><td>IN</td></tr><tr><td>87</td><td>C13</td><td>PC13</td><td>LCD_R7</td><td></td></tr><tr><td>88</td><td>C12</td><td>PC12</td><td>LCD_R6</td><td></td></tr><tr><td>89</td><td>C11</td><td>PC11</td><td>LCD_R5</td><td></td></tr><tr><td>90</td><td>C10</td><td>PC10</td><td>LCD_R4</td><td></td></tr><tr><td>91</td><td>C7</td><td>PC7</td><td>GPIO</td><td>IN</td></tr><tr><td>92</td><td>C6</td><td>PC6</td><td>ADC0_CH0</td><td></td></tr><tr><td>93</td><td>D10</td><td>PD10</td><td>GPIO</td><td>OUT</td></tr><tr><td>94</td><td>DACVSS</td><td></td><td></td><td></td></tr><tr><td>95</td><td>DACVDD</td><td></td><td></td><td></td></tr><tr><td>96</td><td>ADC1_REFP</td><td></td><td></td><td></td></tr><tr><td>97</td><td>AVDD0</td><td></td><td></td><td></td></tr><tr><td>98</td><td>AVSS0</td><td></td><td></td><td></td></tr><tr><td>99</td><td>C9</td><td>PC9</td><td>LCD_R3</td><td></td></tr><tr><td>100</td><td>C8</td><td>PC8</td><td>GPIO</td><td>OUT</td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+</body>
+</html>

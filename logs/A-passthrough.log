@@ -1,0 +1,4 @@
+{'file': 'ref/101d2ea8df', 'line': '784', 'driver': 'x10y39.F2', 'intermediate': 'x13y41.F5', 'load': 'x13y42.D7', 'truth': 'F0F0', 'terms': '{"C": "x10y39.F2"}', 'flags': '', 'via_buf': 1}
+{'file': 'ref/101d2ea8df', 'line': '1279', 'driver': 'x10y39.F2', 'intermediate': 'x13y41.F5', 'load': 'x13y44.B5', 'truth': 'F0F0', 'terms': '{"C": "x10y39.F2"}', 'flags': '', 'via_buf': 1}
+{'file': 'ref/b23863583c', 'line': '787', 'driver': 'x19y56.F1', 'intermediate': 'x23y59.F2', 'load': 'x23y58.E4', 'truth': 'F0F0', 'terms': '{"C": "x19y56.F1"}', 'flags': '', 'via_buf': 1}
+{'file': 'ref/b23863583c', 'line': '2610', 'driver': 'x13y14.F4', 'intermediate': 'x13y15.F4', 'load': 'x13y13.A7', 'truth': 'F0F0 FF00', 'terms': '{"C": "x13y14.F4", "D": "x17y18.Q6"}', 'flags': 'MC1_FX1MUXRIP_N_S2 MC1_FX0MUXRIP_N_S2', 'via_buf': 1}

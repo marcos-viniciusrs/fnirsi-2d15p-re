@@ -1,0 +1,36 @@
+Parsed 193 EG4S20BG256 datasheet pins -> architecture/eg4s20bg256_pinmap.csv
+
+=== V07 IOB GROUPS (146 total) ===
+  ADC_CH1A                   IN    n= 8  sample=['x10y0.F0=Bank0:IO_BE7P(B12)', 'x10y0.F3=Bank0:IO_BE7N(C10)', 'x12y0.F0=Bank0:IO_BE8P(C11)', 'x12y0.F3=Bank0:IO_BE8N(A11)']
+  ADC_CH1B                   IN    n= 8  sample=['x28y0.F0=Bank0:IO_BE18P(A8)', 'x28y0.F3=Bank0:IO_BE18N(A7)', 'x29y0.F0=Bank0:IO_BE19P(C6)', 'x30y0.F0=Bank0:IO_BE20P(A5)']
+  ADC_CH2A                   IN    n= 8  sample=['x40y17.F0=Bank3:IO_R6/7', 'x40y17.F3=Bank3:IO_R6/7', 'x40y20.F0=Bank3:IO_R8/9', 'x40y20.F3=Bank3:IO_R8/9']
+  ADC_CH2B                   IN    n= 8  sample=['x40y32.F0=Bank3:IO_R12/13', 'x40y34.F0=Bank3:IO_R14/15', 'x40y44.F0=Bank3:IO_R17P(K5)', 'x40y44.F3=Bank3:IO_R17N(J6)']
+  DDS_DAC_OUT                OUT   n= 8  sample=['x2y0.A0=Bank0:IO_BE1P(E16)', 'x2y0.A1=Bank0:IO_BE1N(F16)', 'x21y0.A0=Bank0:IO_BE13P(C16)', 'x21y0.A1=Bank0:IO_BE13N(C15)']
+  DOMAIN_M3_17_21_IN         IN    n=17  sample=['x0y5.Q0=Bank1:IO_L17/18', 'x0y5.Q1=Bank1:IO_L17/18', 'x0y8.Q0=Bank1:IO_L16P(D14)', 'x0y8.Q1=Bank1:IO_L16N(D16)']
+  DOMAIN_M3_17_21_OUT        OUT   n=26  sample=['x28y71.A1=Bank2:x28y71', 'x29y71.A0=Bank2:x29y71', 'x29y71.A1=Bank2:x29y71', 'x31y71.A1=Bank2:IO_TE3N(P5)']
+  INTERNAL_SDRAM_ADDR_CTRL   OUT   n=20  sample=['x0y22.A0=INTERNAL:EG_PHY_SDRAM_2M_32', 'x0y22.A1=INTERNAL:EG_PHY_SDRAM_2M_32', 'x0y25.A0=INTERNAL:EG_PHY_SDRAM_2M_32', 'x0y25.A1=INTERNAL:EG_PHY_SDRAM_2M_32']
+  INTERNAL_SDRAM_CLK         OUT   n= 1  sample=['x40y40.A1=INTERNAL:EG_PHY_SDRAM_2M_32']
+  INTERNAL_SDRAM_DQ          INOUT n=32  sample=['x0y4.F0=INTERNAL:EG_PHY_SDRAM_2M_32.DQ', 'x0y4.F3=INTERNAL:EG_PHY_SDRAM_2M_32.DQ', 'x0y7.F0=INTERNAL:EG_PHY_SDRAM_2M_32.DQ', 'x0y7.F3=INTERNAL:EG_PHY_SDRAM_2M_32.DQ']
+  MCU_SPI_CS_N               IN    n= 1  sample=['x31y0.Q1=Bank0:IO_BE21N(B6)']
+  MCU_SPI_MISO               OUT   n= 1  sample=['x36y0.A0=Bank0:IO_BE25P(D5)']
+  MCU_SPI_MOSI               IN    n= 1  sample=['x29y0.Q1=Bank0:IO_BE19N(C7)']
+  USER_IN_OTHER              IN    n= 2  sample=['x0y59.Q0=Bank1:IO_L1P(P16)', 'x0y68.F0=Bank1:y68']
+  USER_OUT_OTHER             OUT   n= 5  sample=['x0y69.B4=Bank1:y68', 'x14y71.A1=Bank2:IO_TE15N(T15)', 'x40y0.A1=Bank0:x40y0', 'x40y2.A0=Bank3:IO_R1P(B3)']
+
+=== V07 10 CLOCK DOMAINS (total FFs=12006) ===
+  CLK0_MAIN_SYS    M_13_17_26  +L_8_16_22   FFs=8974 (fall= 0) chains=268 emb9=52
+  CLK1_DISPLAY_IO  M_3_17_21   +L_15_16_28  FFs=1352 (fall= 0) chains= 19 emb9= 6
+  CLK2_SPI_STROBE  M_0_6_24_29 +L_5_7_18    FFs= 492 (fall= 0) chains=  4 emb9= 0
+  CLK3_SDRAM_RD    M_0_4_24    +L_7_10_18   FFs= 443 (fall= 7) chains=  6 emb9= 2
+  CLK4_MEAS_CNT    M_2_4_25    +L_1_10_19   FFs= 354 (fall= 0) chains=  7 emb9= 0
+  CLK5_DDS         M_0_17_24   +L_7_16_18   FFs= 152 (fall= 0) chains=  1 emb9= 1
+  CLK6_AUX_IO      M_3_4_21    +L_10_15_28  FFs=  93 (fall= 0) chains=  5 emb9= 0
+  CLK7_SPI_SCLK    M_4_13_26   +L_8_10_22   FFs=  79 (fall=11) chains=  2 emb9= 1
+  CLK8_SDRAM_CH2   M_14_17_20  +L_9_16_27   FFs=  43 (fall= 0) chains=  2 emb9= 0
+  CLK9_SLOW_AUX    M_4_14_20   +L_9_10_27   FFs=  24 (fall= 0) chains=  1 emb9= 0
+
+=== V07 DSP COLUMN x=16 CLUSTERS (4) ===
+  {'dsp_cluster': 'DSP_C00', 'y_start': 0, 'y_end': 17, 'rows': 18, 'in_pins': 147, 'out_pins': 135, 'dominant_clks': 'L_15_16_28:39;M_3_17_21:33;L_7_16_18:8'}
+  {'dsp_cluster': 'DSP_C01', 'y_start': 19, 'y_end': 33, 'rows': 15, 'in_pins': 121, 'out_pins': 80, 'dominant_clks': 'M_3_17_21:42;L_8_16_22:8;M_13_17_26:7'}
+  {'dsp_cluster': 'DSP_C02', 'y_start': 37, 'y_end': 37, 'rows': 1, 'in_pins': 2, 'out_pins': 0, 'dominant_clks': 'L_8_16_22:1'}
+  {'dsp_cluster': 'DSP_C03', 'y_start': 40, 'y_end': 57, 'rows': 18, 'in_pins': 139, 'out_pins': 100, 'dominant_clks': 'L_8_16_22:21;M_0_6_24_29:16;M_13_17_26:12'}

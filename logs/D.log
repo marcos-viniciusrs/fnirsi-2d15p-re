@@ -1,0 +1,4 @@
+1.2.0.6 0x1000 FPGA_2D15P_V0.6.bin same False changed EC 1256 786544 ED ['0101', '0103'] headers  app 0xbb000 420832
+2.0.0.7 0x6b000 FPGA_2D15P_v0.7.bin same True changed EC 0 0 ED [] headers  app 0x1000 434112
+2.6.0.7 0x6b000 FPGA_2D15P_v0.7(251118).bin same True changed EC 0 0 ED [] headers  app 0x1000 434144
+2.7.0.7 0x6c000 FPGA_2D15P_v0.7(251118).bin same True changed EC 0 0 ED [] headers  app 0x1000 436672

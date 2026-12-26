@@ -1,0 +1,91 @@
+=== LED SIMULATION VERIFICATION ===
+{
+  "patched_E": 11,
+  "unpatched_E": 0,
+  "reset_fsm": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "counts_seq": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "rollover_trace": [
+    {
+      "phase": 0,
+      "hit": "0x6e3600",
+      "sr": 1,
+      "after": 0,
+      "shift_cnt": 1,
+      "rgb_led": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "phase": 1,
+      "hit": "0x6e3600",
+      "sr": 1,
+      "after": 0,
+      "shift_cnt": 2,
+      "rgb_led": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "phase": 2,
+      "hit": "0x6e3600",
+      "sr": 1,
+      "after": 0,
+      "shift_cnt": 0,
+      "rgb_led": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "phase": 3,
+      "hit": "0x6e3600",
+      "sr": 1,
+      "after": 0,
+      "shift_cnt": 1,
+      "rgb_led": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}
+
+=== V07 CARRY CHAINS SUMMARY ===
+patched_E=414 unpatched_E=0 chains=328 (L=120, M=208)
+top_patterns: [(('M', '666A'), 146), (('L', 'A55A/C33C'), 120), (('M', '999A'), 59), (('M', '999C'), 3)]
+longest chains:
+  {'chain_id': 'L160', 'x': 17, 'half': 'L', 'y_start': 35, 'n_start': 4, 'y_end': 39, 'n_end': 5, 'les': 18, 'active_outputs': 32, 'top_init': 'A55A/C33C', 'top_clk': 'M_2_4_25'}
+  {'chain_id': 'L177', 'x': 19, 'half': 'L', 'y_start': 33, 'n_start': 4, 'y_end': 37, 'n_end': 5, 'les': 18, 'active_outputs': 32, 'top_init': 'A55A/C33C', 'top_clk': 'L_1_10_19'}
+  {'chain_id': 'L211', 'x': 22, 'half': 'L', 'y_start': 37, 'n_start': 4, 'y_end': 41, 'n_end': 5, 'les': 18, 'active_outputs': 32, 'top_init': 'A55A/C33C', 'top_clk': 'M_2_4_25'}
+  {'chain_id': 'L225', 'x': 25, 'half': 'L', 'y_start': 37, 'n_start': 4, 'y_end': 41, 'n_end': 5, 'les': 18, 'active_outputs': 32, 'top_init': 'A55A/C33C', 'top_clk': 'M_2_4_25'}
+  {'chain_id': 'L062', 'x': 5, 'half': 'L', 'y_start': 11, 'n_start': 4, 'y_end': 14, 'n_end': 7, 'les': 16, 'active_outputs': 31, 'top_init': 'A55A/C33C', 'top_clk': 'L_7_16_18'}
+  {'chain_id': 'L215', 'x': 23, 'half': 'L', 'y_start': 14, 'n_start': 4, 'y_end': 17, 'n_end': 7, 'les': 16, 'active_outputs': 31, 'top_init': 'A55A/C33C', 'top_clk': 'L_8_16_22'}
+  {'chain_id': 'L230', 'x': 26, 'half': 'L', 'y_start': 29, 'n_start': 4, 'y_end': 32, 'n_end': 7, 'les': 16, 'active_outputs': 31, 'top_init': 'A55A/C33C', 'top_clk': 'M_13_17_26'}
+  {'chain_id': 'L098', 'x': 9, 'half': 'L', 'y_start': 51, 'n_start': 4, 'y_end': 54, 'n_end': 7, 'les': 16, 'active_outputs': 30, 'top_init': 'A55A/C33C', 'top_clk': 'L_8_16_22'}
+  {'chain_id': 'L245', 'x': 28, 'half': 'L', 'y_start': 40, 'n_start': 4, 'y_end': 43, 'n_end': 7, 'les': 16, 'active_outputs': 28, 'top_init': 'A55A/C33C', 'top_clk': 'M_2_4_25'}
+  {'chain_id': 'L279', 'x': 33, 'half': 'L', 'y_start': 62, 'n_start': 4, 'y_end': 65, 'n_end': 5, 'les': 14, 'active_outputs': 27, 'top_init': 'A55A/C33C', 'top_clk': 'M_13_17_26'}
+  {'chain_id': 'L288', 'x': 34, 'half': 'L', 'y_start': 63, 'n_start': 4, 'y_end': 66, 'n_end': 5, 'les': 14, 'active_outputs': 27, 'top_init': 'A55A/C33C', 'top_clk': 'L_8_16_22'}
+  {'chain_id': 'M290', 'x': 34, 'half': 'M', 'y_start': 41, 'n_start': 0, 'y_end': 49, 'n_end': 1, 'les': 34, 'active_outputs': 27, 'top_init': '666A', 'top_clk': 'M_13_17_26'}
+  {'chain_id': 'L296', 'x': 35, 'half': 'L', 'y_start': 61, 'n_start': 4, 'y_end': 64, 'n_end': 5, 'les': 14, 'active_outputs': 27, 'top_init': 'A55A/C33C', 'top_clk': 'L_8_16_22'}
+  {'chain_id': 'L017', 'x': 2, 'half': 'L', 'y_start': 23, 'n_start': 4, 'y_end': 26, 'n_end': 5, 'les': 14, 'active_outputs': 26, 'top_init': 'A55A/C33C', 'top_clk': 'L_10_15_28'}
+  {'chain_id': 'L253', 'x': 29, 'half': 'L', 'y_start': 36, 'n_start': 4, 'y_end': 39, 'n_end': 5, 'les': 14, 'active_outputs': 26, 'top_init': 'A55A/C33C', 'top_clk': 'L_8_16_22'}
+
+v06: patched_E=408 unpatched_E=0 chains=321 (L=117, M=204)

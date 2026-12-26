@@ -1,0 +1,14 @@
+{
+  "uart3_tx_ready": 1,
+  "gpioc7": 1,
+  "SPI_STAT": "0x0E",
+  "SPI0_data_size": 8,
+  "clock": "unknown",
+  "processor": "Cortex-M33 model",
+  "ram": "zero/default/perturbed",
+  "bases": {
+    "BIN": 4096,
+    "APP_VA": 73728,
+    "S": 536871320
+  }
+}

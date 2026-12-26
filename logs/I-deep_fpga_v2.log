@@ -1,0 +1,241 @@
+les.csv cols: ['lc', 'x', 'y', 'n', 's', 'f', 'fx', 'q', 'fp', 'fxp', 'qp', 'initf', 'initg', 'A', 'B', 'C', 'D', 'E', 'MI', 'cy', 'ram', 'sel_mi', 'sel_e', 'lut5', 'fxmode'] (15611 rows)
+iobs.csv cols: ['tile', 'pin', 'x', 'y', 'direction', 'group', 'ball_estimate', 'signal', 'peer'] (146 rows)
+carry_chains.csv cols: ['chain_id', 'x', 'half', 'y_start', 'n_start', 'y_end', 'n_end', 'les', 'active_outputs', 'top_init', 'top_clk'] (328 rows)
+
+=== ALL 93 USER IOBs IN v07 ===
+Total IOBs: 146, SDRAM-tagged: 53, Non-SDRAM: 93
+  tile=x0y5 | pin=Q0 | x=0 | y=5 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L17/18 | signal=x0y5.Q0 | peer=x1y3.MI7
+  tile=x0y5 | pin=Q1 | x=0 | y=5 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L17/18 | signal=x0y5.Q1 | peer=x1y3.MI5
+  tile=x0y8 | pin=Q0 | x=0 | y=8 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L16P(D14) | signal=x0y8.Q0 | peer=x1y5.MI3
+  tile=x0y8 | pin=Q1 | x=0 | y=8 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L16N(D16) | signal=x0y8.Q1 | peer=x1y5.MI5
+  tile=x0y10 | pin=Q1 | x=0 | y=10 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L15N(K16) | signal=x0y10.Q1 | peer=x1y7.MI6
+  tile=x0y11 | pin=Q0 | x=0 | y=11 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L15P(J16) | signal=x0y11.Q0 | peer=x1y7.MI7
+  tile=x0y11 | pin=Q1 | x=0 | y=11 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L15N(K16) | signal=x0y11.Q1 | peer=x1y6.MI3
+  tile=x0y14 | pin=Q0 | x=0 | y=14 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L14P(L16) | signal=x0y14.Q0 | peer=x1y11.MI4
+  tile=x0y14 | pin=Q1 | x=0 | y=14 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L14N(M16) | signal=x0y14.Q1 | peer=x27y15.MI1
+  tile=x0y26 | pin=Q1 | x=0 | y=26 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank1:IO_L10N(N16) | signal=x0y26.Q1 | peer=x1y21.MI6
+  tile=x0y59 | pin=Q0 | x=0 | y=59 | direction=IN | group=USER_IN_OTHER | ball_estimate=Bank1:IO_L1P(P16) | signal=x0y59.Q0 | peer=x40y41.A1
+  tile=x0y68 | pin=F0 | x=0 | y=68 | direction=IN | group=USER_IN_OTHER | ball_estimate=Bank1:y68 | signal=x0y68.F0 | peer=x2y29.C7 x3y29.D4 x3y29.D5 x3y27.MI0
+  tile=x2y71 | pin=Q1 | x=2 | y=71 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank2:IO_TE19N(R16) | signal=x2y71.Q1 | peer=x6y12.D4 x27y15.MI6
+  tile=x5y0 | pin=Q0 | x=5 | y=0 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank0:IO_BE2P(F12) | signal=x5y0.Q0 | peer=x7y1.MI1
+  tile=x5y0 | pin=Q1 | x=5 | y=0 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank0:IO_BE2N(E12) | signal=x5y0.Q1 | peer=x6y1.MI1
+  tile=x7y0 | pin=Q0 | x=7 | y=0 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank0:IO_BE4P(D11) | signal=x7y0.Q0 | peer=x7y1.MI7
+  tile=x7y0 | pin=Q1 | x=7 | y=0 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank0:IO_BE4N(D12) | signal=x7y0.Q1 | peer=x6y1.MI7
+  tile=x9y0 | pin=Q0 | x=9 | y=0 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank0:IO_BE5P(E11) | signal=x9y0.Q0 | peer=x7y1.MI5
+  tile=x9y0 | pin=Q1 | x=9 | y=0 | direction=IN | group=DOMAIN_M3_17_21_IN | ball_estimate=Bank0:IO_BE5N(E10) | signal=x9y0.Q1 | peer=x12y1.MI1
+  tile=x10y0 | pin=F0 | x=10 | y=0 | direction=IN | group=ADC_CH1A | ball_estimate=Bank0:IO_BE7P(B12) | signal=x10y0.F0 | peer=x18y47.B5
+  tile=x10y0 | pin=F3 | x=10 | y=0 | direction=IN | group=ADC_CH1A | ball_estimate=Bank0:IO_BE7N(C10) | signal=x10y0.F3 | peer=x17y48.B5
+  tile=x12y0 | pin=F0 | x=12 | y=0 | direction=IN | group=ADC_CH1A | ball_estimate=Bank0:IO_BE8P(C11) | signal=x12y0.F0 | peer=x17y48.D5
+  tile=x12y0 | pin=F3 | x=12 | y=0 | direction=IN | group=ADC_CH1A | ball_estimate=Bank0:IO_BE8N(A11) | signal=x12y0.F3 | peer=x18y47.A5
+  tile=x15y0 | pin=F3 | x=15 | y=0 | direction=IN | group=ADC_CH1A | ball_estimate=Bank0:IO_BE10N(C9) | signal=x15y0.F3 | peer=x18y47.D5
+  tile=x17y0 | pin=F0 | x=17 | y=0 | direction=IN | group=ADC_CH1A | ball_estimate=Bank0:IO_BE11P(A10) | signal=x17y0.F0 | peer=x18y47.C5
+  tile=x26y0 | pin=F0 | x=26 | y=0 | direction=IN | group=ADC_CH1A | ball_estimate=Bank0:IO_BE17P(A13) | signal=x26y0.F0 | peer=x17y48.C5
+  tile=x26y0 | pin=F3 | x=26 | y=0 | direction=IN | group=ADC_CH1A | ball_estimate=Bank0:IO_BE17N(A12) | signal=x26y0.F3 | peer=x17y48.A5
+  tile=x28y0 | pin=F0 | x=28 | y=0 | direction=IN | group=ADC_CH1B | ball_estimate=Bank0:IO_BE18P(A8) | signal=x28y0.F0 | peer=x29y45.D5
+  tile=x28y0 | pin=F3 | x=28 | y=0 | direction=IN | group=ADC_CH1B | ball_estimate=Bank0:IO_BE18N(A7) | signal=x28y0.F3 | peer=x29y45.C5
+  tile=x29y0 | pin=F0 | x=29 | y=0 | direction=IN | group=ADC_CH1B | ball_estimate=Bank0:IO_BE19P(C6) | signal=x29y0.F0 | peer=x29y45.B5
+  tile=x29y0 | pin=Q1 | x=29 | y=0 | direction=IN | group=MCU_SPI_MOSI | ball_estimate=Bank0:IO_BE19N(C7) | signal=x29y0.Q1 | peer=x22y6.MI4
+  tile=x30y0 | pin=F0 | x=30 | y=0 | direction=IN | group=ADC_CH1B | ball_estimate=Bank0:IO_BE20P(A5) | signal=x30y0.F0 | peer=x30y46.C5
+  tile=x30y0 | pin=F3 | x=30 | y=0 | direction=IN | group=ADC_CH1B | ball_estimate=Bank0:IO_BE20N(A6) | signal=x30y0.F3 | peer=x29y45.A5
+  tile=x31y0 | pin=F0 | x=31 | y=0 | direction=IN | group=ADC_CH1B | ball_estimate=Bank0:IO_BE21P(C5) | signal=x31y0.F0 | peer=x30y46.D5
+  tile=x31y0 | pin=Q1 | x=31 | y=0 | direction=IN | group=MCU_SPI_CS_N | ball_estimate=Bank0:IO_BE21N(B6) | signal=x31y0.Q1 | peer=x4y42.D6 x1y30.SR0 x1y31.SR0 x2y15.SR0
+  tile=x34y0 | pin=F0 | x=34 | y=0 | direction=IN | group=ADC_CH1B | ball_estimate=Bank0:IO_BE24P(A3) | signal=x34y0.F0 | peer=x30y46.A5
+  tile=x37y0 | pin=F0 | x=37 | y=0 | direction=IN | group=ADC_CH1B | ball_estimate=Bank0:IO_BE26P(C4) | signal=x37y0.F0 | peer=x30y46.B5
+  tile=x40y17 | pin=F0 | x=40 | y=17 | direction=IN | group=ADC_CH2A | ball_estimate=Bank3:IO_R6/7 | signal=x40y17.F0 | peer=x37y53.B5
+  tile=x40y17 | pin=F3 | x=40 | y=17 | direction=IN | group=ADC_CH2A | ball_estimate=Bank3:IO_R6/7 | signal=x40y17.F3 | peer=x37y53.A5
+  tile=x40y20 | pin=F0 | x=40 | y=20 | direction=IN | group=ADC_CH2A | ball_estimate=Bank3:IO_R8/9 | signal=x40y20.F0 | peer=x37y53.D5
+  tile=x40y20 | pin=F3 | x=40 | y=20 | direction=IN | group=ADC_CH2A | ball_estimate=Bank3:IO_R8/9 | signal=x40y20.F3 | peer=x37y53.C5
+  tile=x40y26 | pin=F0 | x=40 | y=26 | direction=IN | group=ADC_CH2A | ball_estimate=Bank3:IO_R11P(H1) | signal=x40y26.F0 | peer=x37y54.B5
+  tile=x40y26 | pin=F3 | x=40 | y=26 | direction=IN | group=ADC_CH2A | ball_estimate=Bank3:IO_R11N(H5) | signal=x40y26.F3 | peer=x37y54.A5
+  tile=x40y29 | pin=F0 | x=40 | y=29 | direction=IN | group=ADC_CH2A | ball_estimate=Bank3:IO_R12P(K1) | signal=x40y29.F0 | peer=x37y54.D5
+  tile=x40y32 | pin=F0 | x=40 | y=32 | direction=IN | group=ADC_CH2B | ball_estimate=Bank3:IO_R12/13 | signal=x40y32.F0 | peer=x36y58.D5
+  tile=x40y34 | pin=F0 | x=40 | y=34 | direction=IN | group=ADC_CH2B | ball_estimate=Bank3:IO_R14/15 | signal=x40y34.F0 | peer=x36y58.B5
+  tile=x40y34 | pin=F3 | x=40 | y=34 | direction=IN | group=ADC_CH2A | ball_estimate=Bank3:IO_R14/15 | signal=x40y34.F3 | peer=x37y54.C5
+  tile=x40y44 | pin=F0 | x=40 | y=44 | direction=IN | group=ADC_CH2B | ball_estimate=Bank3:IO_R17P(K5) | signal=x40y44.F0 | peer=x37y59.B5
+  tile=x40y44 | pin=F3 | x=40 | y=44 | direction=IN | group=ADC_CH2B | ball_estimate=Bank3:IO_R17N(J6) | signal=x40y44.F3 | peer=x37y59.D5
+  tile=x40y47 | pin=F0 | x=40 | y=47 | direction=IN | group=ADC_CH2B | ball_estimate=Bank3:IO_R18P(P1) | signal=x40y47.F0 | peer=x36y58.C5
+  tile=x40y52 | pin=F3 | x=40 | y=52 | direction=IN | group=ADC_CH2B | ball_estimate=Bank3:IO_R19/20 | signal=x40y52.F3 | peer=x37y59.A5
+  tile=x40y56 | pin=F0 | x=40 | y=56 | direction=IN | group=ADC_CH2B | ball_estimate=Bank3:IO_R21P(K6) | signal=x40y56.F0 | peer=x36y58.A5
+  tile=x40y56 | pin=F3 | x=40 | y=56 | direction=IN | group=ADC_CH2B | ball_estimate=Bank3:IO_R21N(M3) | signal=x40y56.F3 | peer=x37y59.C5
+  tile=x0y69 | pin=B4 | x=0 | y=69 | direction=OUT | group=USER_OUT_OTHER | ball_estimate=Bank1:y68 | signal=x0y69.CLKM_3_4_21
+  tile=x2y0 | pin=A0 | x=2 | y=0 | direction=OUT | group=DDS_DAC_OUT | ball_estimate=Bank0:IO_BE1P(E16) | signal=x9y5.Q7 | peer=L_7_16_18
+  tile=x2y0 | pin=A1 | x=2 | y=0 | direction=OUT | group=DDS_DAC_OUT | ball_estimate=Bank0:IO_BE1N(F16) | signal=x9y5.Q6 | peer=L_7_16_18
+  tile=x14y71 | pin=A1 | x=14 | y=71 | direction=OUT | group=USER_OUT_OTHER | ball_estimate=Bank2:IO_TE15N(T15) | signal=x9y6.F0
+  tile=x21y0 | pin=A0 | x=21 | y=0 | direction=OUT | group=DDS_DAC_OUT | ball_estimate=Bank0:IO_BE13P(C16) | signal=x18y3.Q2 | peer=M_0_17_24
+  tile=x21y0 | pin=A1 | x=21 | y=0 | direction=OUT | group=DDS_DAC_OUT | ball_estimate=Bank0:IO_BE13N(C15) | signal=x18y3.Q3 | peer=M_0_17_24
+  tile=x22y0 | pin=A0 | x=22 | y=0 | direction=OUT | group=DDS_DAC_OUT | ball_estimate=Bank0:IO_BE14P(B14) | signal=x15y6.Q2 | peer=M_0_17_24
+  tile=x22y0 | pin=A1 | x=22 | y=0 | direction=OUT | group=DDS_DAC_OUT | ball_estimate=Bank0:IO_BE14N(A14) | signal=x20y5.Q1 | peer=M_0_17_24
+  tile=x23y0 | pin=A0 | x=23 | y=0 | direction=OUT | group=DDS_DAC_OUT | ball_estimate=Bank0:IO_BE15P(B16) | signal=x20y5.Q0 | peer=M_0_17_24
+  tile=x23y0 | pin=A1 | x=23 | y=0 | direction=OUT | group=DDS_DAC_OUT | ball_estimate=Bank0:IO_BE15N(B15) | signal=x18y3.Q0 | peer=M_0_17_24
+  tile=x28y71 | pin=A1 | x=28 | y=71 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank2:x28y71 | signal=x18y5.Q6 | peer=L_15_16_28
+  tile=x29y71 | pin=A0 | x=29 | y=71 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank2:x29y71 | signal=x19y3.Q3 | peer=M_3_17_21
+  tile=x29y71 | pin=A1 | x=29 | y=71 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank2:x29y71 | signal=x19y2.Q2 | peer=M_3_17_21
+  tile=x31y71 | pin=A1 | x=31 | y=71 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank2:IO_TE3N(P5) | signal=x19y3.Q2 | peer=M_3_17_21
+  tile=x36y0 | pin=A0 | x=36 | y=0 | direction=OUT | group=MCU_SPI_MISO | ball_estimate=Bank0:IO_BE25P(D5) | signal=x34y32.F7
+  tile=x40y0 | pin=A1 | x=40 | y=0 | direction=OUT | group=USER_OUT_OTHER | ball_estimate=Bank0:x40y0 | signal=x38y68.F2
+  tile=x40y2 | pin=A0 | x=40 | y=2 | direction=OUT | group=USER_OUT_OTHER | ball_estimate=Bank3:IO_R1P(B3) | signal=x5y61.Q0 | peer=M_3_4_21
+  tile=x40y2 | pin=A1 | x=40 | y=2 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R1N(D3) | signal=x18y2.Q4 | peer=L_15_16_28
+  tile=x40y5 | pin=A0 | x=40 | y=5 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R2P(E3) | signal=x18y2.Q2 | peer=M_3_17_21
+  tile=x40y10 | pin=A1 | x=40 | y=10 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R4N(A2) | signal=x19y2.Q3 | peer=M_3_17_21
+  tile=x40y13 | pin=A0 | x=40 | y=13 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R5P(C3) | signal=x18y5.Q4 | peer=L_15_16_28
+  tile=x40y13 | pin=A1 | x=40 | y=13 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R5N(C2) | signal=x18y5.Q5 | peer=L_15_16_28
+  tile=x40y16 | pin=A0 | x=40 | y=16 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R6/7 | signal=x18y2.Q0 | peer=M_3_17_21
+  tile=x40y16 | pin=A1 | x=40 | y=16 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R6/7 | signal=x19y3.Q7 | peer=L_15_16_28
+  tile=x40y23 | pin=A0 | x=40 | y=23 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R10P(G1) | signal=x18y5.Q7 | peer=L_15_16_28
+  tile=x40y23 | pin=A1 | x=40 | y=23 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R10N(G3) | signal=x18y4.Q6 | peer=L_15_16_28
+  tile=x40y29 | pin=A1 | x=40 | y=29 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R12N(J1) | signal=x17y2.Q2 | peer=M_3_17_21
+  tile=x40y35 | pin=A0 | x=40 | y=35 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R14/15 | signal=x17y2.Q0 | peer=M_3_17_21
+  tile=x40y41 | pin=A1 | x=40 | y=41 | direction=OUT | group=USER_OUT_OTHER | ball_estimate=Bank3:IO_R16N(K2) | signal=x0y59.Q0
+  tile=x40y50 | pin=A0 | x=40 | y=50 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:y50 | signal=x23y11.Q6 | peer=L_15_16_28
+  tile=x40y53 | pin=A0 | x=40 | y=53 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R19/20 | signal=x14y6.Q0 | peer=M_3_17_21
+  tile=x40y53 | pin=A1 | x=40 | y=53 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R19/20 | signal=x17y5.Q2 | peer=M_3_17_21
+  tile=x40y58 | pin=A0 | x=40 | y=58 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R22/L4 | signal=x18y4.Q0 | peer=M_3_17_21
+  tile=x40y58 | pin=A1 | x=40 | y=58 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R22/L4 | signal=x39y23.Q0 | peer=M_3_17_21
+  tile=x40y59 | pin=A1 | x=40 | y=59 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R22/L4 | signal=x19y5.Q6 | peer=L_15_16_28
+  tile=x40y62 | pin=A1 | x=40 | y=62 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R23N(N4) | signal=x34y14.Q3 | peer=M_3_17_21
+  tile=x40y65 | pin=A0 | x=40 | y=65 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R24P(N1) | signal=x19y5.Q7 | peer=L_15_16_28
+  tile=x40y65 | pin=A1 | x=40 | y=65 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:IO_R24N(M1) | signal=x17y4.Q2 | peer=M_3_17_21
+  tile=x40y67 | pin=A0 | x=40 | y=67 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:y68 | signal=x18y4.Q2 | peer=M_3_17_21
+  tile=x40y67 | pin=A1 | x=40 | y=67 | direction=OUT | group=DOMAIN_M3_17_21_OUT | ball_estimate=Bank3:y68 | signal=x17y5.Q0 | peer=M_3_17_21
+
+=== CARRY CHAINS IN CLK1_DISPLAY_IO / CLK6_AUX_IO / CLK9_SLOW_AUX / CLK4_MEAS_CNT ===
+
+=== CLK1_DISPLAY_IO DETAILED ANALYSIS ===
+CLK1_DISPLAY_IO LEs: 0
+Top CLK1 SR nets: []
+Top CLK1 CE nets: []
+
+=== CLK6_AUX_IO COMPLETE DUMP (all LEs with clk in CLK6) ===
+CLK6_AUX_IO LEs: 0
+
+=== CLK9_SLOW_AUX COMPLETE DUMP ===
+CLK9_SLOW_AUX LEs: 0
+
+=== UNMATCHED MI ENTRIES IN unmatched.csv ===
+Total unmatched rows: 17854, dst breakdown: [('CLK0', 2589), ('CLK1', 2134), ('CLKN_S0', 2134), ('CLKN_S1', 2134), ('CLKN_S2', 2134), ('CLKN_S3', 2134), ('CLK_S0', 1865), ('E4', 762), ('E6', 529), ('E5', 369), ('CLK_S3', 324), ('E7', 300), ('CLK_S1', 223), ('CLK_S2', 223)]
+
+=== SPECIFIC 9 MISSING MI FF TILES IN les.csv AND unmatched.csv ===
+  LE: lc=x1y13.LE0 x=1 y=13 n=0 s=0 f=x1y13.F0 fx=x1y13.FX0 q=x1y13.Q0 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x2y12.Q1 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x1y13.LE1 x=1 y=13 n=1 s=0 f=x1y13.F1 fx=x1y13.FX1 q=x1y13.Q1 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x2y12.Q2 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x1y13.LE2 x=1 y=13 n=2 s=1 f=x1y13.F2 fx=x1y13.FX2 q=x1y13.Q2 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x2y13.Q1 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x1y13.LE3 x=1 y=13 n=3 s=1 f=x1y13.F3 fx=x1y13.FX3 q=x1y13.Q3 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x2y12.Q5 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x1y13.LE4 x=1 y=13 n=4 s=2 f=x1y13.F4 fx=x1y13.FX4 q=x1y13.Q4 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x3y14.LE0 x=3 y=14 n=0 s=0 f=x3y14.F0 fx=x3y14.FX0 q=x3y14.Q0 fp=1 fxp=0 qp=1 initf=CCF0 initg=0000 A=? B=x9y17.Q5 C=x3y14.Q0 D=x6y27.F3 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x3y14.LE2 x=3 y=14 n=2 s=1 f=x3y14.F2 fx=x3y14.FX2 q=x3y14.Q2 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x3y14.LE6 x=3 y=14 n=6 s=3 f=x3y14.F6 fx=x3y14.FX6 q=x3y14.Q6 fp=1 fxp=0 qp=1 initf=33F0 initg=33F0 A=? B=x1y13.Q0 C=x2y15.Q7 D=x21y12.Q0 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x3y14.LE7 x=3 y=14 n=7 s=3 f=x3y14.F7 fx=x3y14.FX7 q=x3y14.Q7 fp=1 fxp=0 qp=1 initf=CCF0 initg=CCF0 A=? B=x3y12.Q3 C=x2y13.Q4 D=x21y12.Q0 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x4y54.LE0 x=4 y=54 n=0 s=0 f=x4y54.F0 fx=x4y54.FX0 q=x4y54.Q0 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x2y16.F5 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x4y54.LE1 x=4 y=54 n=1 s=0 f=x4y54.F1 fx=x4y54.FX1 q=x4y54.Q1 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x5y59.F4 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x4y54.LE2 x=4 y=54 n=2 s=1 f=x4y54.F2 fx=x4y54.FX2 q=x4y54.Q2 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x9y55.F5 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x4y54.LE3 x=4 y=54 n=3 s=1 f=x4y54.F3 fx=x4y54.FX3 q=x4y54.Q3 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x5y59.F4 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x4y54.LE4 x=4 y=54 n=4 s=2 f=x4y54.F4 fx=x4y54.FX4 q=x4y54.Q4 fp=1 fxp=0 qp=1 initf=FFF0 initg=FFF0 A=? B=? C=x4y52.Q0 D=x4y53.Q2 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x4y54.LE5 x=4 y=54 n=5 s=2 f=x4y54.F5 fx=x4y54.FX5 q=x4y54.Q5 fp=1 fxp=0 qp=1 initf=FFF0 initg=FFF0 A=? B=? C=x4y52.Q3 D=x4y53.Q2 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x4y54.LE6 x=4 y=54 n=6 s=3 f=x4y54.F6 fx=x4y54.FX6 q=x4y54.Q6 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x4y54.LE7 x=4 y=54 n=7 s=3 f=x4y54.F7 fx=x4y54.FX7 q=x4y54.Q7 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x5y54.Q7 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x13y15.LE0 x=13 y=15 n=0 s=0 f=x13y15.F0 fx=x13y15.FX0 q=x13y15.Q0 fp=1 fxp=0 qp=1 initf=0002 initg=0000 A=x20y16.Q4 B=x19y17.Q3 C=x14y17.Q4 D=x17y17.Q0 E=? MI=x13y15.Q1 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x13y15.LE1 x=13 y=15 n=1 s=0 f=x13y15.F1 fx=x13y15.FX1 q=x13y15.Q1 fp=1 fxp=0 qp=1 initf=F0CC initg=0000 A=? B=x13y14.Q5 C=x13y14.Q4 D=x14y14.Q0 E=? MI=x18y11.Q0 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x13y15.LE2 x=13 y=15 n=2 s=1 f=x13y15.F2 fx=x13y15.FX2 q=x13y15.Q2 fp=1 fxp=0 qp=1 initf=0002 initg=0000 A=x13y15.F3 B=x11y26.Q0 C=x11y26.Q1 D=x10y22.Q6 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x13y15.LE3 x=13 y=15 n=3 s=1 f=x13y15.F3 fx=x13y15.FX3 q=x13y15.Q3 fp=1 fxp=0 qp=1 initf=0001 initg=0000 A=x10y22.Q7 B=x11y18.Q6 C=x11y18.Q7 D=x13y18.Q7 E=? MI=x12y5.Q0 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x13y15.LE4 x=13 y=15 n=4 s=2 f=x13y15.F4 fx=x13y15.FX4 q=x13y15.Q4 fp=1 fxp=0 qp=1 initf=FC30 initg=FC30 A=? B=x16y16.Q5 C=x16y16.Q0 D=x14y15.FX6 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x13y15.LE5 x=13 y=15 n=5 s=2 f=x13y15.F5 fx=x13y15.FX5 q=x13y15.Q5 fp=1 fxp=0 qp=1 initf=FC30 initg=FC30 A=? B=x16y16.Q5 C=x16y16.Q1 D=x14y15.F7 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x13y15.LE6 x=13 y=15 n=6 s=3 f=x13y15.F6 fx=x13y15.FX6 q=x13y15.Q6 fp=1 fxp=0 qp=1 initf=FCF0 initg=FCF0 A=? B=x10y22.Q6 C=x20y28.Q0 D=x17y15.F2 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x13y15.LE7 x=13 y=15 n=7 s=3 f=x13y15.F7 fx=x13y15.FX7 q=x13y15.Q7 fp=1 fxp=0 qp=1 initf=FCCC initg=FCCC A=? B=x10y22.Q7 C=x20y28.Q1 D=x13y15.F2 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x14y7.LE0 x=14 y=7 n=0 s=0 f=x14y7.F0 fx=x14y7.FX0 q=x14y7.Q0 fp=1 fxp=0 qp=1 initf=FFF0 initg=0000 A=? B=? C=x13y7.Q2 D=x13y8.Q2 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x14y7.LE1 x=14 y=7 n=1 s=0 f=x14y7.F1 fx=x14y7.FX1 q=x14y7.Q1 fp=1 fxp=0 qp=1 initf=FFF0 initg=0000 A=? B=? C=x13y7.Q6 D=x13y8.Q2 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x14y7.LE2 x=14 y=7 n=2 s=1 f=x14y7.F2 fx=x14y7.FX2 q=x14y7.Q2 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x13y9.Q7 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x14y7.LE3 x=14 y=7 n=3 s=1 f=x14y7.F3 fx=x14y7.FX3 q=x14y7.Q3 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x15y7.Q7 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x14y7.LE6 x=14 y=7 n=6 s=3 f=x14y7.F6 fx=x14y7.FX6 q=x14y7.Q6 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x15y13.LE2 x=15 y=13 n=2 s=1 f=x15y13.F2 fx=x15y13.FX2 q=x15y13.Q2 fp=1 fxp=0 qp=1 initf=F0CC initg=0000 A=? B=x13y15.Q7 C=x15y15.Q3 D=x14y14.Q0 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x15y13.LE3 x=15 y=13 n=3 s=1 f=x15y13.F3 fx=x15y13.FX3 q=x15y13.Q3 fp=1 fxp=0 qp=1 initf=F0CC initg=0000 A=? B=x15y14.Q3 C=x15y14.Q2 D=x14y14.Q0 E=? MI=x14y18.Q4 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x15y13.LE4 x=15 y=13 n=4 s=2 f=x15y13.F4 fx=x15y13.FX4 q=x15y13.Q4 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x17y13.Q6 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x15y13.LE5 x=15 y=13 n=5 s=2 f=x15y13.F5 fx=x15y13.FX5 q=x15y13.Q5 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x17y13.Q7 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x15y13.LE6 x=15 y=13 n=6 s=3 f=x15y13.F6 fx=x15y13.FX6 q=x15y13.Q6 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x18y16.Q5 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x15y13.LE7 x=15 y=13 n=7 s=3 f=x15y13.F7 fx=x15y13.FX7 q=x15y13.Q7 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x18y14.Q5 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x21y21.LE0 x=21 y=21 n=0 s=0 f=x21y21.F0 fx=x21y21.FX0 q=x21y21.Q0 fp=1 fxp=0 qp=1 initf=F053 initg=0000 A=x8y4.Q7 B=x8y58.Q7 C=x30y18.F7 D=x26y21.Q0 E=? MI=x20y29.Q0 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x21y21.LE2 x=21 y=21 n=2 s=1 f=x21y21.F2 fx=x21y21.FX2 q=x21y21.Q2 fp=1 fxp=0 qp=1 initf=F000 initg=0000 A=? B=? C=x21y16.Q6 D=x25y20.Q5 E=? MI=x20y21.FX5 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x21y21.LE3 x=21 y=21 n=3 s=1 f=x21y21.F3 fx=x21y21.FX3 q=x21y21.Q3 fp=1 fxp=0 qp=1 initf=F000 initg=0000 A=? B=? C=x21y16.Q6 D=x26y19.Q6 E=? MI=x20y21.F5 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x21y21.LE4 x=21 y=21 n=4 s=2 f=x21y21.F4 fx=x21y21.FX4 q=x21y21.Q4 fp=0 fxp=1 qp=0 initf=0000 initg=AAAA A=x20y21.F6 B=? C=? D=? E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=1
+  LE: lc=x21y21.LE6 x=21 y=21 n=6 s=3 f=x21y21.F6 fx=x21y21.FX6 q=x21y21.Q6 fp=1 fxp=0 qp=1 initf=AC0F initg=AC0F A=x22y20.F6 B=x20y22.F0 C=x22y19.Q1 D=x22y19.Q0 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x21y21.LE7 x=21 y=21 n=7 s=3 f=x21y21.F7 fx=x21y21.FX7 q=x21y21.Q7 fp=1 fxp=0 qp=1 initf=0F00 initg=0F00 A=? B=? C=x21y19.Q7 D=x28y8.Q4 E=? MI=x26y16.Q0 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x23y20.LE0 x=23 y=20 n=0 s=0 f=x23y20.F0 fx=x23y20.FX0 q=x23y20.Q0 fp=1 fxp=0 qp=1 initf=00F0 initg=0000 A=? B=? C=x25y5.Q4 D=x17y52.Q6 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x23y20.LE1 x=23 y=20 n=1 s=0 f=x23y20.F1 fx=x23y20.FX1 q=x23y20.Q1 fp=1 fxp=0 qp=1 initf=FD20 initg=0000 A=x28y8.Q4 B=x22y18.Q0 C=x21y19.Q7 D=x23y20.Q1 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x23y20.LE2 x=23 y=20 n=2 s=1 f=x23y20.F2 fx=x23y20.FX2 q=x23y20.Q2 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x20y20.Q4 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x23y20.LE3 x=23 y=20 n=3 s=1 f=x23y20.F3 fx=x23y20.FX3 q=x23y20.Q3 fp=0 fxp=0 qp=1 initf=0000 initg=0000 A=? B=? C=? D=? E=? MI=x26y27.Q1 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x23y20.LE4 x=23 y=20 n=4 s=2 f=x23y20.F4 fx=x23y20.FX4 q=x23y20.Q4 fp=0 fxp=1 qp=1 initf=0000 initg=AAAA A=x23y23.Q3 B=? C=? D=? E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=1
+  LE: lc=x23y20.LE6 x=23 y=20 n=6 s=3 f=x23y20.F6 fx=x23y20.FX6 q=x23y20.Q6 fp=1 fxp=0 qp=1 initf=335F initg=335F A=x21y20.Q5 B=x26y23.Q1 C=x27y21.Q1 D=x21y16.Q6 E=? MI=x29y34.Q6 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x23y20.LE7 x=23 y=20 n=7 s=3 f=x23y20.F7 fx=x23y20.FX7 q=x23y20.Q7 fp=1 fxp=0 qp=1 initf=F000 initg=F000 A=? B=? C=x21y16.Q6 D=x25y23.Q5 E=? MI=x21y20.Q7 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x25y21.LE0 x=25 y=21 n=0 s=0 f=x25y21.F0 fx=x25y21.FX0 q=x25y21.Q0 fp=0 fxp=0 qp=0 initf=000A initg=0000 A=0 B=? C=? D=? E=? MI=? cy=1 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x25y21.LE1 x=25 y=21 n=1 s=0 f=x25y21.F1 fx=x25y21.FX1 q=x25y21.Q1 fp=1 fxp=0 qp=1 initf=666A initg=0000 A=x25y21.Q1 B=? C=? D=? E=? MI=? cy=1 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x25y21.LE2 x=25 y=21 n=2 s=1 f=x25y21.F2 fx=x25y21.FX2 q=x25y21.Q2 fp=1 fxp=0 qp=1 initf=666A initg=0000 A=x25y21.Q2 B=0 C=? D=? E=? MI=? cy=1 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x25y21.LE3 x=25 y=21 n=3 s=1 f=x25y21.F3 fx=x25y21.FX3 q=x25y21.Q3 fp=1 fxp=0 qp=1 initf=666A initg=0000 A=x25y21.Q3 B=0 C=? D=? E=? MI=? cy=1 ram=0 sel_mi=0 sel_e=0 lut5=0 fxmode=0
+  LE: lc=x25y21.LE4 x=25 y=21 n=4 s=2 f=x25y21.F4 fx=x25y21.FX4 q=x25y21.Q4 fp=1 fxp=0 qp=1 initf=F053 initg=F053 A=x8y8.Q7 B=x8y62.Q7 C=x28y20.F5 D=x22y23.F3 E=? MI=x27y22.FX4 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x25y21.LE5 x=25 y=21 n=5 s=2 f=x25y21.F5 fx=x25y21.FX5 q=x25y21.Q5 fp=1 fxp=0 qp=1 initf=F000 initg=F000 A=? B=? C=x27y22.Q0 D=x21y20.Q5 E=? MI=x27y23.FX4 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x25y21.LE6 x=25 y=21 n=6 s=3 f=x25y21.F6 fx=x25y21.FX6 q=x25y21.Q6 fp=1 fxp=0 qp=1 initf=CCA0 initg=CCA0 A=x21y20.Q5 B=x26y22.Q3 C=x27y20.Q3 D=x21y16.Q6 E=? MI=? cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  LE: lc=x25y21.LE7 x=25 y=21 n=7 s=3 f=x25y21.F7 fx=x25y21.FX7 q=x25y21.Q7 fp=1 fxp=0 qp=1 initf=CCA0 initg=CCA0 A=x21y20.Q5 B=x26y23.Q0 C=x27y21.Q0 D=x21y16.Q6 E=? MI=x26y30.Q1 cy=0 ram=0 sel_mi=0 sel_e=0 lut5=1 fxmode=0
+  UNM: x=1 y=13 dst=CLK0 code=280 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLK0 code=136 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLK0 code=136 reason=different_descriptor
+  UNM: x=13 y=15 dst=CLK0 code=136 reason=different_descriptor
+  UNM: x=14 y=7 dst=CLK0 code=408 reason=different_descriptor
+  UNM: x=15 y=13 dst=CLK0 code=136 reason=different_descriptor
+  UNM: x=21 y=21 dst=CLK0 code=136 reason=different_descriptor
+  UNM: x=23 y=20 dst=CLK0 code=408 reason=different_descriptor
+  UNM: x=25 y=21 dst=CLK0 code=408 reason=different_descriptor
+  UNM: x=1 y=13 dst=CLK1 code=136 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLK1 code=128 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLK1 code=128 reason=different_descriptor
+  UNM: x=13 y=15 dst=CLK1 code=193 reason=different_descriptor
+  UNM: x=14 y=7 dst=CLK1 code=128 reason=different_descriptor
+  UNM: x=15 y=13 dst=CLK1 code=193 reason=different_descriptor
+  UNM: x=21 y=21 dst=CLK1 code=193 reason=different_descriptor
+  UNM: x=23 y=20 dst=CLK1 code=128 reason=different_descriptor
+  UNM: x=25 y=21 dst=CLK1 code=128 reason=different_descriptor
+  UNM: x=1 y=13 dst=CLKN_S0 code=136 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLKN_S0 code=128 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLKN_S0 code=128 reason=different_descriptor
+  UNM: x=13 y=15 dst=CLKN_S0 code=193 reason=different_descriptor
+  UNM: x=14 y=7 dst=CLKN_S0 code=128 reason=different_descriptor
+  UNM: x=15 y=13 dst=CLKN_S0 code=193 reason=different_descriptor
+  UNM: x=21 y=21 dst=CLKN_S0 code=193 reason=different_descriptor
+  UNM: x=23 y=20 dst=CLKN_S0 code=128 reason=different_descriptor
+  UNM: x=25 y=21 dst=CLKN_S0 code=128 reason=different_descriptor
+  UNM: x=1 y=13 dst=CLKN_S1 code=136 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLKN_S1 code=128 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLKN_S1 code=128 reason=different_descriptor
+  UNM: x=13 y=15 dst=CLKN_S1 code=193 reason=different_descriptor
+  UNM: x=14 y=7 dst=CLKN_S1 code=128 reason=different_descriptor
+  UNM: x=15 y=13 dst=CLKN_S1 code=193 reason=different_descriptor
+  UNM: x=21 y=21 dst=CLKN_S1 code=193 reason=different_descriptor
+  UNM: x=23 y=20 dst=CLKN_S1 code=128 reason=different_descriptor
+  UNM: x=25 y=21 dst=CLKN_S1 code=128 reason=different_descriptor
+  UNM: x=1 y=13 dst=CLKN_S2 code=136 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLKN_S2 code=128 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLKN_S2 code=128 reason=different_descriptor
+  UNM: x=13 y=15 dst=CLKN_S2 code=193 reason=different_descriptor
+  UNM: x=14 y=7 dst=CLKN_S2 code=128 reason=different_descriptor
+  UNM: x=15 y=13 dst=CLKN_S2 code=193 reason=different_descriptor
+  UNM: x=21 y=21 dst=CLKN_S2 code=193 reason=different_descriptor
+  UNM: x=23 y=20 dst=CLKN_S2 code=128 reason=different_descriptor
+  UNM: x=25 y=21 dst=CLKN_S2 code=128 reason=different_descriptor
+  UNM: x=1 y=13 dst=CLKN_S3 code=136 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLKN_S3 code=128 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLKN_S3 code=128 reason=different_descriptor
+  UNM: x=13 y=15 dst=CLKN_S3 code=193 reason=different_descriptor
+  UNM: x=14 y=7 dst=CLKN_S3 code=128 reason=different_descriptor
+  UNM: x=15 y=13 dst=CLKN_S3 code=193 reason=different_descriptor
+  UNM: x=21 y=21 dst=CLKN_S3 code=193 reason=different_descriptor
+  UNM: x=23 y=20 dst=CLKN_S3 code=128 reason=different_descriptor
+  UNM: x=25 y=21 dst=CLKN_S3 code=128 reason=different_descriptor
+  UNM: x=1 y=13 dst=CLK_S0 code=2 reason=different_descriptor
+  UNM: x=13 y=15 dst=CLK_S0 code=2 reason=different_descriptor
+  UNM: x=14 y=7 dst=CLK_S0 code=2 reason=different_descriptor
+  UNM: x=15 y=13 dst=CLK_S0 code=2 reason=different_descriptor
+  UNM: x=21 y=21 dst=CLK_S0 code=2 reason=different_descriptor
+  UNM: x=23 y=20 dst=CLK_S0 code=2 reason=different_descriptor
+  UNM: x=25 y=21 dst=CLK_S0 code=2 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLK_S1 code=2 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLK_S1 code=2 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLK_S2 code=1 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLK_S2 code=1 reason=different_descriptor
+  UNM: x=3 y=14 dst=CLK_S3 code=2 reason=different_descriptor
+  UNM: x=4 y=54 dst=CLK_S3 code=2 reason=different_descriptor

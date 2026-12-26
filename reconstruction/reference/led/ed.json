@@ -1,0 +1,15 @@
+{
+  "stage": "A0",
+  "device_id": "0a014c35",
+  "source": "led.bit",
+  "frames": 1259,
+  "bit_order": "MSB0",
+  "cells": [],
+  "nets": [],
+  "unresolved": [
+    "physical sites",
+    "clock",
+    "ports",
+    "routing"
+  ]
+}

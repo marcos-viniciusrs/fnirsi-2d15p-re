@@ -1,0 +1,49 @@
+[
+  {
+    "url": "https://api.github.com/repos/awto-au/pluribus/issues/comments/5015484112",
+    "html_url": "https://github.com/awto-au/pluribus/issues/67#issuecomment-5015484112",
+    "issue_url": "https://api.github.com/repos/awto-au/pluribus/issues/67",
+    "id": 5015484112,
+    "node_id": "IC_kwDOTJKArc8AAAABKvI20A",
+    "user": {
+      "login": "awto-au",
+      "id": 202906,
+      "node_id": "MDQ6VXNlcjIwMjkwNg==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/202906?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/awto-au",
+      "html_url": "https://github.com/awto-au",
+      "followers_url": "https://api.github.com/users/awto-au/followers",
+      "following_url": "https://api.github.com/users/awto-au/following{/other_user}",
+      "gists_url": "https://api.github.com/users/awto-au/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/awto-au/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/awto-au/subscriptions",
+      "organizations_url": "https://api.github.com/users/awto-au/orgs",
+      "repos_url": "https://api.github.com/users/awto-au/repos",
+      "events_url": "https://api.github.com/users/awto-au/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/awto-au/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-07-19T11:09:44Z",
+    "updated_at": "2026-07-19T11:09:44Z",
+    "body": "**Landed (merged `c88df6a4f`, 124 tests green): Anlogic EG4 (`EG4S20` / `eagle_s20`) as pluribus's 3rd FPGA family.**\n\n### No Tang Dynasty execution or license needed\nprjtang's `create_database.py` doesn't fuzz — it **decodes** TD's own obfuscated `arch/eagle_s20.db`, which already carries the complete fuse map. So no `td` binary, no headless X, no license. The DB is extracted from the shipped TD releases.\n\n### What landed\n- **`scripts/anlogic_dbdecode.py`** — version-tolerant decoder of the arch DB (prjtang's `unlogic.py` is pinned to TD 4.2.885 and desyncs on these releases; this brute-forces the substitution-cipher phase to locate `bcc_info`/`bil_info` and decodes each in place). Result: **3317 tiles + 147 tile-types (11588 fuse bits)**; the two independently-located sections abut exactly, proving the decode stayed key-synced.\n- **`scripts/anlogic_unpack.py`** — decodes both container encodings (ASCII-header `.bit`, flash `.bin`), CRC-verifies every CLB frame (CRC-16/BUYPASS), emits a normalized `.anloconfig`.\n- **`lifters/anlogic_lift.py`** + `trellis_lift.py` dispatch (`family=\"anlogic\"`), `schema.anlogic_tiles`, `load.load_anlogic()`, a `run_pipeline.py` anlogic branch, board dir `boards/fnirsi-eg4s20/` (+ README with the license-free recipe). `.gitignore` guards the proprietary-derived DB — **no vendor DB is committed**.\n\n### Validated (both bitstreams lift end-to-end)\n- Vendor `LicheeTangNewIoMap.bit`: 1258/1259 frame CRC, 3317 tiles, ~22k LUT cells.\n- The EG4S20 target bitstream: **1259/1259 frame CRC OK**, 3317 tiles (2450 `plb`, 502 `pib`, 16 BRAM, 8 DSP…), **14465 LUT4 cells** classified (COMBO4/COMBO3/OR/AND/BUF/INV).\n- LUT-init decode validated **by construction**: empty tiles → all-zero LUTs, occupied tiles → canonical functions (0xff00, XOR/XNOR) — LUT non-zero-ness correlates exactly with tile CRAM occupancy, which only holds if the fuse→CRAM mapping is right.\n\n### Remaining (keeping this open)\n1. **Routing / connectivity not decoded.** Anlogic muxes are **binary-encoded** (a sink's source = the value of several `TOP.Xn.MCnn` bits through a per-bit boolean expr the DB carries) — exactly the mux decode prjtang leaves unfinished. So LUT input pins / FF connectivity are unconnected and `arcs` is empty; the anlogic pipeline stops after unpack+load. (Confirmed muxes are binary, not one-hot.)\n2. **LUT input-pin order provisional** — init *values* are correct, but the pin permutation isn't cross-checked against a TD-synthesised known function.\n3. **TD round-trip** (compile a known `.v` → decode → compare) would confirm pin order and bootstrap the mux/routing decode — the highest-leverage next step.\n\nFabric + LUT recovery is solid; connectivity is the next milestone.\n",
+    "author_association": "OWNER",
+    "pin": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/awto-au/pluribus/issues/comments/5015484112/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "mux": 169476,
+  "wire_uses": 104873,
+  "supported": 103850,
+  "inverted_y": 81523,
+  "no_reflection": 102926,
+  "nodes": 169476,
+  "endpoints": 57244,
+  "statuses": {
+    "tie": 12584,
+    "open_wire": 1023,
+    "plb_port": 40542,
+    "pib_port": 2509,
+    "clock": 586
+  },
+  "roots": 25196,
+  "roots_no_terminal": 5997,
+  "unused_segment": {
+    "EBEG": 3158,
+    "LOCAL": 2173,
+    "NBEG": 3716,
+    "SBEG": 2977,
+    "WBEG": 3200
+  },
+  "open_roots": 873,
+  "cycles": 0
+}

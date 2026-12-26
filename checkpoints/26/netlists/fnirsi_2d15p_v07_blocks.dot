@@ -1,0 +1,39 @@
+digraph FNIRSI_2D15P_v07 {
+  rankdir=LR; node [shape=box, style=rounded, fontname="DejaVu Sans"];
+  EXT_U3 [label="U3 MCU SWM341\n(MCU)", color="#2058a4", penwidth=2];
+  EXT_U2 [label="U2 W9864G6KH-6 (MCU SDRAM)\n(MCU)", color="#2058a4", penwidth=2];
+  EXT_U4 [label="U4 Dual-8b ADC CH1\n(ADC1)", color="#007667", penwidth=2];
+  EXT_U5 [label="U5 Dual-8b ADC CH2\n(ADC2)", color="#007667", penwidth=2];
+  EXT_DAC [label="R-2R 8-bit DAC (Z128..Z159)\n(62.5MHz)", color="#007667", penwidth=2];
+  EXT_LCD [label="TFT LCD Display (J104)\n(DISP)", color="#c2650a", penwidth=2];
+  INT_SDRAM_DIE [label="EG_PHY_SDRAM_2M_32 (Stacked Die)\n(125MHz_ph)", color="#2058a4", penwidth=2];
+  subgraph cluster_fpga { label="U1: Anlogic EG4S20BG256 (v0.7, 0x0A014C35)"; color="#007667"; style=rounded;
+    BLK_SPI [label="MCU SPI0 Slave & Register Bank\n571 FFs | 1 BRAM | 0 DSP", color="#007667", penwidth=2];
+    BLK_DDS [label="DDS Signal Generator & 8-bit DAC\n152 FFs | 1 BRAM | 1 DSP", color="#007667", penwidth=2];
+    BLK_ADC_CH1 [label="CH1 Interleaved ADC Frontend & FIFO\n400 FFs | 0 BRAM | 2 DSP", color="#007667", penwidth=2];
+    BLK_ADC_CH2 [label="CH2 Interleaved ADC Frontend & CDC FIFO\n443 FFs | 0 BRAM | 2 DSP", color="#007667", penwidth=2];
+    BLK_SDRAM [label="Internal 64-Mbit (2Mx32) SDRAM Controller\n1800 FFs | 2 BRAM | 0 DSP", color="#007667", penwidth=2];
+    BLK_ACQ_TRG [label="Trigger, Decimation, Calibration & Deep BRAM\n6774 FFs | 58 BRAM | 4 DSP", color="#007667", penwidth=2];
+    BLK_MEAS [label="Hardware Frequency & Period Counters\n354 FFs | 0 BRAM | 0 DSP", color="#007667", penwidth=2];
+    BLK_DISP [label="Display Overlay / Phosphor Pipeline\n1352 FFs | 6 BRAM | 4 DSP", color="#c2650a", penwidth=2];
+    BLK_AUX [label="Auxiliary Timing & Clock Management\n117 FFs | 0 BRAM | 0 DSP", color="#c2650a", penwidth=2];
+  }
+  EXT_U3 -> BLK_SPI [label="SPI0 Mode-3 (4b)", color="#007667", style=solid];
+  EXT_U3 -> EXT_U2 [label="16b SDRAM (606 refs 0x80xxxxxx)", color="#2058a4", style=solid];
+  BLK_SPI -> BLK_DDS [label="0x10..0x16 (FTW 31b, Duty, Amp, Ctrl)", color="#007667", style=solid];
+  BLK_SPI -> BLK_ACQ_TRG [label="0x05,0x1A..1D,0x76..A3 (Trig/Cal)", color="#007667", style=solid];
+  BLK_SPI -> BLK_SDRAM [label="0x94..0x9A (2x 21b Ring Ptrs)", color="#007667", style=solid];
+  BLK_DDS -> EXT_DAC [label="8-bit Parallel DAC (Bank0 A14..F16)", color="#007667", style=solid];
+  EXT_U4 -> BLK_ADC_CH1 [label="CH1A[7:0]+CH1B[7:0] (16b Bank0)", color="#007667", style=solid];
+  EXT_U5 -> BLK_ADC_CH2 [label="CH2A[7:0]+CH2B[7:0] (16b Bank3)", color="#007667", style=solid];
+  BLK_ADC_CH1 -> BLK_ACQ_TRG [label="2x 16x8 DISRAM -> DSP_C03 Cal", color="#007667", style=solid];
+  BLK_ADC_CH2 -> BLK_ACQ_TRG [label="2x 16x8 Async DISRAM -> DSP_C03 Cal", color="#007667", style=solid];
+  BLK_ACQ_TRG -> BLK_SDRAM [label="32-bit Capture Stream + Trigger", color="#007667", style=solid];
+  BLK_SDRAM -> INT_SDRAM_DIE [label="32b DQ + 20b Addr/Ctrl + CLK", color="#007667", style=solid];
+  BLK_ACQ_TRG -> BLK_MEAS [label="Edge/Trigger -> 4x 32b Counters", color="#007667", style=solid];
+  BLK_MEAS -> BLK_SPI [label="0x28..0x2B, 0x35..0x38 (Freq/Period)", color="#007667", style=solid];
+  BLK_ACQ_TRG -> BLK_DISP [label="5 EMB9K Wave/Persist Buffers", color="#007667", style=solid];
+  EXT_U3 -> BLK_DISP [label="17b RGB565+Sync (inferred)", color="#c2650a", style=dashed];
+  BLK_DISP -> EXT_LCD [label="26b TFT RGB+Sync Out (inferred)", color="#c2650a", style=dashed];
+  BLK_DISP -> BLK_SPI [label="512x16 EMB9K Line Buf (0x5A/0x5B)", color="#007667", style=solid];
+}

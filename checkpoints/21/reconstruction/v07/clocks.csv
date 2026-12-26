@@ -1,0 +1,11 @@
+domain,m_sig,l_sig,m_ffs,l_ffs,total_ffs,falling_ffs,carry_chains,emb9_sites,source_hypothesis,role
+CLK0_MAIN_SYS,M_13_17_26,L_8_16_22,4390,4584,8974,0,268,52,PLL ED0103 ch1 (5x = 125 MHz @ 25 MHz ref),"Main acquisition, CH1 FIFO, SDRAM controller, trigger, DSP, EMB9K/32K"
+CLK1_DISPLAY_IO,M_3_17_21,L_15_16_28,720,632,1352,0,19,6,PLL ED0101 ch0/ch1/ch2 or external pixel clk,"17-in / 26-out subsystem (LCD/video overlay or front-end), 6 EMB9K, x16 DSPs"
+CLK2_SPI_STROBE,M_0_6_24_29,L_5_7_18,250,242,492,0,4,0,Internal SPI byte-complete strobe clock,All 62 SPI write registers (0x01..0xA3)
+CLK3_SDRAM_RD,M_0_4_24,L_7_10_18,190,253,443,7,6,2,PLL output (candidate ED0101 ch0 100 MHz),21-bit address counters (2M depth) & 2 EMB9K
+CLK4_MEAS_CNT,M_2_4_25,L_1_10_19,168,186,354,0,7,0,PLL output (candidate ED0103 ch0 25 MHz or ED0101 ch1),Four 32-bit measurement/frequency counters
+CLK5_DDS,M_0_17_24,L_7_16_18,59,93,152,0,1,1,PLL ED0101 ch2 (5/2x = 62.5 MHz @ 25 MHz ref),"31-bit DDS phase accumulator, sine ROM x8y27.EMB3, DSP x16y13..15, 8-bit DAC"
+CLK6_AUX_IO,M_3_4_21,L_10_15_28,62,31,93,0,5,0,External/PLL clk (output on x0y69.B4),Auxiliary timing / trigger / 26-bit counter (x0y68.F0 in)
+CLK7_SPI_SCLK,M_4_13_26,L_8_10_22,39,40,79,11,2,1,"MCU SPI0 SCLK (mode 3, MSB-first)","SPI RX shift reg, cmd latch, bit counter, 11 falling-edge TX FFs -> MISO"
+CLK8_SDRAM_CH2,M_14_17_20,L_9_16_27,23,20,43,0,2,0,PLL ED0103 ch2 (5x = 125 MHz phase-shifted),Internal SDRAM CLK (x40y40.CLKL_9_16_27) & CH2 ADC DISRAM FIFO write clock
+CLK9_SLOW_AUX,M_4_14_20,L_9_10_27,12,12,24,0,1,0,PLL ch3/ch4 (1/5x = 5 MHz),24-bit slow timer / refresh / auxiliary counter

@@ -1,0 +1,28 @@
+{
+  "stage": "A0",
+  "device_id": "0a014c35",
+  "source": "test_camera.bit",
+  "frames": 1259,
+  "bit_order": "MSB0",
+  "cells": [
+    {
+      "record": 0,
+      "address": 256,
+      "name": "ED0100",
+      "data_offset": 624882,
+      "bits": 9216,
+      "ones": 1472,
+      "kind": "PLL_CONFIG",
+      "physical_site": null,
+      "ports": null,
+      "interpretation": "unknown"
+    }
+  ],
+  "nets": [],
+  "unresolved": [
+    "physical sites",
+    "clock",
+    "ports",
+    "routing"
+  ]
+}

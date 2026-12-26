@@ -1,0 +1,24 @@
+# Ambientes Python e caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários, backups e histórico local do KiCad
+~*.lck
+*.lck
+*-backups/
+.history/
+fp-info-cache
+
+# Pacotes ZIP gerados na raiz (derivados de kicad/ e pcb_analysis/)
+/*.zip
+
+# IDE proprietária Tang Dynasty e downloads temporários (reproduzíveis via tools/fetch_td.py)
+/vendor/TD/
+/vendor/downloads/
+
+# Clones externos de repositórios públicos de referência
+# (catalogados em checkpoints/repositories.json e reproduzíveis via tools/corpus.sh)
+# Preserva repositories/frames/ com as 35 fotografias 4K originais da PCB
+/repositories/*
+!/repositories/frames/

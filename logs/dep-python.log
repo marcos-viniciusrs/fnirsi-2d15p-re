@@ -1,0 +1,32 @@
+Resolved 21 packages in 824ms
+Downloading unicorn (15.7MiB)
+Downloading selenium (11.7MiB)
+Downloading yowasp-yosys (19.6MiB)
+Downloading wasmtime (9.5MiB)
+ Downloaded selenium
+ Downloaded unicorn
+ Downloaded wasmtime
+ Downloaded yowasp-yosys
+Prepared 13 packages in 2.51s
+Installed 21 packages in 95ms
+ + attrs==26.1.0
+ + certifi==2026.11.20
+ + click==8.5.1
+ + h11==0.16.0
+ + idna==3.22
+ + outcome==1.3.0.post0
+ + platformdirs==4.16.0
+ + pysocks==1.7.1
+ + selenium==4.55.0
+ + sniffio==1.3.1
+ + sortedcontainers==2.4.0
+ + trio==0.35.0
+ + trio-websocket==0.12.2
+ + typing-extensions==4.16.0
+ + unicorn==2.1.4
+ + urllib3==2.8.1
+ + wasmtime==47.0.1
+ + websocket-client==1.9.2
+ + wsproto==1.3.2
+ + yowasp-runtime==1.96
+ + yowasp-yosys==0.72.0.0.post1310

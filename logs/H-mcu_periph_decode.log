@@ -1,0 +1,605 @@
+=== SWM341 Boot Emulation (Reset -> __main -> main @ 0x3fd24) ===
+Steps=1500001, in_main=True, MMIO_writes=798, err=None
+ROM calls: [('0x11000430', '0x16589', '0x4c74', '0xb11ffac', '0x3fd7b'), ('0x11000430', '0x16589', '0x4c74', '0xb11ffac', '0x4019b')]
+Skipped delay loops (30): [('0x3ff42', 'bne #0x3fedc', 400), ('0x3fffa', 'bne #0x3ff94', 400), ('0x3f93c', 'bhs #0x3f8fe', 400), ('0x3f946', 'bhs #0x3f8fe', 400), ('0x3f950', 'bhs #0x3f8fe', 400), ('0x3f95a', 'blo #0x3f934', 400), ('0x34b6e', 'blo #0x34b30', 400), ('0x34bb6', 'blo #0x34b78', 400), ('0x34bfe', 'blo #0x34bc0', 400), ('0x34c46', 'blo #0x34c08', 400), ('0x34c5e', 'bhs.w #0x34b20', 400), ('0x34c70', 'bhs.w #0x34b20', 400), ('0x34c82', 'bhs.w #0x34b20', 400), ('0x34c94', 'blo #0x34c50', 400), ('0x34b6e', 'blo #0x34b30', 800), ('0x34bb6', 'blo #0x34b78', 800), ('0x34bfe', 'blo #0x34bc0', 800), ('0x34c46', 'blo #0x34c08', 800), ('0x34c5e', 'bhs.w #0x34b20', 800), ('0x34c70', 'bhs.w #0x34b20', 800)]
+Last PCs: ['0x34c1a', '0x34c1c', '0x34c1e', '0x34c22', '0x34c26', '0x34c28', '0x34c2a', '0x34c2c', '0x34c2e', '0x34c32', '0x34c36', '0x34c38', '0x34c3a', '0x34c3c', '0x34c3e']
+
+=== MMIO Write Counts by Peripheral ===
+  PORTD           :    96 writes  (first @ 0x32d76)
+  PORTM           :    71 writes  (first @ 0x401ea)
+  PORTA           :    70 writes  (first @ 0x3fe50)
+  PORTC           :    60 writes  (first @ 0x32b32)
+  SYS             :    57 writes  (first @ 0x3fd56)
+  GPIOC           :    55 writes  (first @ 0x3346e)
+  PORTN           :    54 writes  (first @ 0x3283c)
+  PORTE           :    48 writes  (first @ 0x32804)
+  PORTB           :    45 writes  (first @ 0x32522)
+  0x40043800      :    38 writes  (first @ 0x3efbe)
+  GPIOD           :    34 writes  (first @ 0x32d90)
+  I2C0            :    32 writes  (first @ 0x32d12)
+  PWM3            :    11 writes  (first @ 0x33b22)
+  TIMR1           :    10 writes  (first @ 0x33c16)
+  GPIOA           :     8 writes  (first @ 0x32dea)
+  0x40049000      :     8 writes  (first @ 0x33d34)
+  GPIOM           :     8 writes  (first @ 0x34326)
+  SPI0            :     8 writes  (first @ 0x34682)
+  0x40043804      :     6 writes  (first @ 0x37d2a)
+  0x40043004      :     6 writes  (first @ 0x37d2a)
+  SDRAMC          :     4 writes  (first @ 0x32bce)
+  0x4000c008      :     4 writes  (first @ 0x33c9c)
+  0x400490f0      :     4 writes  (first @ 0x33f2c)
+  0x400aa040      :     3 writes  (first @ 0x40006)
+  GPION           :     3 writes  (first @ 0x33304)
+  0x40049008      :     3 writes  (first @ 0x33e0a)
+  0x400aa044      :     2 writes  (first @ 0x40010)
+  0x40043808      :     2 writes  (first @ 0x37d34)
+  0x4004380c      :     2 writes  (first @ 0x37d7c)
+  0x4004381c      :     2 writes  (first @ 0x37d9a)
+  0x40043008      :     2 writes  (first @ 0x37d34)
+  0x4004300c      :     2 writes  (first @ 0x37d7c)
+  0x4004301c      :     2 writes  (first @ 0x37d9a)
+  TIMRG           :     2 writes  (first @ 0x33c0e)
+  0x4004908c      :     2 writes  (first @ 0x33e2c)
+  0x40049094      :     2 writes  (first @ 0x33e44)
+  0x40049098      :     2 writes  (first @ 0x33e5c)
+  0x4004909c      :     2 writes  (first @ 0x33e70)
+  0x400aa000      :     1 writes  (first @ 0x3fd7e)
+  0x400aa020      :     1 writes  (first @ 0x3fe8e)
+  0x400aa010      :     1 writes  (first @ 0x4020c)
+  0x400aa014      :     1 writes  (first @ 0x40212)
+  0x40002014      :     1 writes  (first @ 0x33256)
+  0x40002018      :     1 writes  (first @ 0x33260)
+  0x4000201c      :     1 writes  (first @ 0x3326a)
+  0x40002024      :     1 writes  (first @ 0x33270)
+  0x40002040      :     1 writes  (first @ 0x33276)
+  0x40002044      :     1 writes  (first @ 0x33282)
+  0x40002048      :     1 writes  (first @ 0x33284)
+  0x4000204c      :     1 writes  (first @ 0x3328a)
+  0x40002050      :     1 writes  (first @ 0x33294)
+  0x40002000      :     1 writes  (first @ 0x33296)
+  0x40002004      :     1 writes  (first @ 0x3329a)
+  0x4000200c      :     1 writes  (first @ 0x332a8)
+  0x4004640c      :     1 writes  (first @ 0x33b8c)
+  0x40046400      :     1 writes  (first @ 0x33bb2)
+  0x4000c000      :     1 writes  (first @ 0x33cb0)
+  0x4000c004      :     1 writes  (first @ 0x33cb4)
+  0x4000c03c      :     1 writes  (first @ 0x33cc2)
+  0x4000c030      :     1 writes  (first @ 0x33cc6)
+  0x4000c034      :     1 writes  (first @ 0x33cd0)
+  0x4000c038      :     1 writes  (first @ 0x33cd4)
+  0x4000c040      :     1 writes  (first @ 0x33cd6)
+  0x4004900c      :     1 writes  (first @ 0x33e12)
+  0x400490b0      :     1 writes  (first @ 0x33e84)
+  GPIOB           :     1 writes  (first @ 0x3416e)
+
+=== DECODED SYSTEM CLOCK (SYS) ===
+{
+  "CLKSEL_hex": "0xc0004",
+  "PLLCR_hex": "0x0",
+  "PLLDIV_hex": "0x0",
+  "PLL_INDIV": 0,
+  "PLL_FBDIV": 0,
+  "PLL_OUTDIV": 2
+}
+
+=== DECODED LCD CONTROLLER (LCDC) ===
+{}
+
+=== DECODED SDRAM CONTROLLER (SDRAMC) ===
+{
+  "CFG_hex": "0x6",
+  "TIM_hex": "0x753061",
+  "CLKDIV": 1,
+  "CAS": 3,
+  "HIGHFREQ": 1,
+  "SIZE_MB": 8,
+  "tRCD": 1,
+  "tRC": 8,
+  "tRP": 1,
+  "t100US": 30000
+}
+
+=== DECODED MCU PINOUT (110 CONFIGURED PINS!) ===
+  PA0   | func= 1 | I2C0_SDA                 | dir=IN  odr=0 in=1 pu=1 pd=0 od=1 irq=0
+  PA1   | func= 1 | I2C0_SCL                 | dir=IN  odr=0 in=1 pu=1 pd=0 od=1 irq=0
+  PA2   | func= 4 | LCD_B4                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PA3   | func=15 | XTAL_IN                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PA4   | func=15 | XTAL_OUT                 | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PA5   | func= 0 | GPIO                     | dir=OUT odr=1 in=1 pu=1 pd=0 od=0 irq=0
+  PA6   | func= 0 | GPIO                     | dir=OUT odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PA7   | func= 0 | GPIO                     | dir=OUT odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PA8   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=1 od=0 irq=0
+  PA9   | func= 2 | LCD_B5                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PA10  | func= 5 | LCD_B6                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PA11  | func= 4 | LCD_B7                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PA12  | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PA13  | func= 0 | GPIO                     | dir=OUT odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PA14  | func= 2 | LCD_G2                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PA15  | func= 2 | LCD_G3                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB0   | func= 2 | PWM3BN                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB1   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PB2   | func= 6 | LCD_CS/LCD_VSYNC         | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB3   | func= 2 | UART3_TX                 | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB4   | func= 2 | UART3_RX                 | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PB5   | func= 6 | LCD_RD/LCD_DCLK          | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB6   | func= 1 | SDR_LDQM                 | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB7   | func= 1 | SDR_WE                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB8   | func= 4 | SDR_CAS                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB9   | func= 4 | SDR_RAS                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB10  | func= 4 | SDR_CS                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB11  | func= 2 | UART2_TX                 | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PB13  | func= 3 | UART2_RX                 | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PB15  | func= 7 | LCD_B3                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC0   | func= 5 | LCD_G4                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC1   | func= 6 | LCD_G5                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC2   | func= 6 | LCD_G6                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC3   | func= 6 | LCD_G7                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC4   | func= 0 | GPIO                     | dir=OUT odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PC5   | func= 0 | GPIO                     | dir=OUT odr=1 in=1 pu=1 pd=0 od=0 irq=0
+  PC6   | func=15 | ADC0_CH0                 | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC7   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PC8   | func= 0 | GPIO                     | dir=OUT odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PC9   | func= 4 | LCD_R3                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC10  | func= 4 | LCD_R4                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC11  | func= 4 | LCD_R5                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC12  | func= 3 | LCD_R6                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC13  | func= 6 | LCD_R7                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PC14  | func= 1 | SDR_D14                  | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PC15  | func= 1 | SDR_D15                  | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PD0   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=1 od=0 irq=1
+  PD1   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PD2   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PD3   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=1 irq=0
+  PD4   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=1 irq=0
+  PD5   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=1 irq=0
+  PD6   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=1 irq=0
+  PD7   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=1 irq=0
+  PD8   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=1 irq=0
+  PD9   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=1 irq=1
+  PD10  | func= 0 | GPIO                     | dir=OUT odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PD11  | func= 0 | GPIO                     | dir=OUT odr=1 in=1 pu=1 pd=0 od=0 irq=0
+  PD12  | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PD13  | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PD14  | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PD15  | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=1
+  PE0   | func= 1 | SDR_D7                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE1   | func= 1 | SDR_D6                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE2   | func= 1 | SDR_D5                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE3   | func= 1 | SDR_D4                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE4   | func= 1 | SDR_D3                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE5   | func= 1 | SDR_D2                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE6   | func= 1 | SDR_D1                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE7   | func= 1 | SDR_D0                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE8   | func= 1 | SDR_D8                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE9   | func= 1 | SDR_D9                   | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE10  | func= 1 | SDR_D10                  | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE11  | func= 1 | SDR_D11                  | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE12  | func= 1 | SDR_D12                  | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE13  | func= 1 | SDR_D13                  | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PE14  | func= 1 | SDR_BA1                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PE15  | func= 1 | SDR_BA0                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PM0   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PM1   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PM2   | func= 1 | SPI0_SCLK                | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PM3   | func= 0 | GPIO                     | dir=OUT odr=1 in=1 pu=0 pd=0 od=0 irq=0
+  PM4   | func= 1 | SPI0_MISO                | dir=IN  odr=0 in=1 pu=0 pd=0 od=0 irq=0
+  PM5   | func= 2 | SPI0_MOSI                | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PM6   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PM7   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PM8   | func= 3 | LCD_WR/LCD_HSYNC         | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PM9   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PM10  | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PM11  | func= 2 | LCD_RS/LCD_DEN           | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PM12  | func= 2 | SDR_UDQM                 | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PM13  | func= 2 | SDR_CLK                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PM14  | func= 3 | SDR_CKE                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PM15  | func= 3 | SDR_A12                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN0   | func= 5 | TIMR1_OUT                | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN1   | func= 0 | GPIO                     | dir=IN  odr=0 in=1 pu=1 pd=0 od=0 irq=0
+  PN2   | func= 1 | SDR_A11                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN3   | func= 2 | SDR_A9                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN4   | func= 0 | GPIO                     | dir=OUT odr=1 in=1 pu=1 pd=0 od=0 irq=0
+  PN5   | func= 4 | PWM3A                    | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN6   | func= 1 | SDR_A8                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN7   | func= 1 | SDR_A7                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN8   | func= 1 | SDR_A6                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN9   | func= 1 | SDR_A5                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN10  | func= 1 | SDR_A4                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN11  | func= 1 | SDR_A3                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN12  | func= 1 | SDR_A2                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN13  | func= 1 | SDR_A1                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN14  | func= 1 | SDR_A0                   | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+  PN15  | func= 1 | SDR_A10                  | dir=IN  odr=0 in=0 pu=0 pd=0 od=0 irq=0
+
+=== ALL NON-ZERO FINAL PERIPHERAL REGISTERS ===
+  [ADC0]
+    ADC0+0x0                 = 0x00000001
+    ADC0+0x8c                = 0x00000001
+    ADC0+0x94                = 0x00000001
+    ADC0+0xb0                = 0x00000004
+    ADC0+0xc                 = 0x3f3f3f3f
+    ADC0+0xf0                = 0x00000009
+  [DMA2D]
+    DMA2D+0x0                = 0x000000ff
+    DMA2D+0x30               = 0x80000000
+    DMA2D+0x38               = 0x00000002
+    DMA2D+0x4                = 0x00000002
+    DMA2D+0x40               = 0x01df010f
+    DMA2D+0x8                = 0x25800301
+  [GPIOA]
+    GPIOA.DIR                = 0x000020e0
+    GPIOA.ODR                = 0x00000020
+  [GPIOC]
+    GPIOC.DIR                = 0x00000130
+    GPIOC.ODR                = 0x00000020
+  [GPIOD]
+    GPIOD.DIR                = 0x00000c00
+    GPIOD.INTBE              = 0x00008200
+    GPIOD.INTCLR             = 0x00000200
+    GPIOD.INTEN              = 0x00008201
+    GPIOD.ODR                = 0x00000800
+  [GPIOM]
+    GPIOM.DIR                = 0x00000008
+    GPIOM.ODR                = 0x00000008
+  [GPION]
+    GPION.DIR                = 0x00000010
+    GPION.ODR                = 0x00000010
+  [I2C0]
+    I2C0.CLK                 = 0x00011831
+    I2C0.CR                  = 0x00000003
+    I2C0.IE                  = 0x8800000c
+    I2C0.IF                  = 0xffffffff
+    I2C0.TR                  = 0x00000001
+    I2C0.TXDATA              = 0x000000bb
+  [LCD]
+    LCD+0x0                  = 0x00000001
+    LCD+0x14                 = 0x000021d6
+    LCD+0x18                 = 0xfddf2d04
+    LCD+0x1c                 = 0x550f1604
+    LCD+0x24                 = 0x0000ffff
+    LCD+0x40                 = 0x000001ff
+    LCD+0x44                 = 0x01df0000
+    LCD+0x48                 = 0x010f0000
+    LCD+0x4c                 = 0x80000000
+    LCD+0x50                 = 0x000001df
+    LCD+0xc                  = 0x00000002
+  [PORTA]
+    PORTA.FUNC0              = 0x000ff411
+    PORTA.FUNC1              = 0x22004520
+    PORTA.INEN               = 0x000031e3
+    PORTA.OPEND              = 0x00000003
+    PORTA.PULLD              = 0x00000100
+    PORTA.PULLU              = 0x000030e3
+  [PORTB]
+    PORTB.FUNC0              = 0x11622602
+    PORTB.FUNC1              = 0x70302444
+    PORTB.INEN               = 0x00002012
+    PORTB.PULLU              = 0x00000002
+  [PORTC]
+    PORTC.FUNC0              = 0x0f006665
+    PORTC.FUNC1              = 0x11634440
+    PORTC.INEN               = 0x0000c1b0
+    PORTC.PULLU              = 0x00000130
+  [PORTD]
+    PORTD.INEN               = 0x0000ffff
+    PORTD.OPEND              = 0x000003f8
+    PORTD.PULLD              = 0x00000001
+    PORTD.PULLU              = 0x00007c06
+  [PORTE]
+    PORTE.FUNC0              = 0x11111111
+    PORTE.FUNC1              = 0x11111111
+    PORTE.INEN               = 0x00003fff
+  [PORTM]
+    PORTM.FUNC0              = 0x00210100
+    PORTM.FUNC1              = 0x33222003
+    PORTM.INEN               = 0x000006db
+    PORTM.PULLU              = 0x000006c3
+  [PORTN]
+    PORTN.FUNC0              = 0x11402105
+    PORTN.FUNC1              = 0x11111111
+    PORTN.INEN               = 0x00000012
+    PORTN.PULLU              = 0x00000012
+  [PWM2]
+    PWM3.CMPA                = 0x00000800
+    PWM3.CMPB                = 0x00000800
+    PWM3.CR                  = 0x00000005
+    PWM3.IF                  = 0x0000003f
+    PWM3.PERIOD              = 0x00000ffe
+  [PWM3]
+    PWM3.CMPA                = 0x00000800
+    PWM3.CMPB                = 0x00000800
+    PWM3.CR                  = 0x00000005
+    PWM3.IF                  = 0x0000003f
+    PWM3.PERIOD              = 0x00000ffe
+  [PWMG]
+    PWMG+0x0                 = 0x00000008
+    PWMG+0xc                 = 0x0000003f
+  [SDRAMC]
+    SDRAMC.CFG               = 0x00000006
+    SDRAMC.T64               = 0x00000960
+    SDRAMC.TIM               = 0x00753061
+  [SPI0]
+    SPI0.CTRL                = 0x20001378
+    SPI0.IF                  = 0x0000037f
+    SPI0.STAT                = 0x0000000e
+  [SPI1]
+    SPI1.STAT                = 0x0000000e
+  [SYS]
+    SYS.CLKDIVx_ON           = 0x00000001
+    SYS.CLKEN0               = 0x6600bb3f
+    SYS.CLKEN1               = 0x00001000
+    SYS.CLKSEL               = 0x000c0004
+    SYS.USBPHYCR             = 0x00000002
+  [TIMR0]
+    TIMR1.CR                 = 0x00000008
+    TIMR1.IF                 = 0x00000002
+    TIMR1.LOAD               = 0x00000ffe
+  [TIMR1]
+    TIMR1.CR                 = 0x00000008
+    TIMR1.IF                 = 0x00000002
+    TIMR1.LOAD               = 0x00000ffe
+  [TIMRG]
+    TIMRG.EN                 = 0x00000002
+  [UART2]
+    UART2+0x1c               = 0x0000000a
+    UART2+0x4                = 0x00004214
+    UART2+0x8                = 0x800003d0
+    UART2+0xc                = 0x07070000
+  [UART3]
+    UART3+0x0                = 0x0000000a
+    UART3+0x1c               = 0x0000000a
+    UART3+0x4                = 0x00000201
+    UART3+0x8                = 0x50000051
+    UART3+0xc                = 0x03030000
+
+=== INIT SEQUENCE (first 200 unique PC+REG writes) ===
+  @0x03fd56: SYS.CLKEN0               = 0x02000000
+  @0x03fd7e: 0x400aa000               = 0x00000001
+  @0x03fe48: SYS.CLKSEL               = 0x00000001
+  @0x03fe50: PORTA.FUNC0              = 0x00000000
+  @0x03fe58: PORTA.FUNC0              = 0x0000f000
+  @0x03fe62: PORTA.INEN               = 0x00000000
+  @0x03fe6c: PORTA.FUNC0              = 0x0000f000
+  @0x03fe74: PORTA.FUNC0              = 0x000ff000
+  @0x03fe7e: PORTA.INEN               = 0x00000000
+  @0x03fe8e: 0x400aa020               = 0x000f0022
+  @0x040006: 0x400aa040               = 0x00000000
+  @0x040010: 0x400aa044               = 0x00000000
+  @0x04001c: 0x400aa044               = 0x0003004b
+  @0x040024: 0x400aa040               = 0x00000000
+  @0x040040: 0x400aa040               = 0x00000001
+  @0x040044: SYS.CLKDIVx_ON           = 0x00000001
+  @0x040052: SYS.CLKSEL               = 0x00000001
+  @0x04005a: SYS.CLKSEL               = 0x00000005
+  @0x040062: SYS.CLKSEL               = 0x00000005
+  @0x04006a: SYS.CLKSEL               = 0x00000004
+  @0x0401ea: PORTM.PULLD              = 0x00000000
+  @0x0401f6: PORTM.PULLU              = 0x00000000
+  @0x040200: SYS.USBPHYCR             = 0x00000000
+  @0x040208: SYS.USBPHYCR             = 0x00000002
+  @0x04020c: 0x400aa010               = 0x00000042
+  @0x040212: 0x400aa014               = 0x00000001
+  @0x032522: PORTB.FUNC0              = 0x00000000
+  @0x032532: PORTB.FUNC0              = 0x00020000
+  @0x032540: PORTB.INEN               = 0x00000010
+  @0x032550: PORTB.FUNC0              = 0x00020000
+  @0x03255e: PORTB.FUNC0              = 0x00022000
+  @0x03256e: PORTB.INEN               = 0x00000010
+  @0x03257a: PORTB.FUNC1              = 0x00000000
+  @0x032586: PORTB.FUNC1              = 0x00300000
+  @0x032592: PORTB.INEN               = 0x00002010
+  @0x03259e: PORTB.FUNC1              = 0x00300000
+  @0x0325aa: PORTB.FUNC1              = 0x00302000
+  @0x0325b6: PORTB.INEN               = 0x00002010
+  @0x037d1c: SYS.CLKEN0               = 0x02000200
+  @0x037d2a: 0x40043804               = 0x00000001
+  @0x037d34: 0x40043808               = 0x00000000
+  @0x037d54: 0x40043808               = 0x50000051
+  @0x037d5c: 0x40043804               = 0x00000001
+  @0x037d76: 0x40043804               = 0x00000001
+  @0x037d7c: 0x4004380c               = 0x00000000
+  @0x037d92: 0x4004380c               = 0x03030000
+  @0x037d9a: 0x4004381c               = 0x00000000
+  @0x037da4: 0x4004381c               = 0x0000000a
+  @0x037db0: 0x40043804               = 0x00000001
+  @0x037dcc: 0x40043804               = 0x00000001
+  @0x0325f0: 0x40043804               = 0x00000201
+  @0x037d2a: 0x40043004               = 0x00000000
+  @0x037d34: 0x40043008               = 0x00000000
+  @0x037d54: 0x40043008               = 0x800003d0
+  @0x037d5c: 0x40043004               = 0x00000000
+  @0x037d76: 0x40043004               = 0x00000000
+  @0x037d7c: 0x4004300c               = 0x00000000
+  @0x037d92: 0x4004300c               = 0x07070000
+  @0x037d9a: 0x4004301c               = 0x00000000
+  @0x037da4: 0x4004301c               = 0x0000000a
+  @0x037db0: 0x40043004               = 0x00000000
+  @0x037dcc: 0x40043004               = 0x00004014
+  @0x032626: 0x40043004               = 0x00004214
+  @0x03efbe: 0x40043800               = 0x00000041
+  @0x032722: PORTM.FUNC1              = 0x00000000
+  @0x03272e: PORTM.FUNC1              = 0x00200000
+  @0x03273c: PORTM.INEN               = 0x00000000
+  @0x03274a: PORTM.FUNC1              = 0x00200000
+  @0x032756: PORTM.FUNC1              = 0x03200000
+  @0x032764: PORTM.INEN               = 0x00000000
+  @0x032774: PORTB.FUNC0              = 0x00022000
+  @0x032782: PORTB.FUNC0              = 0x10022000
+  @0x03278e: PORTB.INEN               = 0x00002010
+  @0x03279a: PORTB.FUNC1              = 0x00302000
+  @0x0327a6: PORTB.FUNC1              = 0x00302004
+  @0x0327b2: PORTB.INEN               = 0x00002010
+  @0x0327be: PORTB.FUNC1              = 0x00302004
+  @0x0327ca: PORTB.FUNC1              = 0x00302044
+  @0x0327d6: PORTB.INEN               = 0x00002010
+  @0x0327e2: PORTB.FUNC1              = 0x00302044
+  @0x0327ee: PORTB.FUNC1              = 0x00302444
+  @0x0327fa: PORTB.INEN               = 0x00002010
+  @0x032804: PORTE.FUNC1              = 0x00000000
+  @0x03280c: PORTE.FUNC1              = 0x10000000
+  @0x032816: PORTE.INEN               = 0x00000000
+  @0x032820: PORTE.FUNC1              = 0x10000000
+  @0x032828: PORTE.FUNC1              = 0x11000000
+  @0x032832: PORTE.INEN               = 0x00000000
+  @0x03283c: PORTN.FUNC1              = 0x00000000
+  @0x032844: PORTN.FUNC1              = 0x01000000
+  @0x03284e: PORTN.INEN               = 0x00000000
+  @0x032858: PORTN.FUNC1              = 0x01000000
+  @0x032860: PORTN.FUNC1              = 0x01100000
+  @0x03286a: PORTN.INEN               = 0x00000000
+  @0x032874: PORTN.FUNC1              = 0x01100000
+  @0x03287c: PORTN.FUNC1              = 0x01110000
+  @0x032886: PORTN.INEN               = 0x00000000
+  @0x032890: PORTN.FUNC1              = 0x01110000
+  @0x032898: PORTN.FUNC1              = 0x01111000
+  @0x0328a2: PORTN.INEN               = 0x00000000
+  @0x0328ac: PORTN.FUNC1              = 0x01111000
+  @0x0328b4: PORTN.FUNC1              = 0x01111100
+  @0x0328be: PORTN.INEN               = 0x00000000
+  @0x0328c8: PORTN.FUNC1              = 0x01111100
+  @0x0328d0: PORTN.FUNC1              = 0x01111110
+  @0x0328da: PORTN.INEN               = 0x00000000
+  @0x0328e4: PORTN.FUNC1              = 0x01111110
+  @0x0328ec: PORTN.FUNC1              = 0x01111111
+  @0x0328f6: PORTN.INEN               = 0x00000000
+  @0x032900: PORTN.FUNC0              = 0x00000000
+  @0x032908: PORTN.FUNC0              = 0x10000000
+  @0x032912: PORTN.INEN               = 0x00000000
+  @0x03291c: PORTN.FUNC0              = 0x10000000
+  @0x032924: PORTN.FUNC0              = 0x11000000
+  @0x03292e: PORTN.INEN               = 0x00000000
+  @0x032938: PORTN.FUNC0              = 0x11000000
+  @0x032940: PORTN.FUNC0              = 0x11002000
+  @0x03294a: PORTN.INEN               = 0x00000000
+  @0x032954: PORTN.FUNC1              = 0x01111111
+  @0x03295c: PORTN.FUNC1              = 0x11111111
+  @0x032966: PORTN.INEN               = 0x00000000
+  @0x032970: PORTN.FUNC0              = 0x11002000
+  @0x032978: PORTN.FUNC0              = 0x11002100
+  @0x032982: PORTN.INEN               = 0x00000000
+  @0x03298c: PORTM.FUNC1              = 0x03200000
+  @0x032994: PORTM.FUNC1              = 0x33200000
+  @0x03299e: PORTM.INEN               = 0x00000000
+  @0x0329a8: PORTE.FUNC0              = 0x00000000
+  @0x0329b0: PORTE.FUNC0              = 0x10000000
+  @0x0329ba: PORTE.INEN               = 0x00000080
+  @0x0329c4: PORTE.FUNC0              = 0x10000000
+  @0x0329cc: PORTE.FUNC0              = 0x11000000
+  @0x0329d6: PORTE.INEN               = 0x000000c0
+  @0x0329e0: PORTE.FUNC0              = 0x11000000
+  @0x0329e8: PORTE.FUNC0              = 0x11100000
+  @0x0329f2: PORTE.INEN               = 0x000000e0
+  @0x0329fc: PORTE.FUNC0              = 0x11100000
+  @0x032a04: PORTE.FUNC0              = 0x11110000
+  @0x032a0e: PORTE.INEN               = 0x000000f0
+  @0x032a18: PORTE.FUNC0              = 0x11110000
+  @0x032a20: PORTE.FUNC0              = 0x11111000
+  @0x032a2a: PORTE.INEN               = 0x000000f8
+  @0x032a34: PORTE.FUNC0              = 0x11111000
+  @0x032a3c: PORTE.FUNC0              = 0x11111100
+  @0x032a46: PORTE.INEN               = 0x000000fc
+  @0x032a50: PORTE.FUNC0              = 0x11111100
+  @0x032a58: PORTE.FUNC0              = 0x11111110
+  @0x032a62: PORTE.INEN               = 0x000000fe
+  @0x032a6c: PORTE.FUNC0              = 0x11111110
+  @0x032a74: PORTE.FUNC0              = 0x11111111
+  @0x032a7e: PORTE.INEN               = 0x000000ff
+  @0x032a88: PORTE.FUNC1              = 0x11000000
+  @0x032a90: PORTE.FUNC1              = 0x11000001
+  @0x032a9a: PORTE.INEN               = 0x000001ff
+  @0x032aa4: PORTE.FUNC1              = 0x11000001
+  @0x032aac: PORTE.FUNC1              = 0x11000011
+  @0x032ab6: PORTE.INEN               = 0x000003ff
+  @0x032ac0: PORTE.FUNC1              = 0x11000011
+  @0x032ac8: PORTE.FUNC1              = 0x11000111
+  @0x032ad2: PORTE.INEN               = 0x000007ff
+  @0x032adc: PORTE.FUNC1              = 0x11000111
+  @0x032ae4: PORTE.FUNC1              = 0x11001111
+  @0x032aee: PORTE.INEN               = 0x00000fff
+  @0x032af8: PORTE.FUNC1              = 0x11001111
+  @0x032b00: PORTE.FUNC1              = 0x11011111
+  @0x032b0a: PORTE.INEN               = 0x00001fff
+  @0x032b14: PORTE.FUNC1              = 0x11011111
+  @0x032b1c: PORTE.FUNC1              = 0x11111111
+  @0x032b26: PORTE.INEN               = 0x00003fff
+  @0x032b32: PORTC.FUNC1              = 0x00000000
+  @0x032b3e: PORTC.FUNC1              = 0x01000000
+  @0x032b4a: PORTC.INEN               = 0x00004000
+  @0x032b56: PORTC.FUNC1              = 0x01000000
+  @0x032b62: PORTC.FUNC1              = 0x11000000
+  @0x032b6e: PORTC.INEN               = 0x0000c000
+  @0x032b7a: PORTB.FUNC0              = 0x10022000
+  @0x032b86: PORTB.FUNC0              = 0x11022000
+  @0x032b92: PORTB.INEN               = 0x00002010
+  @0x032b9c: PORTM.FUNC1              = 0x33200000
+  @0x032ba4: PORTM.FUNC1              = 0x33220000
+  @0x032bae: PORTM.INEN               = 0x00000000
+  @0x032bc2: SYS.CLKEN1               = 0x00001000
+  @0x032bce: SDRAMC.TIM               = 0x00753061
+  @0x032bee: SDRAMC.CFG               = 0x00000006
+  @0x032bf2: SDRAMC.T64               = 0x00000960
+  @0x032bf6: SDRAMC.CR                = 0x00000002
+  @0x032c84: PORTA.FUNC0              = 0x000ff000
+  @0x032c94: PORTA.FUNC0              = 0x000ff010
+  @0x032ca0: PORTA.INEN               = 0x00000002
+  @0x032cac: PORTA.OPEND              = 0x00000002
+  @0x032cb8: PORTA.PULLU              = 0x00000002
+  @0x032cc4: PORTA.FUNC0              = 0x000ff010
+  @0x032cd0: PORTA.FUNC0              = 0x000ff011
+  @0x032cdc: PORTA.INEN               = 0x00000003
+  @0x032ce8: PORTA.OPEND              = 0x00000003
+  @0x032cf4: PORTA.PULLU              = 0x00000003
+  @0x032d00: SYS.CLKEN0               = 0x02008300
+  @0x032d12: I2C0.CR                  = 0x00000000
+  @0x032d1a: I2C0.CR                  = 0x00000002
+  @0x032d3a: I2C0.CLK                 = 0x00011831
+  @0x032d40: I2C0.IF                  = 0xffffffff
+  @0x032d42: I2C0.IE                  = 0x8800000c
+  @0x032d5e: I2C0.CR                  = 0x00000003
+  @0x032d6c: SYS.CLKEN0               = 0x02008308
+  @0x032d76: PORTD.FUNC0              = 0x00000000
+  @0x032d7a: PORTD.FUNC0              = 0x00000000
+  @0x032d84: PORTD.INEN               = 0x00000001
+  @0x032d90: GPIOD.DIR                = 0x00000000
+  @0x032d9c: PORTD.PULLU              = 0x00000000
+  @0x032da8: PORTD.PULLD              = 0x00000001
+  @0x032db4: PORTD.OPEND              = 0x00000000
+  @0x032dc0: SYS.CLKEN0               = 0x02008309
+  @0x032dcc: PORTA.FUNC0              = 0x000ff011
+  @0x032dd4: PORTA.FUNC0              = 0x000ff011
+  @0x032de0: PORTA.INEN               = 0x00000023
+  @0x032dea: GPIOA.DIR                = 0x00000020
+  @0x032df4: PORTA.PULLU              = 0x00000023
+  @0x032e00: PORTA.PULLD              = 0x00000000
+  @0x032e0c: PORTA.OPEND              = 0x00000003
+  @0x032e18: GPIOA.ODR                = 0x00000000
+  @0x032e5c: GPIOA.ODR                = 0x00000020
+  @0x03f7b6: I2C0.TXDATA              = 0x000000ba
+  @0x03f7bc: I2C0.MCR                 = 0x00000005
+  @0x03f7ee: I2C0.TXDATA              = 0x00000080
+  @0x03f7f4: I2C0.MCR                 = 0x00000004
+  @0x03f826: I2C0.TXDATA              = 0x00000040
+  @0x03f82c: I2C0.MCR                 = 0x00000004
+  @0x03f85e: I2C0.TXDATA              = 0x00000002
+  @0x03f864: I2C0.MCR                 = 0x00000004
+  @0x03f896: I2C0.MCR                 = 0x00000008
+  @0x03f3a6: I2C0.TXDATA              = 0x000000ba
+  @0x03f3ac: I2C0.MCR                 = 0x00000005
+  @0x03f3e8: I2C0.TXDATA              = 0x00000081
+  @0x03f3ee: I2C0.MCR                 = 0x00000004
+  @0x03f422: I2C0.TXDATA              = 0x00000040
+  @0x03f428: I2C0.MCR                 = 0x00000004
+  @0x03f492: I2C0.TXDATA              = 0x000000bb
+  @0x03f498: I2C0.MCR                 = 0x00000005
+  @0x03f4ea: I2C0.TR                  = 0x00000000
+  @0x03f4f0: I2C0.MCR                 = 0x00000002
+  @0x03f684: I2C0.TR                  = 0x00000000
+  @0x03f68a: I2C0.MCR                 = 0x00000002
+  @0x03f6a4: I2C0.TR                  = 0x00000000
+  @0x03f6aa: I2C0.MCR                 = 0x00000002
+  @0x03f6bc: I2C0.TR                  = 0x00000001
+  @0x03f6c2: I2C0.MCR                 = 0x00000002
+  @0x03f6f4: I2C0.MCR                 = 0x00000008
+  @0x032f3a: GPIOD.INTEN              = 0x00000000
+  @0x032f4a: GPIOD.INTLVLTRG          = 0x00000000
+  @0x032f5a: GPIOD.INTBE              = 0x00000000

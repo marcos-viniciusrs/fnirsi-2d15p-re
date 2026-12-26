@@ -1,0 +1,133 @@
+address,direction,status,payload_bits,write_bits,tx_leaves,pc,meaning
+0x01,W,seletor W,8,"0,1,2,3,4",,0x3ea4,Base de tempo e opção S+0
+0x02,W,seletor W,8,"2,3,4,5,6,7",,0x3ea4,"Controle composto, campos S+2..4 e S+3C2"
+0x03,W,seletor W,8,"0,1,2,5,6,7",,0x3ea4,"Controle composto, campos S+5..9"
+0x04,W,seletor W,8,"0,1,6,7",,0x3ea4,"Controle composto, campos S+A..D"
+0x05,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,"Nível de trigger ou posição em S+18, com alternativa S+42A"
+0x08,W,seletor W,8,"1,2,3,4,5,6,7",,0x3ea4,Controle composto S+28..2B
+0x09,W,seletor W,8,"2,3,4,5,6",,0x3ea4,"Estado, opções e forma de atualização"
+0x0A,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Parâmetro S+47
+0x0B,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Escala de S+48
+0x0C,W,sem correspondência,8,,,0x3ea4,Escala de S+49
+0x0D,W,sem correspondência,8,,,0x3ea4,Escala de S+4A
+0x0E,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,"Posição provável de um traço, S+45"
+0x0F,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,"Posição provável do outro traço, S+46"
+0x10,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Palavra de sintonia do gerador calculada em S+454
+0x11,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7d96,Palavra de sintonia do gerador calculada em S+454
+0x12,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7e0a,Palavra de sintonia do gerador calculada em S+454
+0x13,W,seletor W,8,"0,1,2,3,4,5,6",,0x7e6c,Palavra de sintonia do gerador calculada em S+454
+0x14,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,"Ciclo ativo do gerador, S+458"
+0x15,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,"Amplitude do gerador, S+459"
+0x16,W,seletor W,8,"0,1,2,3,7",,0x3ea4,Ativação e forma de onda do gerador
+0x17,W,sem correspondência,8,,,0x3ea4,"Escalas verticais, dois nibbles de S+2C"
+0x1A,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Posição temporal com sinal e escala da base de tempo
+0x1B,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7d96,Posição temporal com sinal e escala da base de tempo
+0x1C,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7e0a,Posição temporal com sinal e escala da base de tempo
+0x1D,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7e6c,Posição temporal com sinal e escala da base de tempo
+0x1E,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Parâmetro S+2C4
+0x1F,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Parâmetro S+2C5
+0x20,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Parâmetro S+2C6
+0x21,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Parâmetro S+2C7
+0x22,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Reenvio do valor S+2C8 lido em 67/68
+0x23,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x517a,Reenvio do valor S+2C8 lido em 67/68
+0x24,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,"Posição em relação a 200, S+430/434"
+0x25,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x5a2c,"Posição em relação a 200, S+430/434"
+0x26,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,"Posição em relação a 200, S+430..43C"
+0x27,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x5b3a,"Posição em relação a 200, S+430..43C"
+0x28,R,assinatura distinta da modal,8,,8,0x3ea4,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x29,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x2A,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x2B,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x2C,R,assinatura modal,8,,0,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x2D,R,assinatura modal,8,,0,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x2E,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x2F,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x30,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x31,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x32,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x33,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x34,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x35,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x36,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x37,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x38,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x39,R,assinatura modal,8,,0,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x3A,R,assinatura modal,8,,0,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x3B,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x3C,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x3D,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x3E,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x3F,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x40,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x41,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x42,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x43,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x44,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x45,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x46,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x47,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x48,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x49,R,assinatura distinta da modal,8,,8,0x4042,"Bloco de medidas ou estado, RAM S+4B..6C"
+0x5A,R,assinatura distinta da modal,16,,7,0x4196,"Leitura de linha de imagem para 0x80080000, espera C7"
+0x5B,?,direção aberta,,,,0x44a6 (MOV),"Nova seleção após captura de imagem, caminho condicional"
+0x60,R,assinatura distinta da modal,8,,1,0x3ea4,Resposta comparada com 1000 e gestão de evento
+0x61,R,assinatura distinta da modal,8,,3,0x3ea4,Estado copiado para S+44 sob condição
+0x62,R,assinatura distinta da modal,8,,0,0x3ea4,Atualização parcial de S+E2E
+0x63,R,assinatura distinta da modal,8,,8,0x3ea4,Byte de retorno em S+3BA
+0x64,R,assinatura distinta da modal,8,,8,0x3ea4,Byte de retorno em S+3BB
+0x65,R,assinatura distinta da modal,8,,8,0x3ea4,Byte de retorno em S+3BC
+0x66,R,assinatura distinta da modal,8,,8,0x3ea4,Byte de retorno em S+3BD
+0x67,R,assinatura distinta da modal,8,,8,0x3ea4,Byte alto de S+2C8
+0x68,R,assinatura distinta da modal,8,,8,0x3ea4,Byte baixo de S+2C8
+0x6C,R,assinatura distinta da modal,8,,1,0x3ea4,Byte alto da posição em S+438
+0x6D,R,assinatura distinta da modal,8,,8,0x3ea4,Byte baixo e conversão centrada em 200
+0x6E,R,assinatura distinta da modal,8,,8,0x3ea4,Byte de retorno em S+3BE
+0x6F,R,assinatura distinta da modal,8,,8,0x3ea4,Byte de retorno em S+3BF
+0x70,R,assinatura distinta da modal,8,,8,0x3ea4,Byte de retorno em S+3C0
+0x71,R,assinatura distinta da modal,8,,8,0x3ea4,Byte de retorno em S+3C1
+0x76,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x77,W,seletor W,8,"0,1,2",,0x4d76,Coeficiente de calibração indexado pela escala vertical
+0x78,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x79,W,seletor W,8,"0,1,2",,0x6ab2,Coeficiente de calibração indexado pela escala vertical
+0x7A,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x7B,W,seletor W,8,"0,1,2",,0x69fc,Coeficiente de calibração indexado pela escala vertical
+0x7C,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x7D,W,seletor W,8,"0,1,2",,0x6946,Coeficiente de calibração indexado pela escala vertical
+0x7E,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x7F,W,seletor W,8,"0,1,2",,0x67d4,Coeficiente de calibração indexado pela escala vertical
+0x80,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x81,W,seletor W,8,"0,1,2",,0x688a,Coeficiente de calibração indexado pela escala vertical
+0x82,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x83,W,seletor W,8,"0,1,2",,0x6b68,Coeficiente de calibração indexado pela escala vertical
+0x84,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x85,W,seletor W,8,"0,1,2",,0x6c1e,Coeficiente de calibração indexado pela escala vertical
+0x86,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Transformação de S+444
+0x87,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x6dae,Transformação de S+444
+0x88,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Transformação de S+448
+0x89,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x6ce6,Transformação de S+448
+0x8A,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Parâmetro dependente da base de tempo
+0x8B,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7720,Parâmetro dependente da base de tempo
+0x8C,R,assinatura distinta da modal,8,,4,0x3ea4,Par de índices de 32 bits usado no cálculo de 94 e 98
+0x8D,R,assinatura distinta da modal,8,,8,0x526e,Par de índices de 32 bits usado no cálculo de 94 e 98
+0x8E,R,assinatura distinta da modal,8,,8,0x52fe,Par de índices de 32 bits usado no cálculo de 94 e 98
+0x8F,R,assinatura distinta da modal,8,,7,0x538e,Par de índices de 32 bits usado no cálculo de 94 e 98
+0x90,R,assinatura modal,8,,0,0x541a,Par de índices de 32 bits usado no cálculo de 94 e 98
+0x91,R,assinatura distinta da modal,8,,5,0x54a2,Par de índices de 32 bits usado no cálculo de 94 e 98
+0x92,R,assinatura distinta da modal,8,,8,0x5532,Par de índices de 32 bits usado no cálculo de 94 e 98
+0x93,R,assinatura distinta da modal,8,,8,0x55c2,Par de índices de 32 bits usado no cálculo de 94 e 98
+0x94,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x5934,"Distância modular calculada pelo MCU após 8C, menos 1 se positiva"
+0x95,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7d96,"Distância modular calculada pelo MCU após 8C, menos 1 se positiva"
+0x96,W,seletor W,8,"0,1,2,3,4",,0x7e0a,"Distância modular calculada pelo MCU após 8C, menos 1 se positiva"
+0x97,W,sem correspondência,8,,,0x7e6c,"Distância modular calculada pelo MCU após 8C, menos 1 se positiva"
+0x98,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7cda,"Segundo índice modular calculado pelo MCU após 8C, menos 1 se positivo"
+0x99,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x7d96,"Segundo índice modular calculado pelo MCU após 8C, menos 1 se positivo"
+0x9A,W,seletor W,8,"0,1,2,3,4",,0x7e0a,"Segundo índice modular calculado pelo MCU após 8C, menos 1 se positivo"
+0x9B,W,sem correspondência,8,,,0x7e6c,"Segundo índice modular calculado pelo MCU após 8C, menos 1 se positivo"
+0x9C,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x9D,W,seletor W,8,"0,1,2",,0x5cb0,Coeficiente de calibração indexado pela escala vertical
+0x9E,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0x9F,W,seletor W,8,"0,1,2",,0x72de,Coeficiente de calibração indexado pela escala vertical
+0xA0,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0xA1,W,seletor W,8,"0,1,2",,0x7228,Coeficiente de calibração indexado pela escala vertical
+0xA2,W,seletor W,8,"0,1,2,3,4,5,6,7",,0x3ea4,Coeficiente de calibração indexado pela escala vertical
+0xA3,W,seletor W,8,"0,1,2",,0x7394,Coeficiente de calibração indexado pela escala vertical

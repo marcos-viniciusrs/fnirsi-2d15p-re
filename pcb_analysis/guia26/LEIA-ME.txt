@@ -1,0 +1,15 @@
+Abra guia.html localmente. O arquivo já contém a foto e as marcações.
+As linhas tracejadas são pares candidatos para medição. Não representam trilhas nem instruções de soldagem.
+0.png placa principal
+1.png U4 e redes R1/R2
+2.png U5 e redes R3/R4
+3.png U3 até os 595 (pares candidatos)
+4.png saídas dos 595
+5.png seletores 4051 e NXA
+6.png NXA esquerdo
+7.png NXA direito
+8.png TFT (índices da foto)
+9.png U3 LQFP100
+10.png U2 SDRAM
+11.png gancho lateral
+pontos.csv contém coordenadas em pixels de frame_00569.png e colunas para anotar medições.

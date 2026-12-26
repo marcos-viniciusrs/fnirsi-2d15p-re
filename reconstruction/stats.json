@@ -1,0 +1,111 @@
+{
+  "physical": 4915136,
+  "raw_set": 505626,
+  "geom_bits": 4900028,
+  "set_bits": 505626,
+  "entropy": 0.4790218292644149,
+  "peak_frame": [
+    {
+      "axis": "frame",
+      "lag": 246,
+      "correlation": 0.8533774
+    },
+    {
+      "axis": "frame",
+      "lag": 492,
+      "correlation": 0.7922667
+    },
+    {
+      "axis": "frame",
+      "lag": 31,
+      "correlation": 0.7581772
+    },
+    {
+      "axis": "frame",
+      "lag": 215,
+      "correlation": 0.6457654
+    },
+    {
+      "axis": "frame",
+      "lag": 62,
+      "correlation": 0.6366609
+    }
+  ],
+  "peak_bit": [
+    {
+      "axis": "bit",
+      "lag": 54,
+      "correlation": 0.8157867
+    },
+    {
+      "axis": "bit",
+      "lag": 108,
+      "correlation": 0.7164443
+    },
+    {
+      "axis": "bit",
+      "lag": 162,
+      "correlation": 0.6736154
+    },
+    {
+      "axis": "bit",
+      "lag": 3,
+      "correlation": 0.6571104
+    },
+    {
+      "axis": "bit",
+      "lag": 216,
+      "correlation": 0.6378665
+    }
+  ],
+  "covered_once": 4887216,
+  "overlap": 0,
+  "uncovered": 12812,
+  "uncovered_ones": 584,
+  "gap_ones": 0,
+  "hard": {
+    "n": 24,
+    "ones": 1298,
+    "bits": 23328,
+    "repeat_zero": 2,
+    "same06": 1,
+    "same_led": 2,
+    "unique": 23
+  },
+  "io_end": {
+    "n": 70,
+    "ones": 357,
+    "bits": 15120,
+    "repeat_zero": 23,
+    "same06": 48,
+    "same_led": 23,
+    "unique": 23
+  },
+  "io_side": {
+    "n": 48,
+    "ones": 1363,
+    "bits": 15552,
+    "repeat_zero": 4,
+    "same06": 26,
+    "same_led": 4,
+    "unique": 38
+  },
+  "pib": {
+    "n": 502,
+    "ones": 33309,
+    "bits": 731916,
+    "repeat_zero": 39,
+    "same06": 27,
+    "same_led": 38,
+    "unique": 462
+  },
+  "plb": {
+    "n": 2450,
+    "ones": 468715,
+    "bits": 4101300,
+    "repeat_zero": 1,
+    "same06": 0,
+    "same_led": 1,
+    "unique": 2450
+  }
+}

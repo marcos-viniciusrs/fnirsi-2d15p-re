@@ -1,0 +1,281 @@
+{
+  "firmware_app": "APP_2D15P_V2.7_260826.bin",
+  "steps": 1500001,
+  "mmio_writes": 798,
+  "err": null,
+  "rom_calls": [
+    [
+      "0x11000430",
+      "0x16589",
+      "0x4c74",
+      "0xb11ffac",
+      "0x3fd7b"
+    ],
+    [
+      "0x11000430",
+      "0x16589",
+      "0x4c74",
+      "0xb11ffac",
+      "0x4019b"
+    ]
+  ],
+  "periph_write_counts": {
+    "SYS": 57,
+    "0x400aa000": 1,
+    "PORTA": 70,
+    "0x400aa020": 1,
+    "0x400aa040": 3,
+    "0x400aa044": 2,
+    "PORTM": 71,
+    "0x400aa010": 1,
+    "0x400aa014": 1,
+    "PORTB": 45,
+    "0x40043804": 6,
+    "0x40043808": 2,
+    "0x4004380c": 2,
+    "0x4004381c": 2,
+    "0x40043004": 6,
+    "0x40043008": 2,
+    "0x4004300c": 2,
+    "0x4004301c": 2,
+    "0x40043800": 38,
+    "PORTE": 48,
+    "PORTN": 54,
+    "PORTC": 60,
+    "SDRAMC": 4,
+    "I2C0": 32,
+    "PORTD": 96,
+    "GPIOD": 34,
+    "GPIOA": 8,
+    "0x40002014": 1,
+    "0x40002018": 1,
+    "0x4000201c": 1,
+    "0x40002024": 1,
+    "0x40002040": 1,
+    "0x40002044": 1,
+    "0x40002048": 1,
+    "0x4000204c": 1,
+    "0x40002050": 1,
+    "0x40002000": 1,
+    "0x40002004": 1,
+    "0x4000200c": 1,
+    "GPION": 3,
+    "GPIOC": 55,
+    "PWM3": 11,
+    "0x4004640c": 1,
+    "0x40046400": 1,
+    "TIMRG": 2,
+    "TIMR1": 10,
+    "0x4000c008": 4,
+    "0x4000c000": 1,
+    "0x4000c004": 1,
+    "0x4000c03c": 1,
+    "0x4000c030": 1,
+    "0x4000c034": 1,
+    "0x4000c038": 1,
+    "0x4000c040": 1,
+    "0x40049000": 8,
+    "0x40049008": 3,
+    "0x4004900c": 1,
+    "0x4004908c": 2,
+    "0x40049094": 2,
+    "0x40049098": 2,
+    "0x4004909c": 2,
+    "0x400490b0": 1,
+    "0x400490f0": 4,
+    "GPIOB": 1,
+    "GPIOM": 8,
+    "SPI0": 8
+  },
+  "sys_clk": {
+    "CLKSEL_hex": "0xc0004",
+    "PLLCR_hex": "0x0",
+    "PLLDIV_hex": "0x0",
+    "PLL_INDIV": 0,
+    "PLL_FBDIV": 0,
+    "PLL_OUTDIV": 2
+  },
+  "lcd": {},
+  "sdramc": {
+    "CFG_hex": "0x6",
+    "TIM_hex": "0x753061",
+    "CLKDIV": 1,
+    "CAS": 3,
+    "HIGHFREQ": 1,
+    "SIZE_MB": 8,
+    "tRCD": 1,
+    "tRC": 8,
+    "tRP": 1,
+    "t100US": 30000
+  },
+  "pins_count": 110,
+  "final_regs": {
+    "SYS": {
+      "SYS.CLKSEL": "0xc0004",
+      "SYS.CLKDIVx_ON": "0x1",
+      "SYS.CLKEN0": "0x6600bb3f",
+      "SYS.CLKEN1": "0x1000",
+      "SYS.USBPHYCR": "0x2"
+    },
+    "PORTA": {
+      "PORTA.FUNC0": "0xff411",
+      "PORTA.FUNC1": "0x22004520",
+      "PORTA.PULLU": "0x30e3",
+      "PORTA.PULLD": "0x100",
+      "PORTA.INEN": "0x31e3",
+      "PORTA.OPEND": "0x3"
+    },
+    "PORTB": {
+      "PORTB.FUNC0": "0x11622602",
+      "PORTB.FUNC1": "0x70302444",
+      "PORTB.PULLU": "0x2",
+      "PORTB.INEN": "0x2012"
+    },
+    "PORTC": {
+      "PORTC.FUNC0": "0xf006665",
+      "PORTC.FUNC1": "0x11634440",
+      "PORTC.PULLU": "0x130",
+      "PORTC.INEN": "0xc1b0"
+    },
+    "PORTE": {
+      "PORTE.FUNC0": "0x11111111",
+      "PORTE.FUNC1": "0x11111111",
+      "PORTE.INEN": "0x3fff"
+    },
+    "PORTM": {
+      "PORTM.FUNC0": "0x210100",
+      "PORTM.FUNC1": "0x33222003",
+      "PORTM.PULLU": "0x6c3",
+      "PORTM.INEN": "0x6db"
+    },
+    "PORTN": {
+      "PORTN.FUNC0": "0x11402105",
+      "PORTN.FUNC1": "0x11111111",
+      "PORTN.PULLU": "0x12",
+      "PORTN.INEN": "0x12"
+    },
+    "GPIOA": {
+      "GPIOA.ODR": "0x20",
+      "GPIOA.DIR": "0x20e0"
+    },
+    "GPIOC": {
+      "GPIOC.ODR": "0x20",
+      "GPIOC.DIR": "0x130"
+    },
+    "GPIOD": {
+      "GPIOD.ODR": "0x800",
+      "GPIOD.DIR": "0xc00",
+      "GPIOD.INTBE": "0x8200",
+      "GPIOD.INTEN": "0x8201",
+      "GPIOD.INTCLR": "0x200"
+    },
+    "GPIOM": {
+      "GPIOM.ODR": "0x8",
+      "GPIOM.DIR": "0x8"
+    },
+    "GPION": {
+      "GPION.ODR": "0x10",
+      "GPION.DIR": "0x10"
+    },
+    "TIMR0": {
+      "TIMR1.LOAD": "0xffe",
+      "TIMR1.CR": "0x8",
+      "TIMR1.IF": "0x2"
+    },
+    "TIMR1": {
+      "TIMR1.LOAD": "0xffe",
+      "TIMR1.CR": "0x8",
+      "TIMR1.IF": "0x2"
+    },
+    "TIMRG": {
+      "TIMRG.EN": "0x2"
+    },
+    "UART2": {
+      "UART2+0x4": "0x4214",
+      "UART2+0x8": "0x800003d0",
+      "UART2+0xc": "0x7070000",
+      "UART2+0x1c": "0xa"
+    },
+    "UART3": {
+      "UART3+0x0": "0xa",
+      "UART3+0x4": "0x201",
+      "UART3+0x8": "0x50000051",
+      "UART3+0xc": "0x3030000",
+      "UART3+0x1c": "0xa"
+    },
+    "SPI0": {
+      "SPI0.CTRL": "0x20001378",
+      "SPI0.STAT": "0xe",
+      "SPI0.IF": "0x37f"
+    },
+    "SPI1": {
+      "SPI1.STAT": "0xe"
+    },
+    "I2C0": {
+      "I2C0.CR": "0x3",
+      "I2C0.TR": "0x1",
+      "I2C0.TXDATA": "0xbb",
+      "I2C0.IF": "0xffffffff",
+      "I2C0.IE": "0x8800000c",
+      "I2C0.CLK": "0x11831"
+    },
+    "ADC0": {
+      "ADC0+0x0": "0x1",
+      "ADC0+0xc": "0x3f3f3f3f",
+      "ADC0+0x8c": "0x1",
+      "ADC0+0x94": "0x1",
+      "ADC0+0xb0": "0x4",
+      "ADC0+0xf0": "0x9"
+    },
+    "PWM2": {
+      "PWM3.CR": "0x5",
+      "PWM3.PERIOD": "0xffe",
+      "PWM3.CMPA": "0x800",
+      "PWM3.CMPB": "0x800",
+      "PWM3.IF": "0x3f"
+    },
+    "PWM3": {
+      "PWM3.CR": "0x5",
+      "PWM3.PERIOD": "0xffe",
+      "PWM3.CMPA": "0x800",
+      "PWM3.CMPB": "0x800",
+      "PWM3.IF": "0x3f"
+    },
+    "PWMG": {
+      "PWMG+0x0": "0x8",
+      "PWMG+0xc": "0x3f"
+    },
+    "SDRAMC": {
+      "SDRAMC.TIM": "0x753061",
+      "SDRAMC.CFG": "0x6",
+      "SDRAMC.T64": "0x960"
+    },
+    "LCD": {
+      "LCD+0x0": "0x1",
+      "LCD+0xc": "0x2",
+      "LCD+0x14": "0x21d6",
+      "LCD+0x18": "0xfddf2d04",
+      "LCD+0x1c": "0x550f1604",
+      "LCD+0x24": "0xffff",
+      "LCD+0x40": "0x1ff",
+      "LCD+0x44": "0x1df0000",
+      "LCD+0x48": "0x10f0000",
+      "LCD+0x4c": "0x80000000",
+      "LCD+0x50": "0x1df"
+    },
+    "DMA2D": {
+      "DMA2D+0x0": "0xff",
+      "DMA2D+0x4": "0x2",
+      "DMA2D+0x8": "0x25800301",
+      "DMA2D+0x30": "0x80000000",
+      "DMA2D+0x38": "0x2",
+      "DMA2D+0x40": "0x1df010f"
+    },
+    "PORTD": {
+      "PORTD.PULLU": "0x7c06",
+      "PORTD.PULLD": "0x1",
+      "PORTD.INEN": "0xffff",
+      "PORTD.OPEND": "0x3f8"
+    }
+  }
+}

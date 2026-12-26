@@ -1,0 +1,127 @@
+{
+  "spi_test_1kHz_expected": "0x0000866D",
+  "spi_test_1kHz_latched": "0x0000866D",
+  "spi_test_1kHz_match": true,
+  "spi_test_amp_expected": "0xA5",
+  "spi_test_amp_latched": "0xA5",
+  "spi_test_amp_match": true,
+  "spi_test_fast_ftw": "0x02000000",
+  "phase_accum_68_cycles_exact_match": true,
+  "sine_64pt_peak": 254,
+  "sine_64pt_trough": 0,
+  "sine_64pt_max_err_vs_ideal": 0,
+  "sample_points": [
+    {
+      "cyc": 2,
+      "phase": 67108864,
+      "rom_addr": 16,
+      "sine": 139,
+      "dac": 138
+    },
+    {
+      "cyc": 3,
+      "phase": 100663296,
+      "rom_addr": 32,
+      "sine": 152,
+      "dac": 151
+    },
+    {
+      "cyc": 4,
+      "phase": 134217728,
+      "rom_addr": 48,
+      "sine": 164,
+      "dac": 163
+    },
+    {
+      "cyc": 5,
+      "phase": 167772160,
+      "rom_addr": 64,
+      "sine": 176,
+      "dac": 175
+    },
+    {
+      "cyc": 6,
+      "phase": 201326592,
+      "rom_addr": 80,
+      "sine": 187,
+      "dac": 186
+    },
+    {
+      "cyc": 7,
+      "phase": 234881024,
+      "rom_addr": 96,
+      "sine": 198,
+      "dac": 197
+    },
+    {
+      "cyc": 8,
+      "phase": 268435456,
+      "rom_addr": 112,
+      "sine": 208,
+      "dac": 207
+    },
+    {
+      "cyc": 9,
+      "phase": 301989888,
+      "rom_addr": 128,
+      "sine": 217,
+      "dac": 216
+    },
+    {
+      "cyc": 10,
+      "phase": 335544320,
+      "rom_addr": 144,
+      "sine": 225,
+      "dac": 224
+    },
+    {
+      "cyc": 11,
+      "phase": 369098752,
+      "rom_addr": 160,
+      "sine": 233,
+      "dac": 232
+    },
+    {
+      "cyc": 12,
+      "phase": 402653184,
+      "rom_addr": 176,
+      "sine": 239,
+      "dac": 238
+    },
+    {
+      "cyc": 13,
+      "phase": 436207616,
+      "rom_addr": 192,
+      "sine": 244,
+      "dac": 243
+    },
+    {
+      "cyc": 14,
+      "phase": 469762048,
+      "rom_addr": 208,
+      "sine": 249,
+      "dac": 248
+    },
+    {
+      "cyc": 15,
+      "phase": 503316480,
+      "rom_addr": 224,
+      "sine": 252,
+      "dac": 251
+    },
+    {
+      "cyc": 16,
+      "phase": 536870912,
+      "rom_addr": 240,
+      "sine": 253,
+      "dac": 252
+    },
+    {
+      "cyc": 17,
+      "phase": 570425344,
+      "rom_addr": 256,
+      "sine": 254,
+      "dac": 253
+    }
+  ]
+}

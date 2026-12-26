@@ -1,0 +1,2 @@
+record,address,name,data_offset,bits,ones,kind
+0,256,ED0100,624882,9216,1472,PLL_CONFIG

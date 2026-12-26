@@ -1,0 +1,3 @@
+Detected vias: front=4662, back=2622, confirmed_F_B_matches=1062 (tol<=1.25mm)
+Built SVG overlays: /home/marcos/Projetos/FNIRSI_2D15P_RE/pcb_analysis/overlays/front_traces_vias.svg, /home/marcos/Projetos/FNIRSI_2D15P_RE/pcb_analysis/overlays/back_traces_vias.svg (110 vector trace segments)
+Built updated inventory: /home/marcos/Projetos/FNIRSI_2D15P_RE/pcb_analysis/Inventario_2D15P_v2.csv (540 -> 563 rows, +23 newly revealed components)

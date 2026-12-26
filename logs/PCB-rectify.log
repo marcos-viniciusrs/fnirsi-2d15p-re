@@ -1,0 +1,36 @@
+Initial Front 569->mm RMS = 0.740 mm
+  U1_center   : err=0.657 mm
+  U2_center   : err=0.668 mm
+  U3_center   : err=0.846 mm
+  U4_center   : err=0.849 mm
+  U5_center   : err=0.720 mm
+  J1_pin1_3V3 : err=0.451 mm
+  Y1_25MHz    : err=0.330 mm
+  Y2_12MHz    : err=0.843 mm
+  U6_Flash    : err=0.317 mm
+  U101_HC595  : err=0.499 mm
+  U102_HC595  : err=0.238 mm
+  J101_batt   : err=1.224 mm
+  J102_dmm    : err=1.372 mm
+  J104_fpc_sm : err=0.286 mm
+  J105_cal    : err=0.692 mm
+Refined Front 569->mm (15 inliers) RMS = 0.740 mm
+Saved pcb_front_rectified.png ((3800, 2100))
+
+Initial Back 811->mm (mirrored) RMS = 1.056 mm
+  H_top_left    : f_mm=( 61.37, 48.87) err=1.725 mm
+  H_top_mid_L   : f_mm=(118.11, 48.81) err=0.158 mm
+  H_fid_aboveU1 : f_mm=(138.82, 77.23) err=0.584 mm
+  H_white_hole  : f_mm=(122.20,101.33) err=0.868 mm
+  H_top_right   : f_mm=(219.86, 55.54) err=0.683 mm
+  H_mid_right   : f_mm=(236.59,103.51) err=0.764 mm
+  H_bot_left    : f_mm=( 81.69,140.79) err=0.562 mm
+  J1_pin3V3     : f_mm=(127.80,118.92) err=0.713 mm
+  J1_pinGND     : f_mm=(139.21,118.69) err=0.626 mm
+  SWD_pin3V3    : f_mm=( 88.87, 87.75) err=1.547 mm
+  SWD_pinCLK    : f_mm=( 96.14, 87.58) err=1.877 mm
+Refined Back 811->mm (11 inliers) RMS = 1.056 mm
+Saved pcb_back_rectified_mirrored.png ((3800, 2100))
+Saved pcb_front_mosaic.png ((3800, 2100))
+Saved pcb_front_back_check.jpg
+Saved pcb_analysis/rectified/transforms.json

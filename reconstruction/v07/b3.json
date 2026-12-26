@@ -1,0 +1,66 @@
+{
+  "output": {
+    "tile": "x40y2",
+    "pin": "A0",
+    "x": "40",
+    "y": "2",
+    "direction": "OUT",
+    "group": "USER_OUT_OTHER",
+    "ball_estimate": "Bank3:IO_R1P(B3)",
+    "signal": "x5y61.Q0",
+    "peer": "M_3_4_21"
+  },
+  "lsb_first": [
+    "x5y61.Q2",
+    "x2y62.Q3",
+    "x2y62.Q2",
+    "x2y62.Q1",
+    "x5y61.Q3",
+    "x1y63.Q5",
+    "x1y63.Q4",
+    "x2y62.Q0",
+    "x5y63.Q1",
+    "x5y63.Q0",
+    "x2y63.Q4",
+    "x2y63.Q7",
+    "x2y63.Q6",
+    "x2y63.Q5"
+  ],
+  "d": [
+    "x5y61.F2",
+    "x2y60.F5",
+    "x2y60.FX5",
+    "x2y60.F6",
+    "x5y61.F3",
+    "x2y60.F7",
+    "x2y60.FX7",
+    "x2y61.F4",
+    "x5y63.F1",
+    "x5y63.F0",
+    "x2y63.F4",
+    "x2y61.F6",
+    "x2y61.FX6",
+    "x2y63.F5",
+    "x5y61.FX0"
+  ],
+  "period": 10000,
+  "levels": {
+    "0": 4999,
+    "1": 5001
+  },
+  "transitions_before_edge": [
+    [
+      4999,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "assumptions": [
+    "CLK6 paired",
+    "unresolved ? = 1",
+    "E codes from sim_validate"
+  ]
+}

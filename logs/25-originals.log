@@ -1,0 +1,12 @@
+input/2D15P_Firmware_V2.7.0.7.zip: OK
+input/2D15P_analise.zip: OK
+bitstreams/FPGA_2D15P_v0.7.bin: OK
+bitstreams/seno.csv: OK
+firmware/2D15P_V2.7.0.7_260826.bin: OK
+firmware/CHANGELOG.txt: OK
+firmware/MCU_regiao_0x1000_0x6c000.bin: OK
+firmware/README.txt: OK
+pcb_analysis/Inventario_2D15P.csv: OK
+diagrams/2D15P_FPGA.svg: OK
+reports/evidencias.md: OK
+tools/conferir.py: OK

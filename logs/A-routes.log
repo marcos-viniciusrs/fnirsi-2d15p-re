@@ -1,0 +1,3 @@
+led 198 [193, 106, 193] endpoints 183 {'plb_port': 119, 'tie': 50, 'open_wire': 5, 'clock': 3, 'pib_port': 6} roots 94 unconsumed 41
+v07 108021 [106980, 84628, 106143] endpoints 57937 {'tie': 12547, 'plb_port': 41159, 'pib_port': 2547, 'open_wire': 1041, 'clock': 643} roots 25685 unconsumed 15735
+v06 104873 [103850, 81523, 102926] endpoints 57244 {'tie': 12584, 'open_wire': 1023, 'plb_port': 40542, 'pib_port': 2509, 'clock': 586} roots 25196 unconsumed 15224

@@ -1,0 +1,83 @@
+{
+  "url": "https://api.github.com/repos/awto-au/pluribus/issues/67",
+  "repository_url": "https://api.github.com/repos/awto-au/pluribus",
+  "labels_url": "https://api.github.com/repos/awto-au/pluribus/issues/67/labels{/name}",
+  "comments_url": "https://api.github.com/repos/awto-au/pluribus/issues/67/comments",
+  "events_url": "https://api.github.com/repos/awto-au/pluribus/issues/67/events",
+  "html_url": "https://github.com/awto-au/pluribus/issues/67",
+  "id": 4922267504,
+  "node_id": "I_kwDOTJKArc8AAAABJWPXcA",
+  "number": 67,
+  "title": "Add Anlogic EG4 family (EG4S20) — 3rd FPGA backend; Tang Dynasty now available",
+  "user": {
+    "login": "awto-au",
+    "id": 202906,
+    "node_id": "MDQ6VXNlcjIwMjkwNg==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/202906?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/awto-au",
+    "html_url": "https://github.com/awto-au",
+    "followers_url": "https://api.github.com/users/awto-au/followers",
+    "following_url": "https://api.github.com/users/awto-au/following{/other_user}",
+    "gists_url": "https://api.github.com/users/awto-au/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/awto-au/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/awto-au/subscriptions",
+    "organizations_url": "https://api.github.com/users/awto-au/orgs",
+    "repos_url": "https://api.github.com/users/awto-au/repos",
+    "events_url": "https://api.github.com/users/awto-au/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/awto-au/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "labels": [
+
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [
+
+  ],
+  "milestone": null,
+  "comments": 1,
+  "created_at": "2026-07-19T10:14:27Z",
+  "updated_at": "2026-07-19T11:09:44Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "OWNER",
+  "issue_field_values": [
+
+  ],
+  "type": null,
+  "status": null,
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+    "total": 0,
+    "completed": 0,
+    "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+    "blocked_by": 0,
+    "total_blocked_by": 0,
+    "blocking": 0,
+    "total_blocking": 0
+  },
+  "body": "## Context\n\nPluribus is backend-agnostic and currently supports two FPGA families: Lattice\nMachXO2 (prjtrellis) and Gowin GW1N (Project Apicula). **Anlogic EG4**\n(Eagle `EG4S20`, the silicon on the Sipeed Lichee Tang) is the natural third\ntarget — pluribus already has an `EG4S20` bitstream to lift.\n\n## What's already RE'd (container framing, CRC-verified)\n\nThe EG4 bitstream container is fully reverse-engineered and CRC-checked:\n\n- `cc55aa33` preamble.\n- Records: `Tag(1) Flag(1) Size(2 BE) Data CRC(2 BE)`, CRC-16/BUYPASS.\n- 1259 CLB frames × 488 B + 116 BRAM frames.\n- IDCODE `0x0a014c35`, part `EG4S20BG256`.\n\n(Parser + notes live under the repo's scratch `tmp/` area.)\n\n## What's needed\n\n1. **Fuse database** for `eagle_s20` — the fabric fuse→feature map.\n   `mmicko/prjtang` has the tooling (`create_database.py`) that fuzzes using\n   **Anlogic Tang Dynasty**. TD is now available (extracted under `sources/`,\n   license `HOST_ID = ANY`).\n2. **`lifters/anlogic_lift.py`** — a new lifter translating decoded EG4 config\n   into the generic `cells`/`nets`/`arcs` schema, registered as\n   `family=\"anlogic\"` (mirror the machxo2/gowin lifters; use the parametric\n   `trellis_lift.py` path if it fits).\n3. **Pipeline wiring** — a `family==\"anlogic\"` branch in `load.py` /\n   `run_pipeline.py`, a board dir, and `scripts/anlogic_unpack.py` analogous to\n   `gowin_unpack.py`.\n4. **Validation** — round-trip a known EG4S20 design (a vendor test bitstream,\n   `LicheeTangNewIoMap_BitStream.bit`, ships with the SDK) through TD → decode →\n   LEC, then lift the second EG4S20 target bitstream end-to-end.\n\n## Blockers cleared\n\n- Tang Dynasty downloaded (Sipeed station) and extracted under `sources/`\n  (`TD_RELEASE_March2020_r4.6.4_RHEL.zip`, `TD1812_linux.rar`) with\n  `Anlogic_*.lic`.\n\n## Acceptance\n\n- `eagle_s20` fuse DB builds; `anlogic_lift.py` lifts the vendor test bitstream\n  and LEC-validates a known design; the second EG4S20 bitstream lifts\n  end-to-end.\n\n## Notes\n\n- prjtang is the decoder analogue of prjtrellis / apicula for this family. Keep\n  the EG4 path separate and gated — no per-family hacks in the MachXO2/Gowin\n  core.\n- `sources/` is gitignored; keep the vendor installer and license out of the\n  repo.\n",
+  "closed_by": null,
+  "reactions": {
+    "url": "https://api.github.com/repos/awto-au/pluribus/issues/67/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/awto-au/pluribus/issues/67/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+}

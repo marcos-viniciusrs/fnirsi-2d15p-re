@@ -1,0 +1,5 @@
+file,line,driver,intermediate,load,truth,terms,flags,via_buf
+ref/101d2ea8df,784,x10y39.F2,x13y41.F5,x13y42.D7,F0F0,"{""C"": ""x10y39.F2""}",,1
+ref/101d2ea8df,1279,x10y39.F2,x13y41.F5,x13y44.B5,F0F0,"{""C"": ""x10y39.F2""}",,1
+ref/b23863583c,787,x19y56.F1,x23y59.F2,x23y58.E4,F0F0,"{""C"": ""x19y56.F1""}",,1
+ref/b23863583c,2610,x13y14.F4,x13y15.F4,x13y13.A7,F0F0 FF00,"{""C"": ""x13y14.F4"", ""D"": ""x17y18.Q6""}",MC1_FX1MUXRIP_N_S2 MC1_FX0MUXRIP_N_S2,1

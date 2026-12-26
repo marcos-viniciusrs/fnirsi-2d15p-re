@@ -1,0 +1,5 @@
+TX signatures 52
+changed source counts 0 of 242 MCU R 0
+Counter({'seletor W': 62, 'assinatura distinta da modal': 53, 'sem correspondência': 11, 'assinatura modal': 5, 'direção aberta': 1})
+sem correspondência ['0x0C', '0x0D', '0x17', '0x81', '0x82', '0x83', '0x97', '0x9B', '0x9D', '0x9F', '0xA0']
+assinatura modal ['0x2C', '0x2D', '0x39', '0x3A', '0x90']

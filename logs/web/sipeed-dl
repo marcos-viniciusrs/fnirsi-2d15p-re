@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下载站 - Sipeed</title>
+<meta name="keywords" content="sipeed,矽速,矽速科技,资料下载,开源硬件,人脸识别,机器人视觉,AI模组,AI开源硬件">
+<meta name="description" content="Sipeed-中文下载站,资料下载.">
+<meta name="renderer" content="webkit">
+<link rel="icon" href="/_static/favicon.ico">
+<!-- This shell is the same for every page URL and is cached by the CDN for
+     a month, so it must not change between releases: no data, no build
+     hash. The loader asks /_api/version (not cached by the CDN) for the
+     current build and loads /_api/asset/style and /_api/asset/app with it
+     (no .js/.css suffix: production nginx serves those from disk). The
+     script is added only after the stylesheet has loaded: no unstyled flash.
+     Each asset is checked (CSS sets --dl-ready, the app sets DL_APP_READY),
+     retried once, and otherwise a plain error message is shown. -->
+<style>html,body{margin:0;background:#F5F6F8;color:#1F2328;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif}#app{min-height:100vh}</style>
+<script>
+(function () {
+    var MSG = '页面加载失败，请刷新重试 · Failed to load, please refresh';
+    function fail() {
+        var app = document.getElementById('app');
+        if (!app) { document.addEventListener('DOMContentLoaded', fail); return; }
+        while (app.firstChild) app.removeChild(app.firstChild);
+        var p = document.createElement('p');
+        p.setAttribute('style', 'margin:0;padding:24px;font-size:15px');
+        p.textContent = MSG;
+        app.appendChild(p);
+    }
+    function url(base, v, retry) {
+        var q = [];
+        if (v) q.push('v=' + encodeURIComponent(v));
+        if (retry) q.push('r=' + new Date().getTime());
+        return base + (q.length ? '?' + q.join('&') : '');
+    }
+    // Add a stylesheet or script; ok() checks it really is ours (not an
+    // error page). On failure retry once after 1s, then show MSG.
+    function add(tag, base, v, retry, ok, next) {
+        var el = document.createElement(tag), settled = false, timer;
+        function bad() {
+            if (settled) return;
+            settled = true;
+            clearTimeout(timer);
+            if (el.parentNode) el.parentNode.removeChild(el);
+            if (retry) fail();
+            else setTimeout(function () { add(tag, base, v, true, ok, next); }, 1000);
+        }
+        el.onload = function () {
+            if (settled) return;
+            if (!ok()) { bad(); return; }
+            settled = true;
+            clearTimeout(timer);
+            if (next) next();
+        };
+        el.onerror = bad;
+        timer = setTimeout(bad, 20000);
+        if (tag === 'link') { el.rel = 'stylesheet'; el.href = url(base, v, retry); }
+        else el.src = url(base, v, retry);
+        document.head.appendChild(el);
+    }
+    function start(v) {
+        add('link', '/_api/asset/style', v, false, function () {
+            return getComputedStyle(document.documentElement).getPropertyValue('--dl-ready').replace(/\s/g, '') === '1';
+        }, function () {
+            add('script', '/_api/asset/app', v, false, function () { return window.DL_APP_READY === true; });
+        });
+    }
+    var x = new XMLHttpRequest(), started = false;
+    function go(v) { if (!started) { started = true; start(v); } }
+    x.open('GET', '/_api/version');
+    x.timeout = 5000;
+    x.onload = function () {
+        var v = '';
+        try { v = x.status === 200 ? String(JSON.parse(x.responseText).build || '') : ''; } catch (e) { v = ''; }
+        go(/^[0-9a-f]{1,64}$/.test(v) ? v : '');
+    };
+    x.onerror = x.ontimeout = function () { go(''); };
+    x.send();
+})();
+var _hmt = _hmt || [];
+(function () {
+    var hm = document.createElement("script");
+    hm.src = "https://hm.baidu.com/hm.js?a27eb80371a6e84696fe2c7731478c99";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="padding:16px">本页面需要启用 JavaScript。Please enable JavaScript.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,24 @@
+KiCad 10 PASS: two registered photos, 13 PTH, 35 footprints, no parity conflicts. ERC Counter({'pin_not_connected': 735, 'isolated_pin_label': 16})
+J4 40 max mm 0.097
+RN1 8 max mm 0.047
+RN2 8 max mm 0.053
+RN3 8 max mm 0.051
+RN4 8 max mm 0.053
+RN5 8 max mm 0.044
+RN6 8 max mm 0.044
+RN7 8 max mm 0.041
+RN8 8 max mm 0.042
+U101 11 max mm 0.278
+U102 11 max mm 0.256
+U2 54 max mm 0.145
+U205 3 max mm 0.306
+U206 3 max mm 0.352
+U211 3 max mm 0.241
+U212 3 max mm 0.266
+U3 100 max mm 0.6
+U4 48 max mm 0.612
+U5 48 max mm 0.711
+Guide vs physical islands: 388, two CAL without pad. Max distance 0.7109
+U3 max along pad row 0.1757
+U4 max along pad row 0.1669
+U5 max along pad row 0.1763

@@ -1,0 +1,111 @@
+linha,grupo,indice,status_antigo,x0,y0,x1,y1,decisao,motivo
+142,ADC_CH2_A[7:0] (U4->U1 B3),1,visible,147.5068,91.2776,155.5068,84.7776,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+142,ADC_CH2_A[7:0] (U4->U1 B3),2,visible,147.7906,91.6269,155.7906,85.1269,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+142,ADC_CH2_A[7:0] (U4->U1 B3),3,visible,148.0743,91.9761,156.0743,85.4761,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+142,ADC_CH2_A[7:0] (U4->U1 B3),4,visible,148.3581,92.3254,156.3581,85.8254,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+142,ADC_CH2_A[7:0] (U4->U1 B3),5,visible,148.6419,92.6746,156.6419,86.1746,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+142,ADC_CH2_A[7:0] (U4->U1 B3),6,visible,148.9257,93.0239,156.9257,86.5239,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+142,ADC_CH2_A[7:0] (U4->U1 B3),7,visible,149.2094,93.3731,157.2094,86.8731,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+142,ADC_CH2_A[7:0] (U4->U1 B3),8,visible,149.4932,93.7224,157.4932,87.2224,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+143,ADC_CH2_B[7:0] (U4->U1 B3),1,visible,149.4685,93.3098,156.9685,86.8098,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+143,ADC_CH2_B[7:0] (U4->U1 B3),2,visible,149.7632,93.6498,157.2632,87.1498,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+143,ADC_CH2_B[7:0] (U4->U1 B3),3,visible,150.0579,93.9899,157.5579,87.4899,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+143,ADC_CH2_B[7:0] (U4->U1 B3),4,visible,150.3526,94.33,157.8526,87.83,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+143,ADC_CH2_B[7:0] (U4->U1 B3),5,visible,150.6474,94.67,158.1474,88.17,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+143,ADC_CH2_B[7:0] (U4->U1 B3),6,visible,150.9421,95.0101,158.4421,88.5101,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+143,ADC_CH2_B[7:0] (U4->U1 B3),7,visible,151.2368,95.3502,158.7368,88.8502,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+143,ADC_CH2_B[7:0] (U4->U1 B3),8,visible,151.5315,95.6902,159.0315,89.1902,retirar reta sintética,"ADC via RN1/2, ordem e canal pendentes"
+144,ADC_CH1_A[7:0] (U5->U1 B0),1,visible,149.4932,104.2776,157.4932,110.7776,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+144,ADC_CH1_A[7:0] (U5->U1 B0),2,visible,149.2094,104.6269,157.2094,111.1269,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+144,ADC_CH1_A[7:0] (U5->U1 B0),3,visible,148.9257,104.9761,156.9257,111.4761,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+144,ADC_CH1_A[7:0] (U5->U1 B0),4,visible,148.6419,105.3254,156.6419,111.8254,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+144,ADC_CH1_A[7:0] (U5->U1 B0),5,visible,148.3581,105.6746,156.3581,112.1746,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+144,ADC_CH1_A[7:0] (U5->U1 B0),6,visible,148.0743,106.0239,156.0743,112.5239,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+144,ADC_CH1_A[7:0] (U5->U1 B0),7,visible,147.7906,106.3731,155.7906,112.8731,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+144,ADC_CH1_A[7:0] (U5->U1 B0),8,visible,147.5068,106.7224,155.5068,113.2224,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+145,ADC_CH1_B[7:0] (U5->U1 B0),1,visible,151.5315,102.3098,159.0315,108.8098,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+145,ADC_CH1_B[7:0] (U5->U1 B0),2,visible,151.2368,102.6498,158.7368,109.1498,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+145,ADC_CH1_B[7:0] (U5->U1 B0),3,visible,150.9421,102.9899,158.4421,109.4899,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+145,ADC_CH1_B[7:0] (U5->U1 B0),4,visible,150.6474,103.33,158.1474,109.83,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+145,ADC_CH1_B[7:0] (U5->U1 B0),5,visible,150.3526,103.67,157.8526,110.17,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+145,ADC_CH1_B[7:0] (U5->U1 B0),6,visible,150.0579,104.0101,157.5579,110.5101,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+145,ADC_CH1_B[7:0] (U5->U1 B0),7,visible,149.7632,104.3502,157.2632,110.8502,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+145,ADC_CH1_B[7:0] (U5->U1 B0),8,visible,149.4685,104.6902,156.9685,111.1902,retirar reta sintética,"ADC via RN3/4, ordem e canal pendentes"
+146,DDS_DAC[7:0] (U1 A14..F16 -> R-2R),1,visible,142.8288,107.3456,139.3288,112.8456,retirar reta sintética,"DAC lógico, terminais da escada pendentes"
+146,DDS_DAC[7:0] (U1 A14..F16 -> R-2R),2,visible,142.4491,107.104,138.9491,112.604,retirar reta sintética,"DAC lógico, terminais da escada pendentes"
+146,DDS_DAC[7:0] (U1 A14..F16 -> R-2R),3,visible,142.0695,106.8624,138.5695,112.3624,retirar reta sintética,"DAC lógico, terminais da escada pendentes"
+146,DDS_DAC[7:0] (U1 A14..F16 -> R-2R),4,visible,141.6898,106.6208,138.1898,112.1208,retirar reta sintética,"DAC lógico, terminais da escada pendentes"
+146,DDS_DAC[7:0] (U1 A14..F16 -> R-2R),5,visible,141.3102,106.3792,137.8102,111.8792,retirar reta sintética,"DAC lógico, terminais da escada pendentes"
+146,DDS_DAC[7:0] (U1 A14..F16 -> R-2R),6,visible,140.9305,106.1376,137.4305,111.6376,retirar reta sintética,"DAC lógico, terminais da escada pendentes"
+146,DDS_DAC[7:0] (U1 A14..F16 -> R-2R),7,visible,140.5509,105.896,137.0509,111.396,retirar reta sintética,"DAC lógico, terminais da escada pendentes"
+146,DDS_DAC[7:0] (U1 A14..F16 -> R-2R),8,visible,140.1712,105.6544,136.6712,111.1544,retirar reta sintética,"DAC lógico, terminais da escada pendentes"
+147,R2R_SUM -> SGM8091,1,visible,138.0,112.0,150.5,127.5,retirar reta sintética,nó da soma não identificado
+148,SGM8091 -> J107 BNC_DDS,1,visible,150.5,127.5,161.7,129.3,retirar reta sintética,saída e BNC sem continuidade
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),1,visible,140.0203,86.9146,144.5203,70.4146,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),2,visible,140.551,87.0594,145.051,70.5594,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),3,visible,141.0816,87.2041,145.5816,70.7041,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),4,visible,141.6122,87.3488,146.1122,70.8488,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),5,visible,142.1428,87.4935,146.6428,70.9935,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),6,visible,142.6734,87.6382,147.1734,71.1382,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),7,visible,143.2041,87.7829,147.7041,71.2829,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),8,visible,143.7347,87.9276,148.2347,71.4276,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),9,visible,144.2653,88.0724,148.7653,71.5724,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),10,visible,144.7959,88.2171,149.2959,71.7171,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),11,visible,145.3266,88.3618,149.8266,71.8618,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),12,visible,145.8572,88.5065,150.3572,72.0065,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),13,visible,146.3878,88.6512,150.8878,72.1512,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),14,visible,146.9184,88.7959,151.4184,72.2959,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),15,visible,147.449,88.9406,151.949,72.4406,retirar reta sintética,"40 contatos, ordem RGB pendente"
+149,TFT_LCD_RGB_OUT (U1 B2/B3 -> J_TFT_40P),16,visible,147.9797,89.0854,152.4797,72.5854,retirar reta sintética,"40 contatos, ordem RGB pendente"
+150,Y1 25.000MHz -> 22R -> U1,1,visible,126.6,97.0,135.5,97.5,retirar reta sintética,"Y1 deslocado, série a medir"
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,1,visible,121.6846,93.4487,107.8846,106.9487,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,2,visible,121.3,93.0555,107.5,106.5555,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,3,visible,120.9154,92.6624,107.1154,106.1624,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,4,visible,120.5308,92.2692,106.7308,105.7692,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,5,visible,120.1461,91.8761,106.3461,105.3761,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,6,visible,119.7615,91.4829,105.9615,104.9829,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,7,visible,119.3769,91.0897,105.5769,104.5897,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,8,visible,118.9923,90.6966,105.1923,104.1966,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,9,visible,118.6077,90.3034,104.8077,103.8034,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,10,visible,118.2231,89.9103,104.4231,103.4103,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,11,visible,117.8385,89.5171,104.0385,103.0171,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,12,visible,117.4539,89.1239,103.6539,102.6239,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,13,visible,117.0692,88.7308,103.2692,102.2308,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,14,visible,116.6846,88.3376,102.8846,101.8376,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,15,visible,116.3,87.9445,102.5,101.4445,retirar reta sintética,retirada associação SDRAM externa a U3
+151,U2 W9864G6KH-6 <-> U3 MCU SDRAM,16,visible,115.9154,87.5513,102.1154,101.0513,retirar reta sintética,retirada associação SDRAM externa a U3
+152,Y2 12.000MHz -> U3 MCU,1,visible,106.0661,96.8385,102.2661,104.1385,retirar reta sintética,Y2 sem confirmação dos terminais
+152,Y2 12.000MHz -> U3 MCU,2,visible,105.5339,96.5615,101.7339,103.8615,retirar reta sintética,Y2 sem confirmação dos terminais
+153,U6 W25Q128 SPI -> U3 MCU,1,visible,85.5391,125.9021,93.4391,117.0021,retirar reta sintética,SPI flash sem mapa físico
+153,U6 W25Q128 SPI -> U3 MCU,2,visible,85.913,126.234,93.813,117.334,retirar reta sintética,SPI flash sem mapa físico
+153,U6 W25Q128 SPI -> U3 MCU,3,visible,86.287,126.566,94.187,117.666,retirar reta sintética,SPI flash sem mapa físico
+153,U6 W25Q128 SPI -> U3 MCU,4,visible,86.6609,126.8979,94.5609,117.9979,retirar reta sintética,SPI flash sem mapa físico
+155,J108 CH1 -> HFD4/3-S,1,visible,186.0,129.8,192.0,120.5,retirar reta sintética,BNC e relé sem continuidade
+156,CH1 Atten -> ADA4817-1,1,visible,192.0,120.5,199.5,103.5,retirar reta sintética,atenuador incompleto
+157,CH1 74HC4051 -> LMH6703,1,visible,199.5,103.5,181.5,95.5,retirar reta sintética,ordem do mux e amplificador pendente
+158,LMH6703 CH1 -> U5 ADC,1,visible,181.6712,95.6822,160.1712,115.8822,retirar reta sintética,canal físico do ADC em aberto
+158,LMH6703 CH1 -> U5 ADC,2,visible,181.3288,95.3178,159.8288,115.5178,retirar reta sintética,canal físico do ADC em aberto
+159,J109 CH2 -> HFD4/3-S,1,visible,209.6,130.2,216.0,120.5,retirar reta sintética,BNC e relé sem continuidade
+160,CH2 Atten -> ADA4817-1,1,visible,216.0,120.5,223.5,103.5,retirar reta sintética,atenuador incompleto
+161,CH2 74HC4051 -> LMH6703,1,visible,223.5,103.5,206.0,95.5,retirar reta sintética,ordem do mux e amplificador pendente
+162,LMH6703 CH2 -> U4 ADC,1,partial,205.935,95.7414,159.535,83.2414,retirar reta sintética,canal físico do ADC em aberto
+162,LMH6703 CH2 -> U4 ADC,2,partial,206.065,95.2586,159.665,82.7586,retirar reta sintética,canal físico do ADC em aberto
+164,U3 SPI0 <-> U1 Bank0 (C7/B6/D5),1,partial,106.2508,111.1352,135.7508,102.6352,retirar reta sintética,SPI lógico sem ligação física
+164,U3 SPI0 <-> U1 Bank0 (C7/B6/D5),2,partial,106.4169,111.7117,135.9169,103.2117,retirar reta sintética,SPI lógico sem ligação física
+164,U3 SPI0 <-> U1 Bank0 (C7/B6/D5),3,partial,106.5831,112.2883,136.0831,103.7883,retirar reta sintética,SPI lógico sem ligação física
+164,U3 SPI0 <-> U1 Bank0 (C7/B6/D5),4,partial,106.7492,112.8648,136.2492,104.3648,retirar reta sintética,SPI lógico sem ligação física
+165,U3 RGB565 -> U1 Bank1 (17b inferred),1,inferred,106.042,105.311,135.542,97.311,retirar reta sintética,RGB inferido sem pinagem
+165,U3 RGB565 -> U1 Bank1 (17b inferred),2,inferred,106.1728,105.7936,135.6728,97.7936,retirar reta sintética,RGB inferido sem pinagem
+165,U3 RGB565 -> U1 Bank1 (17b inferred),3,inferred,106.3037,106.2761,135.8037,98.2761,retirar reta sintética,RGB inferido sem pinagem
+165,U3 RGB565 -> U1 Bank1 (17b inferred),4,inferred,106.4346,106.7587,135.9346,98.7587,retirar reta sintética,RGB inferido sem pinagem
+165,U3 RGB565 -> U1 Bank1 (17b inferred),5,inferred,106.5654,107.2413,136.0654,99.2413,retirar reta sintética,RGB inferido sem pinagem
+165,U3 RGB565 -> U1 Bank1 (17b inferred),6,inferred,106.6963,107.7239,136.1963,99.7239,retirar reta sintética,RGB inferido sem pinagem
+165,U3 RGB565 -> U1 Bank1 (17b inferred),7,inferred,106.8272,108.2064,136.3272,100.2064,retirar reta sintética,RGB inferido sem pinagem
+165,U3 RGB565 -> U1 Bank1 (17b inferred),8,inferred,106.958,108.689,136.458,100.689,retirar reta sintética,RGB inferido sem pinagem
+166,U101/U102 74HC595 -> Front-end relays/mux,1,partial,124.6116,127.4056,180.4116,120.3056,retirar reta sintética,cascata e saídas a medir
+166,U101/U102 74HC595 -> Front-end relays/mux,2,partial,124.7,128.1,180.5,121.0,retirar reta sintética,cascata e saídas a medir
+166,U101/U102 74HC595 -> Front-end relays/mux,3,partial,124.7884,128.7944,180.5884,121.6944,retirar reta sintética,cascata e saídas a medir
+167,J1 JTAG -> U1,1,partial,126.9011,118.1485,136.4011,105.5485,retirar reta sintética,"JTAG com seis ilhas, destino sob BGA"
+167,J1 JTAG -> U1,2,partial,127.3004,118.4495,136.8004,105.8495,retirar reta sintética,"JTAG com seis ilhas, destino sob BGA"
+167,J1 JTAG -> U1,3,partial,127.6996,118.7505,137.1996,106.1505,retirar reta sintética,"JTAG com seis ilhas, destino sob BGA"
+167,J1 JTAG -> U1,4,partial,128.0989,119.0515,137.5989,106.4515,retirar reta sintética,"JTAG com seis ilhas, destino sob BGA"

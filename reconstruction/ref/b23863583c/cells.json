@@ -1,0 +1,14 @@
+{
+  "routed": 10210,
+  "unrouted": 0,
+  "cells": 18635,
+  "init_nonzero": 25680,
+  "d_missing": 5,
+  "ce_missing": 0,
+  "sr_missing": 0,
+  "clk_missing": 0,
+  "ripple": 2066,
+  "ram_plb": 177,
+  "mreg": 4623,
+  "lreg": 5587
+}

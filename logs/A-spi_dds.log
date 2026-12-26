@@ -1,0 +1,82 @@
+=== FPGA SPI WRITE REGISTERS DECODED: 62 addresses (384 FFs) ===
+  0x01 [5b 0,1,2,3,4      ] (LUT_MUX) pos=(20.6,32.2) sinks= 42 mcu=W Base de tempo e opção S+0
+  0x02 [6b 2,3,4,5,6,7    ] (LUT_MUX) pos=(20.2,50.5) sinks= 38 mcu=W Controle composto, campos S+2..4 e S+3C2
+  0x03 [3b 5,6,7          ] (LUT_MUX) pos=(17.3,12.0) sinks= 16 mcu=W Controle composto, campos S+5..9
+  0x04 [4b 0,1,6,7        ] (LUT_MUX) pos=( 2.5,50.5) sinks=  9 mcu=W Controle composto, campos S+A..D
+  0x05 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 4.5,54.2) sinks= 11 mcu=W Nível de trigger ou posição em S+18, com alternativa S+
+  0x08 [6b 2,3,4,5,6,7    ] (LUT_MUX) pos=( 2.8,11.8) sinks= 22 mcu=W Controle composto S+28..2B
+  0x09 [4b 3,4,5,6        ] (LUT_MUX) pos=( 7.5,28.2) sinks=  7 mcu=W Estado, opções e forma de atualização
+  0x0A [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 5.5,10.0) sinks= 18 mcu=W Parâmetro S+47
+  0x0B [7b 0,2,3,4,5,6,7  ] (CE     ) pos=(26.4,11.3) sinks=  4 mcu=W Escala de S+48
+  0x0E [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 6.2,14.2) sinks= 11 mcu=W Posição provável de um traço, S+45
+  0x0F [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 8.0,16.5) sinks= 11 mcu=W Posição provável do outro traço, S+46
+  0x10 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 3.8,11.5) sinks=  2 mcu=W Palavra de sintonia do gerador calculada em S+454
+  0x11 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 4.0,12.5) sinks=  2 mcu=W Palavra de sintonia do gerador calculada em S+454
+  0x12 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 3.8,13.5) sinks=  2 mcu=W Palavra de sintonia do gerador calculada em S+454
+  0x13 [5b 0,3,4,5,6      ] (LUT_MUX) pos=( 3.6,16.6) sinks=  4 mcu=W Palavra de sintonia do gerador calculada em S+454
+  0x14 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 3.8,17.5) sinks=  4 mcu=W Ciclo ativo do gerador, S+458
+  0x15 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(12.4,15.9) sinks=  5 mcu=W Amplitude do gerador, S+459
+  0x16 [2b 3,7            ] (LUT_MUX) pos=( 4.0,12.5) sinks=  4 mcu=W Ativação e forma de onda do gerador
+  0x1A [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(26.2,53.2) sinks=  8 mcu=W Posição temporal com sinal e escala da base de tempo
+  0x1B [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(25.8,54.8) sinks=  6 mcu=W Posição temporal com sinal e escala da base de tempo
+  0x1C [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(26.8,59.2) sinks=  7 mcu=W Posição temporal com sinal e escala da base de tempo
+  0x1D [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(27.2,60.8) sinks=  7 mcu=W Posição temporal com sinal e escala da base de tempo
+  0x1E [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 2.5,29.0) sinks=  5 mcu=W Parâmetro S+2C4
+  0x1F [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 3.2,53.0) sinks=  5 mcu=W Parâmetro S+2C5
+  0x20 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 2.1,61.9) sinks=  5 mcu=W Parâmetro S+2C6
+  0x21 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 8.1,62.2) sinks=  5 mcu=W Parâmetro S+2C7
+  0x22 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 2.2,26.2) sinks=  3 mcu=W Reenvio do valor S+2C8 lido em 67/68
+  0x23 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 3.5,25.8) sinks=  4 mcu=W Reenvio do valor S+2C8 lido em 67/68
+  0x24 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 5.5,17.5) sinks=  4 mcu=W Posição em relação a 200, S+430/434
+  0x25 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 5.8,17.5) sinks=  3 mcu=W Posição em relação a 200, S+430/434
+  0x26 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 7.0,16.8) sinks=  5 mcu=W Posição em relação a 200, S+430..43C
+  0x27 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 6.0,19.8) sinks=  3 mcu=W Posição em relação a 200, S+430..43C
+  0x76 [5b 3,4,5,6,7      ] (CE     ) pos=(12.0,39.0) sinks=  4 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x77 [3b 0,1,2          ] (LUT_MUX) pos=( 8.3,37.7) sinks=  6 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x78 [7b 0,1,3,4,5,6,7  ] (CE     ) pos=(15.1,51.1) sinks=  4 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x79 [3b 0,1,2          ] (LUT_MUX) pos=( 4.3,48.3) sinks=  4 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x7A [8b 0,1,2,3,4,5,6,7] (CE     ) pos=( 9.5,56.2) sinks=  5 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x7B [3b 0,1,2          ] (LUT_MUX) pos=( 4.7,54.3) sinks=  4 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x7C [4b 4,5,6,7        ] (CE     ) pos=(11.5,51.5) sinks=  2 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x7D [3b 0,1,2          ] (LUT_MUX) pos=(18.3,48.0) sinks=  4 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x7E [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(13.0,38.2) sinks=  5 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x7F [3b 0,1,2          ] (LUT_MUX) pos=( 8.3,37.7) sinks=  6 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x80 [5b 3,4,5,6,7      ] (CE     ) pos=(14.6,52.4) sinks=  3 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x84 [5b 3,4,5,6,7      ] (CE     ) pos=(15.2,49.8) sinks=  3 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x85 [3b 0,1,2          ] (LUT_MUX) pos=(12.3,51.7) sinks=  4 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x86 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(20.0,16.2) sinks=  6 mcu=W Transformação de S+444
+  0x87 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(19.8,15.8) sinks=  7 mcu=W Transformação de S+444
+  0x88 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(22.5,22.8) sinks=  6 mcu=W Transformação de S+448
+  0x89 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(21.5,23.0) sinks=  7 mcu=W Transformação de S+448
+  0x8A [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(27.4,55.2) sinks= 10 mcu=W Parâmetro dependente da base de tempo
+  0x8B [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(29.0,59.8) sinks=  5 mcu=W Parâmetro dependente da base de tempo
+  0x94 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(19.2,53.0) sinks= 10 mcu=W Distância modular calculada pelo MCU após 8C, menos 1 s
+  0x95 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(18.5,52.0) sinks=  9 mcu=W Distância modular calculada pelo MCU após 8C, menos 1 s
+  0x96 [5b 0,1,2,3,4      ] (LUT_MUX) pos=(18.2,56.2) sinks=  9 mcu=W Distância modular calculada pelo MCU após 8C, menos 1 s
+  0x98 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(19.2,56.0) sinks=  6 mcu=W Segundo índice modular calculado pelo MCU após 8C, meno
+  0x99 [8b 0,1,2,3,4,5,6,7] (CE     ) pos=(16.5,57.5) sinks=  5 mcu=W Segundo índice modular calculado pelo MCU após 8C, meno
+  0x9A [2b 3,4            ] (LUT_MUX) pos=(17.5,55.5) sinks=  4 mcu=W Segundo índice modular calculado pelo MCU após 8C, meno
+  0x9C [2b 5,7            ] (CE     ) pos=(12.5,39.5) sinks=  2 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0x9E [3b 5,6,7          ] (CE     ) pos=(16.0,51.7) sinks=  2 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0xA1 [3b 0,1,2          ] (LUT_MUX) pos=( 6.7,53.0) sinks=  4 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0xA2 [1b 7              ] (CE     ) pos=(11.0,52.0) sinks=  1 mcu=W Coeficiente de calibração indexado pela escala vertical
+  0xA3 [2b 1,2            ] (LUT_MUX) pos=(10.0,54.0) sinks=  2 mcu=W Coeficiente de calibração indexado pela escala vertical
+
+=== SPI MISO OUTPUT PATH ===
+  hop 0: x22y42.F0    -> ['x30y33.C7']
+  hop 0: x30y32.F5    -> ['x34y32.C6']
+  hop 0: x34y32.F6    -> ['x34y32.D7']
+  hop 0: x30y33.F7    -> ['x34y32.B7']
+  hop 1: x34y32.F7    -> ['x36y0.A0']
+
+=== SPI TX BYTE STAGE (feeding falling-edge shift/mux) ===
+  {'idx': 0, 'q': 'x20y40.Q6', 'clk': 'L_8_10_22', 'ce': 'x18y40.F2', 'd': 'x20y40.F6'}
+  {'idx': 1, 'q': 'x22y39.Q2', 'clk': 'M_4_13_26', 'ce': 'x18y40.F2', 'd': 'x22y39.FX2'}
+  {'idx': 2, 'q': 'x22y39.Q0', 'clk': 'M_4_13_26', 'ce': 'x18y40.F2', 'd': 'x22y39.FX0'}
+  {'idx': 3, 'q': 'x20y40.Q5', 'clk': 'L_8_10_22', 'ce': 'x18y40.F2', 'd': 'x20y40.F5'}
+  {'idx': 4, 'q': 'x20y40.Q4', 'clk': 'L_8_10_22', 'ce': 'x18y40.F2', 'd': 'x20y40.F4'}
+  {'idx': 5, 'q': 'x13y37.Q6', 'clk': 'L_8_10_22', 'ce': 'x18y40.F2', 'd': 'x13y37.F6'}
+  {'idx': 6, 'q': 'x13y37.Q4', 'clk': 'L_8_10_22', 'ce': 'x18y40.F2', 'd': 'x13y37.F4'}
+  {'idx': 7, 'q': 'x20y40.Q7', 'clk': 'L_8_10_22', 'ce': 'x18y40.F2', 'd': 'x20y40.F7'}
+
+=== SPI READ ADDRESSES IN TX MUX CONE (0 addresses) ===

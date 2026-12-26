@@ -1,0 +1,8 @@
+TILES 2952 origens diretas candidatas 152
+basis Counter({0: 27, 1: 8, 2: 1})
+status Counter({'stable': 1892, 'non_wire': 700, 'reroute_output': 192, 'unresolved': 132, 'alternative': 108})
+alternative v07 3343 not_driven 0 old_miss 1063 alt_source [('E2MID7', 8), ('N2MID6', 8), ('N2MID4', 8)]
+stable v07 104914 not_driven 0 old_miss 0 alt_source [('W1END1', 32), ('E1END1', 32), ('W1END2', 32)]
+reroute_output v07 14574 not_driven 0 old_miss 0 alt_source [('F2', 16), ('F1', 16), ('F0', 16)]
+unresolved v07 9323 not_driven 148 old_miss 0 alt_source [('GND', 2), ('?', 2), ('W2END1', 2)]
+non_wire v07 43629 not_driven 14880 old_miss 0 alt_source [('GND', 48), ('Q7', 40), ('Q4', 40)]

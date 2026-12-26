@@ -1,0 +1,9 @@
+v07 0x0101.C0 ×4 0x0101.C1 ×2/5 0x0101.C2 ×5/2 0x0101.C3 ×1/5 0x0103.C0 ×1 0x0103.C1 ×5 0x0103.C2 ×5 0x0103.C3 ×10 0x0103.C4 ×1/5
+v06 0x0101.C0 ×5 0x0101.C1 ×2/5 0x0101.C2 ×10 0x0101.C3 ×5 0x0101.C4 ×1/5 0x0103.C0 ×1 0x0103.C1 ×5 0x0103.C2 ×5 0x0103.C3 ×3/25
+9 instâncias, 87 registros, assinaturas Counter({'053_032': 52, '042_030': 35})
+ref_ok Counter({1: 45})
+fb_ok Counter({1: 45})
+path_ok Counter({1: 45})
+enable_ok Counter({1: 45})
+div_ok Counter({'': 23, 1: 22})
+phase_delta Counter({'': 23, 0: 13, 1: 9})

@@ -1,0 +1,2748 @@
+** Drc report for FNIRSI_2D15P.kicad_pcb **
+** Created on 2026-12-25T22:15:39 **
+** Report includes: Errors, Warnings **
+
+** Found 741 DRC violations **
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(138.3348 mm, 112.0352 mm): Ilha 1 [<no net>] de Z141 no F.Cu
+    @(138.2132 mm, 112.1568 mm): Ilha 2 [<no net>] de Z142 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(135.8418 mm, 111.0592 mm): Ilha 1 [<no net>] de Z130 no F.Cu
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(137.7568 mm, 111.4572 mm): Ilha 1 [<no net>] de Z137 no F.Cu
+    @(137.6342 mm, 111.5788 mm): Ilha 2 [<no net>] de Z138 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(136.4782 mm, 110.4228 mm): Ilha 2 [<no net>] de Z130 no F.Cu
+    @(136.6008 mm, 110.3012 mm): Ilha 1 [<no net>] de Z129 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(138.3932 mm, 110.8208 mm): Ilha 2 [<no net>] de Z137 no F.Cu
+    @(138.5158 mm, 110.6982 mm): Ilha 1 [<no net>] de Z136 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(140.9500 mm, 102.7200 mm): Via [<no net>] no F.Cu - B.Cu
+    @(141.1716 mm, 102.5355 mm): Ilha H13 [<no net>] de U1 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(139.0938 mm, 111.2762 mm): Ilha 1 [<no net>] de Z140 no F.Cu
+    @(138.9712 mm, 111.3988 mm): Ilha 2 [<no net>] de Z141 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(137.4542 mm, 112.9158 mm): Ilha 2 [<no net>] de Z143 no F.Cu
+    @(137.5768 mm, 112.7932 mm): Ilha 1 [<no net>] de Z142 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(137.9378 mm, 110.1202 mm): Ilha 1 [<no net>] de Z132 no F.Cu
+    @(137.8152 mm, 110.2428 mm): Ilha 2 [<no net>] de Z133 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(137.1788 mm, 110.8792 mm): Ilha 1 [<no net>] de Z133 no F.Cu
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(137.3598 mm, 109.5422 mm): Ilha 1 [<no net>] de Z128 no F.Cu
+    @(137.2372 mm, 109.6648 mm): Ilha 2 [<no net>] de Z129 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(91.4800 mm, 87.4500 mm): Via [<no net>] no F.Cu - B.Cu
+    @(91.4000 mm, 87.7000 mm): Ilha 1 [<no net>] de J_SWD no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(144.2000 mm, 95.0200 mm): Via [<no net>] no F.Cu - B.Cu
+    @(144.0000 mm, 95.4645 mm): Ilha L6 [<no net>] de U1 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(136.4198 mm, 111.6372 mm): Ilha 1 [<no net>] de Z134 no F.Cu
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(145.4800 mm, 102.2200 mm): Via [<no net>] no F.Cu - B.Cu
+    @(145.4142 mm, 102.5355 mm): Ilha E10 [<no net>] de U1 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(141.7500 mm, 101.9500 mm): Via [<no net>] no F.Cu - B.Cu
+    @(141.8787 mm, 101.8284 mm): Ilha H12 [<no net>] de U1 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(154.5500 mm, 99.3800 mm): Via [<no net>] no F.Cu - B.Cu
+    @(154.6066 mm, 99.0000 mm): Ilha A1 [<no net>] de U1 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(95.5500 mm, 119.3200 mm): Via [<no net>] no F.Cu - B.Cu
+    @(95.5410 mm, 118.6160 mm): Ilha 80 [<no net>] de U3 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(136.8762 mm, 112.3378 mm): Ilha 2 [<no net>] de Z139 no F.Cu
+    @(136.9978 mm, 112.2152 mm): Ilha 1 [<no net>] de Z138 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(95.4500 mm, 118.5500 mm): Via [<no net>] no F.Cu - B.Cu
+    @(95.0410 mm, 118.6160 mm): Ilha 79 [<no net>] de U3 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(95.4500 mm, 118.5500 mm): Via [<no net>] no F.Cu - B.Cu
+    @(95.5410 mm, 118.6160 mm): Ilha 80 [<no net>] de U3 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(139.8200 mm, 102.2500 mm): Via [<no net>] no F.Cu - B.Cu
+    @(139.7574 mm, 102.5355 mm): Ilha J14 [<no net>] de U1 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(136.6500 mm, 114.0200 mm): Via [<no net>] no F.Cu - B.Cu
+    @(136.8178 mm, 113.5522 mm): Ilha 1 [<no net>] de Z143 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(138.8200 mm, 100.5500 mm): Via [<no net>] no F.Cu - B.Cu
+    @(139.0503 mm, 100.4142 mm): Ilha L13 [<no net>] de U1 no F.Cu
+[solder_mask_bridge]: A abertura da máscara de solda da frente conecta itens com redes diferentes
+    Rule: configuração da placa, largura mínima da máscara de solda; error
+    @(153.7700 mm, 100.1800 mm): Via [<no net>] no F.Cu - B.Cu
+    @(153.8995 mm, 99.7071 mm): Ilha A2 [<no net>] de U1 no F.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(180.1500 mm, 76.1200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(91.4800 mm, 87.4500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(172.7500 mm, 84.4000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(114.9800 mm, 138.8800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(121.8000 mm, 132.6800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(75.7000 mm, 80.3500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(205.4800 mm, 125.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(96.0800 mm, 120.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(143.9800 mm, 62.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(92.2800 mm, 85.2500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(185.7300 mm, 85.4800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(191.1000 mm, 103.6500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(174.5000 mm, 97.0800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(178.5500 mm, 110.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(99.5200 mm, 89.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(102.0200 mm, 81.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(129.5500 mm, 120.5700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(191.1500 mm, 94.1500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(105.4000 mm, 82.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(103.2200 mm, 93.8000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(214.5500 mm, 137.7700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(178.4000 mm, 99.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(149.4000 mm, 72.4500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(157.5700 mm, 124.8500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(99.7000 mm, 49.8800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(163.1800 mm, 71.7000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(156.2200 mm, 72.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(168.5000 mm, 103.1000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(136.6500 mm, 114.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(78.5500 mm, 98.8800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(95.3200 mm, 68.8000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(192.5500 mm, 72.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(114.7000 mm, 55.6800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(89.0200 mm, 94.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(74.5000 mm, 136.3000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(87.9500 mm, 88.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(189.9000 mm, 94.2000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(198.4500 mm, 104.5700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(82.6800 mm, 101.6200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(191.1200 mm, 93.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(82.3500 mm, 102.0700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(176.4800 mm, 121.3000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(123.8500 mm, 140.7000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(91.9300 mm, 64.0300 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(106.6500 mm, 81.6800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(153.7700 mm, 100.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(134.0500 mm, 109.7500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(80.9700 mm, 123.4200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(65.2500 mm, 90.5200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(200.8500 mm, 125.4500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(95.8500 mm, 92.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(121.5200 mm, 63.7500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(175.9200 mm, 93.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(157.1800 mm, 72.4700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(175.7800 mm, 85.2000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(87.1200 mm, 95.4500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(63.1200 mm, 106.4500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(101.6800 mm, 125.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(165.3200 mm, 67.7500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(156.8200 mm, 72.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(172.5500 mm, 75.8800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(72.0300 mm, 117.9200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(58.4500 mm, 92.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(189.7700 mm, 139.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(77.0300 mm, 97.8000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(84.3500 mm, 127.8200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(198.1000 mm, 125.0700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(127.4200 mm, 115.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(101.6200 mm, 68.0700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(107.2000 mm, 100.8500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(96.7200 mm, 120.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(97.6000 mm, 81.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(92.9000 mm, 127.4300 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(95.9500 mm, 137.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(194.5500 mm, 88.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(144.2000 mm, 95.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(141.7500 mm, 101.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(179.8800 mm, 110.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(90.0200 mm, 99.0800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(86.0200 mm, 94.8000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(161.2200 mm, 100.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(95.5500 mm, 119.3200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(105.1500 mm, 81.3500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(182.8000 mm, 80.6000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(141.7700 mm, 139.3800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(93.4800 mm, 80.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(79.9500 mm, 96.8800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(124.6200 mm, 77.2800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(141.7500 mm, 140.6800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(115.1800 mm, 94.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(182.7200 mm, 78.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(95.4500 mm, 118.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(82.8800 mm, 92.6800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(190.5800 mm, 72.7800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(106.7800 mm, 85.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(139.8200 mm, 102.2500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(177.3000 mm, 61.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(107.8500 mm, 56.5800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(145.4000 mm, 62.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(177.4000 mm, 69.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(80.7800 mm, 100.4200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(111.4800 mm, 94.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(115.2000 mm, 112.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(59.5000 mm, 100.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(105.1500 mm, 80.5300 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(233.6800 mm, 134.1200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(215.5500 mm, 138.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(167.5000 mm, 71.3500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(96.8000 mm, 90.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(96.6800 mm, 130.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(84.1200 mm, 83.3200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(175.3800 mm, 110.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(147.0500 mm, 134.4800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(94.9200 mm, 80.6200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(202.8200 mm, 128.7700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(138.8200 mm, 100.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(118.1800 mm, 74.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(105.5500 mm, 77.7800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(168.4000 mm, 98.0800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(151.2500 mm, 72.4700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(126.5000 mm, 126.3000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(138.2800 mm, 64.6200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(78.2800 mm, 98.2500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(196.8800 mm, 107.0000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(179.0500 mm, 71.6500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(120.5800 mm, 46.6200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(143.8200 mm, 75.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(113.6000 mm, 111.7800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(175.6000 mm, 69.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(156.6500 mm, 132.1500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(187.8000 mm, 109.6800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(81.8200 mm, 121.1200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(180.5800 mm, 77.2000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(101.9500 mm, 68.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(128.3800 mm, 115.2000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(131.2800 mm, 97.8200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(144.0500 mm, 118.2000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(105.4000 mm, 84.2800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(140.6200 mm, 62.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(106.7200 mm, 93.7500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(71.7800 mm, 113.4200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(129.5000 mm, 123.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(106.8000 mm, 83.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(86.2500 mm, 120.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(108.6800 mm, 55.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(120.7500 mm, 84.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(114.2200 mm, 49.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(104.9800 mm, 90.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(168.4800 mm, 100.5800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(167.4500 mm, 92.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(161.1000 mm, 100.1200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(159.2300 mm, 135.9800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(71.8200 mm, 110.7800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(164.7200 mm, 63.6000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(201.4200 mm, 136.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(72.2500 mm, 85.7500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(106.7800 mm, 83.7000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(179.5800 mm, 84.3000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(190.6800 mm, 93.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(88.8000 mm, 96.9200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(181.0500 mm, 108.8000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(77.9500 mm, 99.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(70.4000 mm, 117.9200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(194.3500 mm, 76.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(173.1800 mm, 85.4000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(201.5000 mm, 110.4000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(174.0800 mm, 110.7500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(177.8500 mm, 112.1200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(90.1000 mm, 125.7800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(116.3000 mm, 67.7500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(181.0800 mm, 79.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(176.6000 mm, 82.8500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(177.2000 mm, 127.7800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(129.8800 mm, 83.2500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(129.0200 mm, 127.1200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(94.6200 mm, 94.0700 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(132.8500 mm, 97.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(173.0800 mm, 76.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(86.1800 mm, 104.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(104.8800 mm, 137.4000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(100.4500 mm, 49.8000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(91.5800 mm, 140.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(77.6500 mm, 97.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(122.5200 mm, 118.3200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(125.5800 mm, 129.8800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(112.5500 mm, 121.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(73.9200 mm, 87.9300 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(59.9000 mm, 98.3200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(95.6500 mm, 99.5200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(140.9500 mm, 102.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(102.9500 mm, 125.9800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(127.6500 mm, 128.4000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(77.9200 mm, 115.9800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(101.9000 mm, 83.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(65.2000 mm, 117.8800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(163.7500 mm, 101.8800 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(178.1500 mm, 69.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(59.4200 mm, 103.4500 mm): Via [<no net>] no F.Cu - B.Cu
+[drill_out_of_range]: Tamanho do furo além do limite (configuração das restrições da placa furo mín 0.3000 mm; atual 0.2500 mm)
+    Rule: configuração das restrições da placa; error
+    @(171.8000 mm, 78.2000 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.4500 mm)
+    Rule: configuração das restrições da borda; error
+    @(236.0000 mm, 140.0000 mm): Segmento no Edge.Cuts
+    @(123.8500 mm, 140.7000 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.2000 mm)
+    Rule: configuração das restrições da borda; error
+    @(236.0000 mm, 140.0000 mm): Segmento no Edge.Cuts
+    @(189.7700 mm, 139.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.3700 mm)
+    Rule: configuração das restrições da borda; error
+    @(236.0000 mm, 140.0000 mm): Segmento no Edge.Cuts
+    @(141.7700 mm, 139.3800 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.4300 mm)
+    Rule: configuração das restrições da borda; error
+    @(236.0000 mm, 140.0000 mm): Segmento no Edge.Cuts
+    @(141.7500 mm, 140.6800 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.0000 mm)
+    Rule: configuração das restrições da borda; error
+    @(236.0000 mm, 140.0000 mm): Segmento no Edge.Cuts
+    @(91.5800 mm, 140.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.0700 mm)
+    Rule: configuração das restrições da borda; error
+    @(236.0000 mm, 51.0000 mm): Segmento no Edge.Cuts
+    @(235.6800 mm, 117.9000 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.0000 mm)
+    Rule: configuração das restrições da borda; error
+    @(56.0000 mm, 46.0000 mm): Segmento no Edge.Cuts
+    @(83.2800 mm, 46.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.3200 mm)
+    Rule: configuração das restrições da borda; error
+    @(236.0000 mm, 140.0000 mm): Segmento no Edge.Cuts
+    @(143.0700 mm, 139.4300 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.0300 mm)
+    Rule: configuração das restrições da borda; error
+    @(56.0000 mm, 46.0000 mm): Segmento no Edge.Cuts
+    @(116.7800 mm, 46.2800 mm): Via [<no net>] no F.Cu - B.Cu
+[copper_edge_clearance]: Violação do isolamento da borda da placa (configuração das restrições da borda isolamento 0.5000 mm; atual 0.1480 mm)
+    Rule: configuração das restrições da borda; error
+    @(56.0000 mm, 140.0000 mm): Segmento no Edge.Cuts
+    @(56.4480 mm, 68.1700 mm): Ilha 1 [<no net>] de J103 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(138.9712 mm, 111.3988 mm): Ilha 2 [<no net>] de Z141 no F.Cu
+    @(139.0938 mm, 111.2762 mm): Ilha 1 [<no net>] de Z140 no F.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0342 mm)
+    Rule: configuração das restrições do furo; error
+    @(154.6066 mm, 99.0000 mm): Ilha A1 [<no net>] de U1 no F.Cu
+    @(154.5500 mm, 99.3800 mm): Via [<no net>] no F.Cu - B.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(137.7568 mm, 111.4572 mm): Ilha 1 [<no net>] de Z137 no F.Cu
+    @(137.6342 mm, 111.5788 mm): Ilha 2 [<no net>] de Z138 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(137.5768 mm, 112.7932 mm): Ilha 1 [<no net>] de Z142 no F.Cu
+    @(137.4542 mm, 112.9158 mm): Ilha 2 [<no net>] de Z143 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(138.3932 mm, 110.8208 mm): Ilha 2 [<no net>] de Z137 no F.Cu
+    @(138.5158 mm, 110.6982 mm): Ilha 1 [<no net>] de Z136 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(137.3598 mm, 109.5422 mm): Ilha 1 [<no net>] de Z128 no F.Cu
+    @(137.2372 mm, 109.6648 mm): Ilha 2 [<no net>] de Z129 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(138.2132 mm, 112.1568 mm): Ilha 2 [<no net>] de Z142 no F.Cu
+    @(138.3348 mm, 112.0352 mm): Ilha 1 [<no net>] de Z141 no F.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.1720 mm)
+    Rule: configuração das restrições do furo; error
+    @(136.8178 mm, 113.5522 mm): Ilha 1 [<no net>] de Z143 no F.Cu
+    @(136.6500 mm, 114.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(135.8418 mm, 111.0592 mm): Ilha 1 [<no net>] de Z130 no F.Cu
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(136.4782 mm, 110.4228 mm): Ilha 2 [<no net>] de Z130 no F.Cu
+    @(136.6008 mm, 110.3012 mm): Ilha 1 [<no net>] de Z129 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(137.8152 mm, 110.2428 mm): Ilha 2 [<no net>] de Z133 no F.Cu
+    @(137.9378 mm, 110.1202 mm): Ilha 1 [<no net>] de Z132 no F.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0000 mm)
+    Rule: configuração das restrições do furo; error
+    @(91.4000 mm, 87.7000 mm): Ilha 1 [<no net>] de J_SWD no F.Cu
+    @(91.4800 mm, 87.4500 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.1403 mm)
+    Rule: configuração das restrições do furo; error
+    @(153.8995 mm, 99.7071 mm): Ilha A2 [<no net>] de U1 no F.Cu
+    @(153.7700 mm, 100.1800 mm): Via [<no net>] no F.Cu - B.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(136.4198 mm, 111.6372 mm): Ilha 1 [<no net>] de Z134 no F.Cu
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+    @(137.1788 mm, 110.8792 mm): Ilha 1 [<no net>] de Z133 no F.Cu
+[clearance]: Violação do isolamento ( isolamento 0.1500 mm; atual 0.0000 mm)
+    Local override; error
+    @(136.8762 mm, 112.3378 mm): Ilha 2 [<no net>] de Z139 no F.Cu
+    @(136.9978 mm, 112.2152 mm): Ilha 1 [<no net>] de Z138 no F.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.1879 mm)
+    Rule: configuração das restrições do furo; error
+    @(93.5410 mm, 103.3160 mm): Ilha 50 [<no net>] de U3 no F.Cu
+    @(93.0800 mm, 104.1000 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.1340 mm)
+    Rule: configuração das restrições do furo; error
+    @(95.0410 mm, 118.6160 mm): Ilha 79 [<no net>] de U3 no F.Cu
+    @(95.4500 mm, 118.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.2340 mm)
+    Rule: configuração das restrições do furo; error
+    @(95.0410 mm, 118.6160 mm): Ilha 79 [<no net>] de U3 no F.Cu
+    @(95.5500 mm, 119.3200 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0000 mm)
+    Rule: configuração das restrições do furo; error
+    @(95.5410 mm, 118.6160 mm): Ilha 80 [<no net>] de U3 no F.Cu
+    @(95.4500 mm, 118.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0000 mm)
+    Rule: configuração das restrições do furo; error
+    @(95.5410 mm, 118.6160 mm): Ilha 80 [<no net>] de U3 no F.Cu
+    @(95.5500 mm, 119.3200 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.2160 mm)
+    Rule: configuração das restrições do furo; error
+    @(96.0410 mm, 118.6160 mm): Ilha 81 [<no net>] de U3 no F.Cu
+    @(95.5500 mm, 119.3200 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0000 mm)
+    Rule: configuração das restrições do furo; error
+    @(145.4142 mm, 102.5355 mm): Ilha E10 [<no net>] de U1 no F.Cu
+    @(145.4800 mm, 102.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0000 mm)
+    Rule: configuração das restrições do furo; error
+    @(141.8787 mm, 101.8284 mm): Ilha H12 [<no net>] de U1 no F.Cu
+    @(141.7500 mm, 101.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0000 mm)
+    Rule: configuração das restrições do furo; error
+    @(141.1716 mm, 102.5355 mm): Ilha H13 [<no net>] de U1 no F.Cu
+    @(140.9500 mm, 102.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0000 mm)
+    Rule: configuração das restrições do furo; error
+    @(139.7574 mm, 102.5355 mm): Ilha J14 [<no net>] de U1 no F.Cu
+    @(139.8200 mm, 102.2500 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.2211 mm)
+    Rule: configuração das restrições do furo; error
+    @(144.7071 mm, 94.7574 mm): Ilha L5 [<no net>] de U1 no F.Cu
+    @(144.2000 mm, 95.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.1374 mm)
+    Rule: configuração das restrições do furo; error
+    @(144.0000 mm, 95.4645 mm): Ilha L6 [<no net>] de U1 no F.Cu
+    @(144.2000 mm, 95.0200 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_clearance]: Violação do isolamento do furo (configuração das restrições do furo isolamento 0.2500 mm; atual 0.0000 mm)
+    Rule: configuração das restrições do furo; error
+    @(139.0503 mm, 100.4142 mm): Ilha L13 [<no net>] de U1 no F.Cu
+    @(138.8200 mm, 100.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(186.0410 mm, 123.6320 mm): Campo de referência do J108
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(136.6420 mm, 127.8870 mm): Campo de referência do SW103
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(113.9100 mm, 127.4630 mm): Campo de referência do SW102
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(70.9890 mm, 125.0510 mm): Campo de referência do SW101
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(161.7660 mm, 123.1460 mm): Campo de referência do J107
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(100.8330 mm, 55.5300 mm): Campo de referência do SW104
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(209.5560 mm, 123.9860 mm): Campo de referência do J109
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.3767 mm, 110.4747 mm): Campo de referência do Z131
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.3767 mm, 110.4747 mm): Campo de referência do Z131
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(134.3767 mm, 110.4747 mm): Campo de referência do Z131
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(136.5810 mm, 112.2548 mm): Círculo de Z135 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.0277 mm, 112.8328 mm): Polígono de Z139 em F.Silkscreen
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(136.6057 mm, 113.4108 mm): Polígono de Z143 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(137.1590 mm, 112.8328 mm): Círculo de Z139 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(136.6057 mm, 113.4108 mm): Polígono de Z143 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.6057 mm, 113.4108 mm): Polígono de Z143 em F.Silkscreen
+    @(137.1590 mm, 112.8328 mm): Círculo de Z139 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.8937 mm, 108.9577 mm): Campo de referência do Z129
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.6527 mm, 108.1987 mm): Campo de referência do Z128
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.3767 mm, 110.4747 mm): Campo de referência do Z131
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.0980 mm, 110.7378 mm): Círculo de Z133 em F.Silkscreen
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.8570 mm, 109.9788 mm): Círculo de Z132 em F.Silkscreen
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(138.3037 mm, 110.5568 mm): Polígono de Z136 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.0980 mm, 110.7378 mm): Círculo de Z133 em F.Silkscreen
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+    @(138.3037 mm, 110.5568 mm): Polígono de Z136 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.0980 mm, 110.7378 mm): Círculo de Z133 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.0980 mm, 110.7378 mm): Círculo de Z133 em F.Silkscreen
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.0980 mm, 110.7378 mm): Círculo de Z133 em F.Silkscreen
+    @(138.3037 mm, 110.5568 mm): Polígono de Z136 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.6760 mm, 111.3158 mm): Círculo de Z137 em F.Silkscreen
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(138.8817 mm, 111.1348 mm): Polígono de Z140 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.6760 mm, 111.3158 mm): Círculo de Z137 em F.Silkscreen
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.9170 mm, 112.0738 mm): Círculo de Z138 em F.Silkscreen
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.8817 mm, 111.1348 mm): Polígono de Z140 em F.Silkscreen
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.6760 mm, 111.3158 mm): Círculo de Z137 em F.Silkscreen
+    @(138.8817 mm, 111.1348 mm): Polígono de Z140 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3390 mm, 111.4958 mm): Círculo de Z134 em F.Silkscreen
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(137.9170 mm, 112.0738 mm): Círculo de Z138 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(137.1590 mm, 112.8328 mm): Círculo de Z139 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.9170 mm, 112.0738 mm): Círculo de Z138 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.0277 mm, 112.8328 mm): Polígono de Z139 em F.Silkscreen
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(139.4350 mm, 110.5568 mm): Círculo de Z136 em F.Silkscreen
+    @(138.8817 mm, 111.1348 mm): Polígono de Z140 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.8817 mm, 111.1348 mm): Polígono de Z140 em F.Silkscreen
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(149.2790 mm, 129.1680 mm): Retângulo de U113 em F.Silkscreen
+    @(148.0790 mm, 127.6680 mm): Campo de referência do U113
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3390 mm, 111.4958 mm): Círculo de Z134 em F.Silkscreen
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3390 mm, 111.4958 mm): Círculo de Z134 em F.Silkscreen
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3390 mm, 111.4958 mm): Círculo de Z134 em F.Silkscreen
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.3767 mm, 110.4747 mm): Campo de referência do Z131
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.5810 mm, 112.2548 mm): Círculo de Z135 em F.Silkscreen
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.3390 mm, 111.4958 mm): Círculo de Z134 em F.Silkscreen
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+    @(136.5810 mm, 112.2548 mm): Círculo de Z135 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.0277 mm, 112.8328 mm): Polígono de Z139 em F.Silkscreen
+    @(136.5810 mm, 112.2548 mm): Círculo de Z135 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.2790 mm, 109.4008 mm): Círculo de Z128 em F.Silkscreen
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.8570 mm, 109.9788 mm): Círculo de Z132 em F.Silkscreen
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.2790 mm, 109.4008 mm): Círculo de Z128 em F.Silkscreen
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.2790 mm, 109.4008 mm): Círculo de Z128 em F.Silkscreen
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.2790 mm, 109.4008 mm): Círculo de Z128 em F.Silkscreen
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.2790 mm, 109.4008 mm): Círculo de Z128 em F.Silkscreen
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.8570 mm, 109.9788 mm): Círculo de Z132 em F.Silkscreen
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.8570 mm, 109.9788 mm): Círculo de Z132 em F.Silkscreen
+    @(138.3037 mm, 110.5568 mm): Polígono de Z136 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.3037 mm, 110.5568 mm): Polígono de Z136 em F.Silkscreen
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.3037 mm, 110.5568 mm): Polígono de Z136 em F.Silkscreen
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.6527 mm, 108.1987 mm): Campo de referência do Z128
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.8937 mm, 108.9577 mm): Campo de referência do Z129
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.8937 mm, 108.9577 mm): Campo de referência do Z129
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.8937 mm, 108.9577 mm): Campo de referência do Z129
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.3767 mm, 110.4747 mm): Campo de referência do Z131
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+    @(134.3767 mm, 110.4747 mm): Campo de referência do Z131
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(134.3767 mm, 110.4747 mm): Campo de referência do Z131
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(139.4350 mm, 110.5568 mm): Círculo de Z136 em F.Silkscreen
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(91.5000 mm, 88.5500 mm): Campo de referência do J_UART
+    @(91.0000 mm, 86.4500 mm): Retângulo de J_SWD em F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.8937 mm, 108.9577 mm): Campo de referência do Z129
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.8937 mm, 108.9577 mm): Campo de referência do Z129
+    @(136.6527 mm, 108.1987 mm): Campo de referência do Z128
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.1347 mm, 109.7157 mm): Campo de referência do Z130
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+[silk_overlap]: Silkscreen clearance
+    Rule: configuração da serigrafia da placa; warning
+    @(99.7500 mm, 132.0000 mm): Retângulo de U213 em F.Silkscreen
+    @(98.5500 mm, 130.5000 mm): Campo de referência do U213
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.8060 mm, 68.7980 mm): Círculo de J104 em F.Silkscreen
+    @(130.4060 mm, 69.2480 mm): Ilha 1 [<no net>] de J104 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(150.2500 mm, 71.5000 mm): Ilha 24 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(150.7500 mm, 71.5000 mm): Ilha 25 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(151.2500 mm, 71.5000 mm): Ilha 26 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(151.7500 mm, 71.5000 mm): Ilha 27 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(152.2500 mm, 71.5000 mm): Ilha 28 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(152.7500 mm, 71.5000 mm): Ilha 29 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(153.2500 mm, 71.5000 mm): Ilha 30 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(153.7500 mm, 71.5000 mm): Ilha 31 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(154.2500 mm, 71.5000 mm): Ilha 32 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(154.7500 mm, 71.5000 mm): Ilha 33 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(155.2500 mm, 71.5000 mm): Ilha 34 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(155.7500 mm, 71.5000 mm): Ilha 35 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(156.2500 mm, 71.5000 mm): Ilha 36 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(156.7500 mm, 71.5000 mm): Ilha 37 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(157.2500 mm, 71.5000 mm): Ilha 38 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(157.7500 mm, 71.5000 mm): Ilha 39 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(158.2500 mm, 71.5000 mm): Ilha 40 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(139.2500 mm, 71.5000 mm): Ilha 2 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(139.7500 mm, 71.5000 mm): Ilha 3 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(147.7500 mm, 71.5000 mm): Ilha 19 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(148.2500 mm, 71.5000 mm): Ilha 20 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(148.7500 mm, 71.5000 mm): Ilha 21 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(149.2500 mm, 71.5000 mm): Ilha 22 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(149.7500 mm, 71.5000 mm): Ilha 23 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(140.2500 mm, 71.5000 mm): Ilha 4 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(140.7500 mm, 71.5000 mm): Ilha 5 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(141.2500 mm, 71.5000 mm): Ilha 6 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(141.7500 mm, 71.5000 mm): Ilha 7 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(142.2500 mm, 71.5000 mm): Ilha 8 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(142.7500 mm, 71.5000 mm): Ilha 9 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(143.2500 mm, 71.5000 mm): Ilha 10 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(143.7500 mm, 71.5000 mm): Ilha 11 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(144.2500 mm, 71.5000 mm): Ilha 12 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(144.7500 mm, 71.5000 mm): Ilha 13 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(145.2500 mm, 71.5000 mm): Ilha 14 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(145.7500 mm, 71.5000 mm): Ilha 15 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(146.2500 mm, 71.5000 mm): Ilha 16 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(146.7500 mm, 71.5000 mm): Ilha 17 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(147.2500 mm, 71.5000 mm): Ilha 18 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5000 mm, 67.0000 mm): Retângulo de J_TFT_40P em F.Silkscreen
+    @(138.7500 mm, 71.5000 mm): Ilha 1 [<no net>] de J_TFT_40P no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(156.3206 mm, 79.7176 mm): Campo de referência do U4
+    @(156.9923 mm, 80.0358 mm): Ilha 42 [<no net>] de U4 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(136.6008 mm, 110.3012 mm): Ilha 1 [<no net>] de Z129 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(136.4782 mm, 110.4228 mm): Ilha 2 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+    @(136.6008 mm, 110.3012 mm): Ilha 1 [<no net>] de Z129 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+    @(136.4782 mm, 110.4228 mm): Ilha 2 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+    @(137.8152 mm, 110.2428 mm): Ilha 2 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(136.4198 mm, 111.6372 mm): Ilha 1 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(135.0838 mm, 111.8182 mm): Ilha 1 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.8717 mm, 111.6768 mm): Polígono de Z131 em F.Silkscreen
+    @(135.8418 mm, 111.0592 mm): Ilha 1 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(135.0838 mm, 111.8182 mm): Ilha 1 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+    @(135.0838 mm, 111.8182 mm): Ilha 1 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(135.6618 mm, 112.3962 mm): Ilha 1 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(136.8762 mm, 112.3378 mm): Ilha 2 [<no net>] de Z139 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(136.4198 mm, 111.6372 mm): Ilha 1 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(136.9978 mm, 112.2152 mm): Ilha 1 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+    @(135.6618 mm, 112.3962 mm): Ilha 1 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.7370 mm, 113.4108 mm): Círculo de Z143 em F.Silkscreen
+    @(137.4542 mm, 112.9158 mm): Ilha 2 [<no net>] de Z143 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6057 mm, 113.4108 mm): Polígono de Z143 em F.Silkscreen
+    @(136.8178 mm, 113.5522 mm): Ilha 1 [<no net>] de Z143 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6057 mm, 113.4108 mm): Polígono de Z143 em F.Silkscreen
+    @(137.4542 mm, 112.9158 mm): Ilha 2 [<no net>] de Z143 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6057 mm, 113.4108 mm): Polígono de Z143 em F.Silkscreen
+    @(137.5768 mm, 112.7932 mm): Ilha 1 [<no net>] de Z142 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(135.8418 mm, 111.0592 mm): Ilha 1 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.6070 mm, 125.6680 mm): Campo de referência do U101
+    @(112.2770 mm, 126.1680 mm): Ilha 13 [<no net>] de U101 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.6070 mm, 125.6680 mm): Campo de referência do U101
+    @(112.9370 mm, 126.1680 mm): Ilha 12 [<no net>] de U101 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.6070 mm, 125.6680 mm): Campo de referência do U101
+    @(114.2270 mm, 126.1680 mm): Ilha 10 [<no net>] de U101 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.6070 mm, 125.6680 mm): Campo de referência do U101
+    @(113.5870 mm, 126.1680 mm): Ilha 11 [<no net>] de U101 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.2307 mm, 108.7767 mm): Campo de referência do Z132
+    @(137.9962 mm, 108.9058 mm): Ilha 2 [<no net>] de Z128 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(125.0190 mm, 95.7720 mm): Retângulo de Y1 em F.Silkscreen
+    @(125.5190 mm, 96.2220 mm): Ilha 1 [+3V3] de Y1 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(125.0190 mm, 95.7720 mm): Retângulo de Y1 em F.Silkscreen
+    @(127.7190 mm, 96.2220 mm): Ilha 2 [GND] de Y1 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(125.0190 mm, 95.7720 mm): Retângulo de Y1 em F.Silkscreen
+    @(127.7190 mm, 97.8220 mm): Ilha 3 [CLK_25M_Y1_FPGA] de Y1 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(125.0190 mm, 95.7720 mm): Retângulo de Y1 em F.Silkscreen
+    @(125.5190 mm, 97.8220 mm): Ilha 4 [+3V3] de Y1 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(125.8190 mm, 96.5720 mm): Círculo de Y1 em F.Silkscreen
+    @(125.5190 mm, 96.2220 mm): Ilha 1 [+3V3] de Y1 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.8750 mm, 117.3340 mm): Retângulo de J1 em F.Silkscreen
+    @(135.0950 mm, 118.6040 mm): Ilha PTH 4 [<no net>] de J1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.7230 mm, 124.6690 mm): Campo de referência do U102
+    @(123.7430 mm, 125.1690 mm): Ilha 14 [<no net>] de U102 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.7230 mm, 124.6690 mm): Campo de referência do U102
+    @(123.1030 mm, 125.1690 mm): Ilha 15 [<no net>] de U102 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.7230 mm, 124.6690 mm): Campo de referência do U102
+    @(124.3930 mm, 125.1690 mm): Ilha 13 [<no net>] de U102 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.7230 mm, 124.6690 mm): Campo de referência do U102
+    @(125.0530 mm, 125.1690 mm): Ilha 12 [<no net>] de U102 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.7230 mm, 124.6690 mm): Campo de referência do U102
+    @(126.3430 mm, 125.1690 mm): Ilha 10 [<no net>] de U102 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.7230 mm, 124.6690 mm): Campo de referência do U102
+    @(125.7030 mm, 125.1690 mm): Ilha 11 [<no net>] de U102 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(138.3932 mm, 110.8208 mm): Ilha 2 [<no net>] de Z137 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(138.5158 mm, 110.6982 mm): Ilha 1 [<no net>] de Z136 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+    @(138.3932 mm, 110.8208 mm): Ilha 2 [<no net>] de Z137 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+    @(138.5158 mm, 110.6982 mm): Ilha 1 [<no net>] de Z136 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.0980 mm, 110.7378 mm): Círculo de Z133 em F.Silkscreen
+    @(138.3932 mm, 110.8208 mm): Ilha 2 [<no net>] de Z137 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.0980 mm, 110.7378 mm): Círculo de Z133 em F.Silkscreen
+    @(137.8152 mm, 110.2428 mm): Ilha 2 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.0980 mm, 110.7378 mm): Círculo de Z133 em F.Silkscreen
+    @(138.5158 mm, 110.6982 mm): Ilha 1 [<no net>] de Z136 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(139.0938 mm, 111.2762 mm): Ilha 1 [<no net>] de Z140 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+    @(138.3348 mm, 112.0352 mm): Ilha 1 [<no net>] de Z141 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+    @(138.9712 mm, 111.3988 mm): Ilha 2 [<no net>] de Z141 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.6760 mm, 111.3158 mm): Círculo de Z137 em F.Silkscreen
+    @(138.9712 mm, 111.3988 mm): Ilha 2 [<no net>] de Z141 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.6760 mm, 111.3158 mm): Círculo de Z137 em F.Silkscreen
+    @(138.3932 mm, 110.8208 mm): Ilha 2 [<no net>] de Z137 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.6760 mm, 111.3158 mm): Círculo de Z137 em F.Silkscreen
+    @(139.0938 mm, 111.2762 mm): Ilha 1 [<no net>] de Z140 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+    @(137.7568 mm, 111.4572 mm): Ilha 1 [<no net>] de Z137 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1107 mm, 112.2087 mm): Campo de referência do Z143
+    @(137.6342 mm, 111.5788 mm): Ilha 2 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(137.5768 mm, 112.7932 mm): Ilha 1 [<no net>] de Z142 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(138.2132 mm, 112.1568 mm): Ilha 2 [<no net>] de Z142 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.9170 mm, 112.0738 mm): Círculo de Z138 em F.Silkscreen
+    @(138.2132 mm, 112.1568 mm): Ilha 2 [<no net>] de Z142 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.9170 mm, 112.0738 mm): Círculo de Z138 em F.Silkscreen
+    @(137.6342 mm, 111.5788 mm): Ilha 2 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.9170 mm, 112.0738 mm): Círculo de Z138 em F.Silkscreen
+    @(138.3348 mm, 112.0352 mm): Ilha 1 [<no net>] de Z141 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+    @(136.9978 mm, 112.2152 mm): Ilha 1 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+    @(137.6342 mm, 111.5788 mm): Ilha 2 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+    @(138.2132 mm, 112.1568 mm): Ilha 2 [<no net>] de Z142 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.4960 mm, 112.6518 mm): Círculo de Z142 em F.Silkscreen
+    @(138.2132 mm, 112.1568 mm): Ilha 2 [<no net>] de Z142 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(138.3348 mm, 112.0352 mm): Ilha 1 [<no net>] de Z141 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(139.2540 mm, 111.8938 mm): Círculo de Z141 em F.Silkscreen
+    @(138.9712 mm, 111.3988 mm): Ilha 2 [<no net>] de Z141 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.1227 mm, 111.8938 mm): Polígono de Z141 em F.Silkscreen
+    @(139.0938 mm, 111.2762 mm): Ilha 1 [<no net>] de Z140 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(140.0130 mm, 111.1348 mm): Círculo de Z140 em F.Silkscreen
+    @(139.7302 mm, 110.6398 mm): Ilha 2 [<no net>] de Z140 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.8817 mm, 111.1348 mm): Polígono de Z140 em F.Silkscreen
+    @(139.0938 mm, 111.2762 mm): Ilha 1 [<no net>] de Z140 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.8817 mm, 111.1348 mm): Polígono de Z140 em F.Silkscreen
+    @(139.7302 mm, 110.6398 mm): Ilha 2 [<no net>] de Z140 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.8817 mm, 111.1348 mm): Polígono de Z140 em F.Silkscreen
+    @(138.9712 mm, 111.3988 mm): Ilha 2 [<no net>] de Z141 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.3647 mm, 112.6518 mm): Polígono de Z142 em F.Silkscreen
+    @(137.4542 mm, 112.9158 mm): Ilha 2 [<no net>] de Z143 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.1590 mm, 112.8328 mm): Círculo de Z139 em F.Silkscreen
+    @(137.4542 mm, 112.9158 mm): Ilha 2 [<no net>] de Z143 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.1590 mm, 112.8328 mm): Círculo de Z139 em F.Silkscreen
+    @(137.5768 mm, 112.7932 mm): Ilha 1 [<no net>] de Z142 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.1590 mm, 112.8328 mm): Círculo de Z139 em F.Silkscreen
+    @(136.8762 mm, 112.3378 mm): Ilha 2 [<no net>] de Z139 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(163.3664 mm, 112.3366 mm): Campo de referência do U5
+    @(162.6946 mm, 112.6548 mm): Ilha 43 [<no net>] de U5 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.0790 mm, 128.3680 mm): Círculo de U113 em F.Silkscreen
+    @(150.5290 mm, 128.7680 mm): Ilha 1 [<no net>] de U113 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(137.1788 mm, 110.8792 mm): Ilha 1 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(137.8152 mm, 110.2428 mm): Ilha 2 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.6277 mm, 110.6917 mm): Campo de referência do Z141
+    @(137.9378 mm, 110.1202 mm): Ilha 1 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(137.1788 mm, 110.8792 mm): Ilha 1 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(137.8152 mm, 110.2428 mm): Ilha 2 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(137.6342 mm, 111.5788 mm): Ilha 2 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(137.7568 mm, 111.4572 mm): Ilha 1 [<no net>] de Z137 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(138.3348 mm, 112.0352 mm): Ilha 1 [<no net>] de Z141 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5447 mm, 111.3158 mm): Polígono de Z137 em F.Silkscreen
+    @(137.6342 mm, 111.5788 mm): Ilha 2 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+    @(137.7568 mm, 111.4572 mm): Ilha 1 [<no net>] de Z137 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+    @(137.8152 mm, 110.2428 mm): Ilha 2 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+    @(137.9378 mm, 110.1202 mm): Ilha 1 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+    @(137.2372 mm, 109.6648 mm): Ilha 2 [<no net>] de Z129 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+    @(137.8152 mm, 110.2428 mm): Ilha 2 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.5200 mm, 110.1598 mm): Círculo de Z129 em F.Silkscreen
+    @(137.9378 mm, 110.1202 mm): Ilha 1 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(137.2372 mm, 109.6648 mm): Ilha 2 [<no net>] de Z129 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(137.1788 mm, 110.8792 mm): Ilha 1 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(137.1788 mm, 110.8792 mm): Ilha 1 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+    @(137.2372 mm, 109.6648 mm): Ilha 2 [<no net>] de Z129 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+    @(137.3598 mm, 109.5422 mm): Ilha 1 [<no net>] de Z128 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+    @(137.1788 mm, 110.8792 mm): Ilha 1 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.7610 mm, 110.9178 mm): Círculo de Z130 em F.Silkscreen
+    @(136.4782 mm, 110.4228 mm): Ilha 2 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(136.4198 mm, 111.6372 mm): Ilha 1 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(136.4782 mm, 110.4228 mm): Ilha 2 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(135.8418 mm, 111.0592 mm): Ilha 1 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(135.8418 mm, 111.0592 mm): Ilha 1 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.2907 mm, 110.8717 mm): Campo de referência do Z138
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+    @(135.8418 mm, 111.0592 mm): Ilha 1 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+    @(135.7202 mm, 111.1818 mm): Ilha 2 [<no net>] de Z131 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+    @(136.4198 mm, 111.6372 mm): Ilha 1 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0030 mm, 111.6768 mm): Círculo de Z131 em F.Silkscreen
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.2077 mm, 111.4958 mm): Polígono de Z134 em F.Silkscreen
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.5327 mm, 111.6307 mm): Campo de referência do Z139
+    @(136.4198 mm, 111.6372 mm): Ilha 1 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.4497 mm, 112.2548 mm): Polígono de Z135 em F.Silkscreen
+    @(136.4198 mm, 111.6372 mm): Ilha 1 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.3390 mm, 111.4958 mm): Círculo de Z134 em F.Silkscreen
+    @(137.6342 mm, 111.5788 mm): Ilha 2 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.3390 mm, 111.4958 mm): Círculo de Z134 em F.Silkscreen
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.3390 mm, 111.4958 mm): Círculo de Z134 em F.Silkscreen
+    @(137.7568 mm, 111.4572 mm): Ilha 1 [<no net>] de Z137 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(137.1788 mm, 110.8792 mm): Ilha 1 [<no net>] de Z133 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.8697 mm, 111.4497 mm): Campo de referência do Z142
+    @(137.0562 mm, 111.0008 mm): Ilha 2 [<no net>] de Z134 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.7857 mm, 112.0738 mm): Polígono de Z138 em F.Silkscreen
+    @(136.8762 mm, 112.3378 mm): Ilha 2 [<no net>] de Z139 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.5810 mm, 112.2548 mm): Círculo de Z135 em F.Silkscreen
+    @(136.9978 mm, 112.2152 mm): Ilha 1 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.5810 mm, 112.2548 mm): Círculo de Z135 em F.Silkscreen
+    @(136.8762 mm, 112.3378 mm): Ilha 2 [<no net>] de Z139 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.5810 mm, 112.2548 mm): Círculo de Z135 em F.Silkscreen
+    @(136.2982 mm, 111.7598 mm): Ilha 2 [<no net>] de Z135 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0277 mm, 112.8328 mm): Polígono de Z139 em F.Silkscreen
+    @(136.9978 mm, 112.2152 mm): Ilha 1 [<no net>] de Z138 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0277 mm, 112.8328 mm): Polígono de Z139 em F.Silkscreen
+    @(136.8762 mm, 112.3378 mm): Ilha 2 [<no net>] de Z139 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0277 mm, 112.8328 mm): Polígono de Z139 em F.Silkscreen
+    @(136.2398 mm, 112.9742 mm): Ilha 1 [<no net>] de Z139 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.8894 mm, 99.0000 mm): Círculo de U1 em F.Silkscreen
+    @(154.6066 mm, 99.0000 mm): Ilha A1 [<no net>] de U1 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0497 mm, 110.1137 mm): Campo de referência do Z137
+    @(138.5742 mm, 109.4838 mm): Ilha 2 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.7257 mm, 109.9788 mm): Polígono de Z132 em F.Silkscreen
+    @(138.5742 mm, 109.4838 mm): Ilha 2 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.9667 mm, 110.7378 mm): Polígono de Z133 em F.Silkscreen
+    @(137.9378 mm, 110.1202 mm): Ilha 1 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+    @(138.5742 mm, 109.4838 mm): Ilha 2 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(137.3598 mm, 109.5422 mm): Ilha 1 [<no net>] de Z128 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.4717 mm, 109.5357 mm): Campo de referência do Z133
+    @(137.9962 mm, 108.9058 mm): Ilha 2 [<no net>] de Z128 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.2790 mm, 109.4008 mm): Círculo de Z128 em F.Silkscreen
+    @(138.5742 mm, 109.4838 mm): Ilha 2 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.2790 mm, 109.4008 mm): Círculo de Z128 em F.Silkscreen
+    @(137.9962 mm, 108.9058 mm): Ilha 2 [<no net>] de Z128 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+    @(137.3598 mm, 109.5422 mm): Ilha 1 [<no net>] de Z128 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+    @(137.9962 mm, 108.9058 mm): Ilha 2 [<no net>] de Z128 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.8570 mm, 109.9788 mm): Círculo de Z132 em F.Silkscreen
+    @(138.5742 mm, 109.4838 mm): Ilha 2 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.8570 mm, 109.9788 mm): Círculo de Z132 em F.Silkscreen
+    @(139.1522 mm, 110.0618 mm): Ilha 2 [<no net>] de Z136 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+    @(139.1522 mm, 110.0618 mm): Ilha 2 [<no net>] de Z136 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.3867 mm, 109.9327 mm): Campo de referência do Z140
+    @(138.5742 mm, 109.4838 mm): Ilha 2 [<no net>] de Z132 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.6297 mm, 110.9178 mm): Polígono de Z130 em F.Silkscreen
+    @(136.6008 mm, 110.3012 mm): Ilha 1 [<no net>] de Z129 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.7127 mm, 110.2937 mm): Campo de referência do Z134
+    @(136.4782 mm, 110.4228 mm): Ilha 2 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(136.4782 mm, 110.4228 mm): Ilha 2 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.9547 mm, 111.0527 mm): Campo de referência do Z135
+    @(135.8418 mm, 111.0592 mm): Ilha 1 [<no net>] de Z130 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(137.2372 mm, 109.6648 mm): Ilha 2 [<no net>] de Z129 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.3887 mm, 110.1598 mm): Polígono de Z129 em F.Silkscreen
+    @(137.3598 mm, 109.5422 mm): Ilha 1 [<no net>] de Z128 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.1477 mm, 109.4008 mm): Polígono de Z128 em F.Silkscreen
+    @(137.2372 mm, 109.6648 mm): Ilha 2 [<no net>] de Z129 no F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.8087 mm, 109.3547 mm): Campo de referência do Z136
+    @(137.2372 mm, 109.6648 mm): Ilha 2 [<no net>] de Z129 no F.Cu
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(138.6530 mm, 111.7170 mm): Footprint Z141
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(187.5000 mm, 73.0000 mm): Footprint TP_N5V
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(137.1360 mm, 113.2340 mm): Footprint Z143
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(191.0000 mm, 75.5000 mm): Footprint TP_REF
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(137.8950 mm, 112.4750 mm): Footprint Z142
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(112.6070 mm, 129.0680 mm): Footprint U101
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(223.0000 mm, 91.5000 mm): Footprint U206
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(214.5000 mm, 87.0000 mm): Footprint U210
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(148.5000 mm, 69.5000 mm): Footprint J_TFT_40P
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(174.5000 mm, 64.0000 mm): Footprint TP_P5V
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(160.0430 mm, 115.6600 mm): Footprint U5
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(57.5480 mm, 68.1700 mm): Footprint J103
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(223.5000 mm, 103.5000 mm): Footprint U204
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(150.5290 mm, 127.6680 mm): Footprint U113
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(127.4750 mm, 118.6040 mm): Footprint J1
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(216.0000 mm, 120.5000 mm): Footprint K202
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(138.0750 mm, 111.1390 mm): Footprint Z137
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(123.0000 mm, 70.5000 mm): Footprint U214
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(190.5000 mm, 87.0000 mm): Footprint U209
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(144.0000 mm, 99.0000 mm): Footprint U1
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(99.5410 mm, 110.9660 mm): Footprint U3
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(138.2560 mm, 109.8020 mm): Footprint Z132
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(105.7950 mm, 96.7100 mm): Footprint Y2
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(204.5000 mm, 121.0000 mm): Footprint U202
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(199.0000 mm, 91.5000 mm): Footprint U205
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(136.9190 mm, 109.9830 mm): Footprint Z129
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(92.5000 mm, 87.7000 mm): Footprint J_SWD
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(118.8380 mm, 85.3710 mm): Footprint U2
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(230.9530 mm, 70.7560 mm): Footprint J105
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(126.6190 mm, 97.0220 mm): Footprint Y1
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(131.5060 mm, 69.2480 mm): Footprint J104
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(136.1600 mm, 110.7410 mm): Footprint Z130
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(86.1030 mm, 126.3660 mm): Footprint U6
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(137.4970 mm, 110.5610 mm): Footprint Z133
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(208.5000 mm, 82.5000 mm): Footprint U212
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(91.5000 mm, 91.0000 mm): Footprint J_UART
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(159.6440 mm, 83.0410 mm): Footprint U4
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(192.0000 mm, 120.5000 mm): Footprint K201
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(137.6780 mm, 109.2240 mm): Footprint Z128
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(199.5000 mm, 103.5000 mm): Footprint U203
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(137.3160 mm, 111.8970 mm): Footprint Z138
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(69.8450 mm, 53.8020 mm): Footprint J101
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(138.8340 mm, 110.3800 mm): Footprint Z136
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(181.5000 mm, 95.5000 mm): Footprint U207
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(135.4020 mm, 111.5000 mm): Footprint Z131
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(139.4120 mm, 110.9580 mm): Footprint Z140
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(184.5000 mm, 82.5000 mm): Footprint U211
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(136.7380 mm, 111.3190 mm): Footprint Z134
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(177.0000 mm, 75.0000 mm): Footprint TP_P3V
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(61.6370 mm, 82.0860 mm): Footprint J102
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(101.0000 mm, 130.5000 mm): Footprint U213
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(135.9800 mm, 112.0780 mm): Footprint Z135
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(206.0000 mm, 95.5000 mm): Footprint U208
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(136.5580 mm, 112.6560 mm): Footprint Z139
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(124.7230 mm, 128.0690 mm): Footprint U102
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(180.5000 mm, 121.0000 mm): Footprint U201
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(186.0410 mm, 129.8320 mm): Footprint J108
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(136.6420 mm, 130.3370 mm): Footprint SW103
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(113.9100 mm, 129.9130 mm): Footprint SW102
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(70.9890 mm, 127.5010 mm): Footprint SW101
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(161.7660 mm, 129.3460 mm): Footprint J107
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(100.8330 mm, 57.9800 mm): Footprint SW104
+[lib_footprint_issues]: A configuração atual não inclui a biblioteca de footprints 'FNIRSI_2D15P'
+    Local override; warning
+    @(209.5560 mm, 130.1860 mm): Footprint J109
+[hole_to_hole]: Furo feito muito próximo de outro furo (configuração das restrições da placa mín 0.2500 mm; atual 0.2217 mm)
+    Rule: configuração das restrições da placa; warning
+    @(191.1200 mm, 93.0500 mm): Via [<no net>] no F.Cu - B.Cu
+    @(190.6800 mm, 93.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[hole_to_hole]: Furo feito muito próximo de outro furo (configuração das restrições da placa mín 0.2500 mm; atual 0.1112 mm)
+    Rule: configuração das restrições da placa; warning
+    @(157.1800 mm, 72.4700 mm): Via [<no net>] no F.Cu - B.Cu
+    @(156.8200 mm, 72.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: configuração da serigrafia da placa; warning
+    @(56.0000 mm, 140.0000 mm): Segmento no Edge.Cuts
+    @(56.0480 mm, 66.9200 mm): Retângulo de J103 em F.Silkscreen
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(91.4800 mm, 87.4500 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(191.1200 mm, 93.0500 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(157.1800 mm, 72.4700 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(156.8200 mm, 72.5000 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(141.7500 mm, 101.9500 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(95.5500 mm, 119.3200 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(95.4500 mm, 118.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(139.8200 mm, 102.2500 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(138.8200 mm, 100.5500 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(190.6800 mm, 93.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(140.9500 mm, 102.7200 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(145.4800 mm, 102.2200 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(154.5500 mm, 99.3800 mm): Via [<no net>] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(98.0500 mm, 121.4800 mm): Via [MCU_U2_SDRAM_BUS] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(157.7000 mm, 129.0200 mm): Via [GND] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(148.4000 mm, 72.4500 mm): Via [FPGA_TFT_40P_RGB] no F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(198.4800 mm, 105.5200 mm): Via [FE_CH1_ANA] no F.Cu - B.Cu
+
+** Found 13 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.6950 mm, 95.9100 mm): Ilha 1 [+3V3] de Y2 no F.Cu
+    @(104.6950 mm, 97.5100 mm): Ilha 4 [+3V3] de Y2 no F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.6950 mm, 97.5100 mm): Ilha 4 [+3V3] de Y2 no F.Cu
+    @(125.5190 mm, 97.8220 mm): Ilha 4 [+3V3] de Y1 no F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5190 mm, 97.8220 mm): Ilha 4 [+3V3] de Y1 no F.Cu
+    @(125.5190 mm, 96.2220 mm): Ilha 1 [+3V3] de Y1 no F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.4750 mm, 118.6040 mm): Ilha PTH 1 [+3V3] de J1
+    @(125.5190 mm, 97.8220 mm): Ilha 4 [+3V3] de Y1 no F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.7190 mm, 96.2220 mm): Ilha 2 [GND] de Y1 no F.Cu
+    @(106.8950 mm, 95.9100 mm): Ilha 2 [GND] de Y2 no F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.7190 mm, 96.2220 mm): Ilha 2 [GND] de Y1 no F.Cu
+    @(140.1750 mm, 118.6040 mm): Ilha PTH 6 [GND] de J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.1750 mm, 118.6040 mm): Ilha PTH 6 [GND] de J1
+    @(156.7660 mm, 129.3460 mm): Ilha PTH 2 [GND] de J107
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.7660 mm, 129.3460 mm): Ilha PTH 3 [GND] de J107
+    @(157.7000 mm, 129.0200 mm): Via [GND] no F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.7660 mm, 129.3460 mm): Ilha PTH 3 [GND] de J107
+    @(181.0410 mm, 129.8320 mm): Ilha PTH 2 [GND] de J108
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.0410 mm, 129.8320 mm): Ilha PTH 3 [GND] de J108
+    @(181.0410 mm, 129.8320 mm): Ilha PTH 2 [GND] de J108
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.0410 mm, 129.8320 mm): Ilha PTH 3 [GND] de J108
+    @(204.5560 mm, 130.1860 mm): Ilha PTH 2 [GND] de J109
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.5560 mm, 130.1860 mm): Ilha PTH 2 [GND] de J109
+    @(214.5560 mm, 130.1860 mm): Ilha PTH 3 [GND] de J109
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.0410 mm, 129.8320 mm): Ilha PTH 1 [FE_CH1_ANA] de J108
+    @(198.4800 mm, 105.5200 mm): Via [FE_CH1_ANA] no F.Cu - B.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

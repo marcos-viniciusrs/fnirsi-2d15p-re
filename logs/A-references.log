@@ -1,0 +1,3 @@
+led.bit 0a014c35 1259 frames, 0 ED, nonzero: []
+test_camera.bit 0a014c35 1259 frames, 1 ED, nonzero: [('ED0100', 'PLL_CONFIG', 1472)]
+test_lcd.bit 0a014c35 1259 frames, 1 ED, nonzero: [('ED0100', 'PLL_CONFIG', 1120)]

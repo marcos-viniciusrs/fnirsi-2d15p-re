@@ -1,0 +1,91 @@
+=== SPI READ MUX PARTIAL EVALUATION: 52 distinct output signatures ===
+--- MCU READ COMMANDS (58 addrs) ---
+  0x28 srcs= 8 clks=L_1_10_19:4;M_2_4_25:4       sample=x23y39.Q6 x25y41.Q2 x25y42.Q0 x25y42.Q1 x2 | Bloco de medidas ou estado, RAM S+4
+  0x29 srcs= 8 clks=M_2_4_25:5;L_1_10_19:3       sample=x25y42.Q5 x26y40.Q0 x26y40.Q1 x26y40.Q6 x2 | Bloco de medidas ou estado, RAM S+4
+  0x2A srcs= 8 clks=M_2_4_25:5;L_1_10_19:3       sample=x21y40.Q6 x21y40.Q7 x21y41.Q6 x22y40.Q0 x2 | Bloco de medidas ou estado, RAM S+4
+  0x2B srcs= 8 clks=L_1_10_19:6;M_2_4_25:2       sample=x21y40.Q4 x21y40.Q5 x21y41.Q4 x21y41.Q5 x2 | Bloco de medidas ou estado, RAM S+4
+  0x2C srcs= 0 clks=                             sample=                                           | Bloco de medidas ou estado, RAM S+4
+  0x2D srcs= 0 clks=                             sample=                                           | Bloco de medidas ou estado, RAM S+4
+  0x2E srcs= 8 clks=L_15_16_28:4;M_3_17_21:4     sample=x11y33.Q5 x12y32.Q7 x14y32.Q6 x14y32.Q7 x1 | Bloco de medidas ou estado, RAM S+4
+  0x2F srcs= 8 clks=L_15_16_28:4;M_3_17_21:4     sample=x11y33.Q4 x12y32.Q4 x12y32.Q5 x12y32.Q6 x1 | Bloco de medidas ou estado, RAM S+4
+  0x30 srcs= 8 clks=L_15_16_28:5;M_3_17_21:3     sample=x10y33.Q7 x13y35.Q1 x13y35.Q3 x14y37.Q3 x5 | Bloco de medidas ou estado, RAM S+4
+  0x31 srcs= 8 clks=M_3_17_21:6;L_15_16_28:2     sample=x11y35.Q0 x11y35.Q1 x12y37.Q2 x13y40.Q0 x1 | Bloco de medidas ou estado, RAM S+4
+  0x32 srcs= 8 clks=M_3_17_21:5;L_15_16_28:3     sample=x10y35.Q6 x11y40.Q6 x11y40.Q7 x13y40.Q2 x1 | Bloco de medidas ou estado, RAM S+4
+  0x33 srcs= 8 clks=L_15_16_28:4;M_3_17_21:4     sample=x12y34.Q4 x12y34.Q5 x13y35.Q2 x13y41.Q2 x2 | Bloco de medidas ou estado, RAM S+4
+  0x34 srcs= 8 clks=M_3_17_21:5;L_15_16_28:3     sample=x10y32.Q4 x12y34.Q2 x12y34.Q3 x12y37.Q3 x1 | Bloco de medidas ou estado, RAM S+4
+  0x35 srcs= 8 clks=L_1_10_19:4;M_2_4_25:4       sample=x12y38.Q6 x12y38.Q7 x15y39.Q4 x15y39.Q5 x1 | Bloco de medidas ou estado, RAM S+4
+  0x36 srcs= 8 clks=L_1_10_19:4;M_2_4_25:4       sample=x17y39.Q6 x17y39.Q7 x18y39.Q6 x18y39.Q7 x1 | Bloco de medidas ou estado, RAM S+4
+  0x37 srcs= 8 clks=M_2_4_25:4;L_1_10_19:4       sample=x19y38.Q3 x19y38.Q4 x19y38.Q5 x19y38.Q6 x1 | Bloco de medidas ou estado, RAM S+4
+  0x38 srcs= 8 clks=M_2_4_25:4;L_1_10_19:4       sample=x19y36.Q0 x19y36.Q1 x20y37.Q4 x20y37.Q5 x2 | Bloco de medidas ou estado, RAM S+4
+  0x39 srcs= 0 clks=                             sample=                                           | Bloco de medidas ou estado, RAM S+4
+  0x3A srcs= 0 clks=                             sample=                                           | Bloco de medidas ou estado, RAM S+4
+  0x3B srcs= 8 clks=M_3_17_21:5;L_15_16_28:3     sample=x12y33.Q4 x12y33.Q5 x14y31.Q4 x17y34.Q2 x1 | Bloco de medidas ou estado, RAM S+4
+  0x3C srcs= 8 clks=M_3_17_21:6;L_15_16_28:2     sample=x14y31.Q5 x19y32.Q1 x20y34.Q0 x20y34.Q1 x2 | Bloco de medidas ou estado, RAM S+4
+  0x3D srcs= 8 clks=L_15_16_28:6;M_3_17_21:2     sample=x10y33.Q6 x12y34.Q6 x12y34.Q7 x12y36.Q4 x1 | Bloco de medidas ou estado, RAM S+4
+  0x3E srcs= 8 clks=L_15_16_28:5;M_3_17_21:3     sample=x11y35.Q4 x11y35.Q5 x12y36.Q6 x13y41.Q0 x1 | Bloco de medidas ou estado, RAM S+4
+  0x3F srcs= 8 clks=L_15_16_28:5;M_3_17_21:3     sample=x10y37.Q6 x10y37.Q7 x11y35.Q6 x12y36.Q7 x1 | Bloco de medidas ou estado, RAM S+4
+  0x40 srcs= 8 clks=L_15_16_28:4;M_3_17_21:4     sample=x12y33.Q6 x12y33.Q7 x14y30.Q6 x14y31.Q7 x1 | Bloco de medidas ou estado, RAM S+4
+  0x41 srcs= 8 clks=L_15_16_28:4;M_3_17_21:4     sample=x13y33.Q4 x13y33.Q5 x14y31.Q6 x14y32.Q4 x1 | Bloco de medidas ou estado, RAM S+4
+  0x42 srcs= 8 clks=L_8_16_22:5;M_13_17_26:3     sample=x18y26.Q7 x19y25.Q6 x19y25.Q7 x21y24.Q4 x2 | Bloco de medidas ou estado, RAM S+4
+  0x43 srcs= 8 clks=L_8_16_22:4;M_13_17_26:4     sample=x18y24.Q6 x18y24.Q7 x20y24.Q7 x21y24.Q7 x2 | Bloco de medidas ou estado, RAM S+4
+  0x44 srcs= 8 clks=L_8_16_22:5;M_13_17_26:3     sample=x20y24.Q6 x20y28.Q5 x21y24.Q6 x23y25.Q4 x2 | Bloco de medidas ou estado, RAM S+4
+  0x45 srcs= 8 clks=L_8_16_22:8                  sample=x18y16.Q6 x19y13.Q4 x19y16.Q4 x20y17.Q6 x2 | Bloco de medidas ou estado, RAM S+4
+  0x46 srcs= 8 clks=L_8_16_22:5;M_13_17_26:3     sample=x21y27.Q6 x21y27.Q7 x23y25.Q6 x25y29.Q6 x2 | Bloco de medidas ou estado, RAM S+4
+  0x47 srcs= 8 clks=M_13_17_26:5;L_8_16_22:3     sample=x23y25.Q7 x23y26.Q7 x25y27.Q5 x26y30.Q2 x2 | Bloco de medidas ou estado, RAM S+4
+  0x48 srcs= 8 clks=L_8_16_22:4;M_13_17_26:4     sample=x23y26.Q6 x25y26.Q4 x25y26.Q5 x25y27.Q4 x2 | Bloco de medidas ou estado, RAM S+4
+  0x49 srcs= 8 clks=M_13_17_26:4;L_8_16_22:4     sample=x27y37.Q0 x27y37.Q1 x28y36.Q4 x28y36.Q5 x2 | Bloco de medidas ou estado, RAM S+4
+  0x5A srcs= 7 clks=M_4_13_26:4;L_8_10_22:3      sample=x14y36.Q2 x18y35.Q1 x20y33.Q2 x20y33.Q3 x3 | Leitura de linha de imagem para 0x8
+  0x60 srcs= 1 clks=L_8_16_22:1                  sample=x26y57.Q5                                  | Resposta comparada com 1000 e gestã
+  0x61 srcs= 3 clks=M_13_17_26:2;L_8_16_22:1     sample=x25y45.Q0 x25y45.Q2 x25y45.Q5              | Estado copiado para S+44 sob condiç
+  0x62 srcs= 0 clks=                             sample=                                           | Atualização parcial de S+E2E
+  0x63 srcs= 8 clks=L_8_16_22:4;M_13_17_26:4     sample=x10y29.Q5 x12y42.Q0 x12y49.Q6 x12y49.Q7 x1 | Byte de retorno em S+3BA
+  0x64 srcs= 8 clks=L_8_16_22:6;M_13_17_26:2     sample=x10y49.Q4 x10y49.Q5 x12y42.Q2 x12y43.Q0 x2 | Byte de retorno em S+3BB
+  0x65 srcs= 8 clks=L_8_16_22:5;M_13_17_26:3     sample=x11y44.Q1 x15y46.Q1 x2y43.Q5 x2y47.Q6 x4y4 | Byte de retorno em S+3BC
+  0x66 srcs= 8 clks=M_13_17_26:7;L_8_16_22:1     sample=x10y50.Q0 x12y42.Q3 x12y43.Q1 x12y43.Q3 x1 | Byte de retorno em S+3BD
+  0x67 srcs= 8 clks=M_13_17_26:7;L_8_16_22:1     sample=x10y50.Q0 x12y42.Q3 x12y43.Q1 x12y43.Q3 x1 | Byte alto de S+2C8
+  0x68 srcs= 8 clks=L_8_16_22:4;M_13_17_26:4     sample=x23y26.Q6 x25y26.Q4 x25y26.Q5 x25y27.Q4 x2 | Byte baixo de S+2C8
+  0x6C srcs= 1 clks=L_8_16_22:1                  sample=x10y19.Q6                                  | Byte alto da posição em S+438
+  0x6D srcs= 8 clks=L_8_16_22:4;M_13_17_26:4     sample=x10y19.Q7 x13y31.Q2 x13y31.Q3 x15y25.Q6 x1 | Byte baixo e conversão centrada em 
+  0x6E srcs= 8 clks=M_13_17_26:8                 sample=x10y38.Q1 x10y38.Q2 x10y38.Q3 x10y39.Q0 x1 | Byte de retorno em S+3BE
+  0x6F srcs= 8 clks=M_13_17_26:8                 sample=x4y43.Q1 x4y43.Q2 x4y43.Q3 x4y44.Q0 x4y44. | Byte de retorno em S+3BF
+  0x70 srcs= 8 clks=M_13_17_26:8                 sample=x5y38.Q1 x5y38.Q2 x5y38.Q3 x5y39.Q0 x5y39. | Byte de retorno em S+3C0
+  0x71 srcs= 8 clks=M_13_17_26:8                 sample=x4y32.Q1 x4y32.Q2 x4y32.Q3 x4y33.Q0 x4y33. | Byte de retorno em S+3C1
+  0x8C srcs= 4 clks=L_8_16_22:4                  sample=x27y41.Q5 x27y43.Q5 x29y41.Q4 x29y41.Q5    | Par de índices de 32 bits usado no 
+  0x8D srcs= 8 clks=L_8_16_22:8                  sample=x18y40.Q5 x23y46.Q5 x23y48.Q6 x23y48.Q7 x2 | Par de índices de 32 bits usado no 
+  0x8E srcs= 8 clks=L_8_16_22:8                  sample=x12y50.Q4 x18y48.Q6 x18y48.Q7 x21y48.Q7 x2 | Par de índices de 32 bits usado no 
+  0x8F srcs= 7 clks=L_8_16_22:4;M_13_17_26:3     sample=x20y45.Q2 x21y48.Q6 x23y47.Q4 x23y47.Q6 x2 | Par de índices de 32 bits usado no 
+  0x90 srcs= 0 clks=                             sample=                                           | Par de índices de 32 bits usado no 
+  0x91 srcs= 5 clks=L_7_10_18:3;M_0_4_24:2       sample=x18y46.Q6 x18y46.Q7 x19y46.Q0 x19y46.Q1 x2 | Par de índices de 32 bits usado no 
+  0x92 srcs= 8 clks=L_7_10_18:6;M_0_4_24:2       sample=x17y44.Q4 x17y44.Q5 x18y46.Q4 x18y46.Q5 x1 | Par de índices de 32 bits usado no 
+  0x93 srcs= 8 clks=L_7_10_18:8                  sample=x18y43.Q4 x18y43.Q5 x19y49.Q4 x19y49.Q5 x2 | Par de índices de 32 bits usado no 
+
+=== 54 EMB9K CLASSIFIED BY ROLE ===
+  SYS_DEEP_BUF_8Kx1_BANK32          : 32
+  SYS_WAVE_BUF_4Kx2_BANK8           :  8
+  SYS_TO_DISPLAY_WAVE_BUF           :  3
+  SYS_MISC_9K                       :  3
+  SYS_TO_DISPLAY_PERSIST_MAP        :  2
+  SYS_HW_FIFO_9K                    :  2
+  SDRAM_RD_CDC_BUF_128x18           :  2
+  DISPLAY_TO_SPI_LINE_BUF_512x16    :  1
+  DDS_SINE_ROM_1024x9               :  1
+
+=== 16 EMB32K SUMMARY ===
+  x8y0.B32_0   id=   ed=    in=46 out=16 clks={'L_8_16_22': 20, 'M_13_17_26': 11, 'M_3_17_21': 1}
+  x8y0.B32_1   id=   ed=    in=46 out=18 clks={'L_8_16_22': 20, 'M_13_17_26': 11}
+  x8y9.B32_0   id=   ed=    in=46 out=14 clks={'L_8_16_22': 20, 'M_13_17_26': 11}
+  x8y9.B32_1   id=   ed=    in=46 out=18 clks={'L_8_16_22': 19, 'M_13_17_26': 11}
+  x8y54.B32_0  id=   ed=    in=46 out=14 clks={'L_8_16_22': 20, 'M_13_17_26': 11}
+  x8y54.B32_1  id=   ed=    in=46 out=18 clks={'L_8_16_22': 20, 'M_13_17_26': 11}
+  x8y63.B32_0  id=   ed=    in=46 out=14 clks={'L_8_16_22': 20, 'M_13_17_26': 11}
+  x8y63.B32_1  id=   ed=    in=46 out=18 clks={'L_8_16_22': 20, 'M_13_17_26': 11}
+  x32y0.B32_0  id=   ed=    in=46 out=14 clks={'L_8_16_22': 20, 'M_13_17_26': 11}
+  x32y0.B32_1  id=   ed=    in=46 out=18 clks={'L_8_16_22': 20, 'M_13_17_26': 11}
+  x32y9.B32_0  id=   ed=    in=46 out=14 clks={'L_8_16_22': 19, 'M_13_17_26': 10}
+  x32y9.B32_1  id=   ed=    in=46 out=18 clks={'L_8_16_22': 18, 'M_13_17_26': 10}
+  x32y54.B32_0 id=   ed=    in=46 out=14 clks={'L_8_16_22': 16, 'M_13_17_26': 9}
+  x32y54.B32_1 id=   ed=    in=46 out=18 clks={'L_8_16_22': 17, 'M_13_17_26': 9}
+  x32y63.B32_0 id=   ed=    in=46 out=14 clks={'L_8_16_22': 17, 'M_13_17_26': 10}
+  x32y63.B32_1 id=   ed=    in=46 out=18 clks={'L_8_16_22': 16, 'M_13_17_26': 9}
+
+Exported 20 reconstructed buses -> reconstruction/v07/buses.csv

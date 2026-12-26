@@ -1,0 +1,86 @@
+{
+  "clock_domain": "M_0_17_24 / L_7_16_18 (62.5 MHz = 5/2 x 25 MHz from PLL ED0101 ch2)",
+  "spi_regs": {
+    "0x10..0x13": "31-bit phase increment (FTW[30:0])",
+    "0x14": "duty cycle",
+    "0x15": "8-bit amplitude",
+    "0x16": "enable + waveform select"
+  },
+  "phase_accumulator": {
+    "tiles": "x5y11.LE4..x5y14.LE7",
+    "width_bits": 31,
+    "rom_addr_slice": "phase[30:21] -> ADDRA[12:3]"
+  },
+  "sine_rom": {
+    "site": "x8y27.EMB3",
+    "ed_id": "0x002B",
+    "depth": 1024,
+    "width": "9b (8b useful)",
+    "clka": "M_0_17_24"
+  },
+  "amplitude_dsp": {
+    "site": "x16y13..x16y15 (MULT18)",
+    "port_a_wave": [
+      "x16y13.D4..D7",
+      "x16y14.D0..D3"
+    ],
+    "port_b_amp": [
+      "x16y13.B0..B3",
+      "x16y14.B4..B7"
+    ],
+    "product_out": [
+      "x16y14.F4..F7",
+      "x16y15.F0..F3"
+    ]
+  },
+  "dac_output_iobs": [
+    {
+      "bit": 0,
+      "dsp_out": "x16y14.F4",
+      "reg": "x20y5.Q1",
+      "iob_pin": "x22y0.A1"
+    },
+    {
+      "bit": 1,
+      "dsp_out": "x16y14.F5",
+      "reg": "x15y6.Q2",
+      "iob_pin": "x22y0.A0"
+    },
+    {
+      "bit": 2,
+      "dsp_out": "x16y14.F6",
+      "reg": "x18y3.Q0",
+      "iob_pin": "x23y0.A1"
+    },
+    {
+      "bit": 3,
+      "dsp_out": "x16y14.F7",
+      "reg": "x20y5.Q0",
+      "iob_pin": "x23y0.A0"
+    },
+    {
+      "bit": 4,
+      "dsp_out": "x16y15.F0",
+      "reg": "x18y3.Q3",
+      "iob_pin": "x21y0.A1"
+    },
+    {
+      "bit": 5,
+      "dsp_out": "x16y15.F1",
+      "reg": "x18y3.Q2",
+      "iob_pin": "x21y0.A0"
+    },
+    {
+      "bit": 6,
+      "dsp_out": "x16y15.F2",
+      "reg": "x9y5.Q6",
+      "iob_pin": "x2y0.A1"
+    },
+    {
+      "bit": 7,
+      "dsp_out": "x16y15.F3",
+      "reg": "x9y5.Q7",
+      "iob_pin": "x2y0.A0"
+    }
+  ]
+}

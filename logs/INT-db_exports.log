@@ -1,0 +1,25 @@
+=== SQLITE DATABASE BUILT: /home/marcos/Projetos/FNIRSI_2D15P_RE/database/fnirsi_2d15p.sqlite ===
+  devices               :       1
+  frames                :    1259
+  tiles                 :    3317
+  resources             :       9
+  configuration_bits    :   32377
+  LUTs                  :   15611
+  FFs                   :   12006
+  BRAMs                 :      70
+  PLLs                  :      10
+  IOBs                  :     146
+  routing_nodes         :   81672
+  routing_edges         :   59483
+  nets                  :   22189
+  buses                 :      20
+  registers             :     120
+  functional_blocks     :       9
+  evidence              :       8
+  attempts              :      15
+  unresolved_resources  :       6
+
+Exported Yosys JSON: /home/marcos/Projetos/FNIRSI_2D15P_RE/netlists/fnirsi_2d15p_v07.yosys.json (ports=146, cells=23335, nets=35445)
+Exported Structural Verilog: /home/marcos/Projetos/FNIRSI_2D15P_RE/verilog/fnirsi_2d15p_v07_top.v, TB: /home/marcos/Projetos/FNIRSI_2D15P_RE/verilog/fnirsi_2d15p_dds_spi_tb.v
+Exported GraphML: /home/marcos/Projetos/FNIRSI_2D15P_RE/netlists/fnirsi_2d15p_v07_blocks.graphml, DOT: /home/marcos/Projetos/FNIRSI_2D15P_RE/netlists/fnirsi_2d15p_v07_blocks.dot
+Exported reports/tabela_barramentos.md & reports/cobertura.md

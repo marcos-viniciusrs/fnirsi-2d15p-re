@@ -1,0 +1,9 @@
+bit,mux_ff,sel0,sel1,upstream0,upstream1
+0,x6y55.Q6,x4y52.Q7,x5y60.Q7,x2y51.Q4,x4y65.Q4
+1,x6y55.Q7,x7y49.Q3,x7y59.Q3,x4y51.Q6,x5y66.Q4
+2,x7y55.Q0,x4y52.Q6,x9y58.Q3,x2y51.Q5,x4y65.Q5
+3,x7y55.Q2,x6y51.Q1,x6y59.Q7,x4y50.Q0,x7y65.Q0
+4,x4y56.Q6,x6y51.Q0,x5y60.Q6,x4y51.Q7,x5y66.Q5
+5,x7y55.Q3,x5y54.Q5,x9y58.Q2,x3y52.Q2,x7y65.Q1
+6,x7y55.Q1,x7y49.Q2,x7y59.Q2,x4y50.Q1,x7y64.Q2
+7,x4y56.Q7,x5y54.Q4,x6y59.Q6,x3y52.Q3,x7y64.Q3

@@ -1,0 +1,22 @@
+{
+  "mux": 171004,
+  "wire_uses": 118154,
+  "supported": 118154,
+  "inverted_y": 92807,
+  "no_reflection": 117175,
+  "nodes": 171004,
+  "endpoints": 58772,
+  "statuses": {
+    "tie": 12584,
+    "plb_port": 44846,
+    "pib_port": 1324,
+    "clock": 18
+  },
+  "roots": 21938,
+  "roots_no_terminal": 0,
+  "unused_segment": {
+    "LOCAL": 3
+  },
+  "open_roots": 0,
+  "cycles": 0
+}

@@ -1,0 +1,2265 @@
+ERC report (2026-12-25T22:30:50, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 49.53 mm): Symbol U1 Pino A1 [A1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 52.07 mm): Symbol U1 Pino A2 [A2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 54.61 mm): Symbol U1 Pino A3 [A3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 57.15 mm): Symbol U1 Pino A4 [A4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 59.69 mm): Symbol U1 Pino A5 [A5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 62.23 mm): Symbol U1 Pino A6 [A6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 64.77 mm): Symbol U1 Pino A7 [A7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 67.31 mm): Symbol U1 Pino A8 [A8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 69.85 mm): Symbol U1 Pino A9 [A9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 72.39 mm): Symbol U1 Pino A10 [A10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 74.93 mm): Symbol U1 Pino A11 [A11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 77.47 mm): Symbol U1 Pino A12 [A12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 80.01 mm): Symbol U1 Pino A13 [A13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 82.55 mm): Symbol U1 Pino A14 [A14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 85.09 mm): Symbol U1 Pino A15 [A15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 87.63 mm): Symbol U1 Pino A16 [A16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 90.17 mm): Symbol U1 Pino B1 [B1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 92.71 mm): Symbol U1 Pino B2 [B2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 95.25 mm): Symbol U1 Pino B3 [B3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 97.79 mm): Symbol U1 Pino B4 [B4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 100.33 mm): Symbol U1 Pino B5 [B5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 102.87 mm): Symbol U1 Pino B6 [B6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 105.41 mm): Symbol U1 Pino B7 [B7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 107.95 mm): Symbol U1 Pino B8 [B8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 110.49 mm): Symbol U1 Pino B9 [B9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 113.03 mm): Symbol U1 Pino B10 [B10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 115.57 mm): Symbol U1 Pino B11 [B11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 118.11 mm): Symbol U1 Pino B12 [B12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 120.65 mm): Symbol U1 Pino B13 [B13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 123.19 mm): Symbol U1 Pino B14 [B14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 125.73 mm): Symbol U1 Pino B15 [B15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 128.27 mm): Symbol U1 Pino B16 [B16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 130.81 mm): Symbol U1 Pino C1 [C1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 133.35 mm): Symbol U1 Pino C2 [C2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 135.89 mm): Symbol U1 Pino C3 [C3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 138.43 mm): Symbol U1 Pino C4 [C4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 140.97 mm): Symbol U1 Pino C5 [C5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 143.51 mm): Symbol U1 Pino C6 [C6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 146.05 mm): Symbol U1 Pino C7 [C7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 148.59 mm): Symbol U1 Pino C8 [C8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 151.13 mm): Symbol U1 Pino C9 [C9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 153.67 mm): Symbol U1 Pino C10 [C10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 156.21 mm): Symbol U1 Pino C11 [C11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 158.75 mm): Symbol U1 Pino C12 [C12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 161.29 mm): Symbol U1 Pino C13 [C13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 163.83 mm): Symbol U1 Pino C14 [C14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 166.37 mm): Symbol U1 Pino C15 [C15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 168.91 mm): Symbol U1 Pino C16 [C16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 171.45 mm): Symbol U1 Pino D1 [D1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 173.99 mm): Symbol U1 Pino D2 [D2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 176.53 mm): Symbol U1 Pino D3 [D3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 179.07 mm): Symbol U1 Pino D4 [D4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 181.61 mm): Symbol U1 Pino D5 [D5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 184.15 mm): Symbol U1 Pino D6 [D6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 186.69 mm): Symbol U1 Pino D7 [D7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 189.23 mm): Symbol U1 Pino D8 [D8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 191.77 mm): Symbol U1 Pino D9 [D9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 194.31 mm): Symbol U1 Pino D10 [D10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 196.85 mm): Symbol U1 Pino D11 [D11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 199.39 mm): Symbol U1 Pino D12 [D12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 201.93 mm): Symbol U1 Pino D13 [D13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 204.47 mm): Symbol U1 Pino D14 [D14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 207.01 mm): Symbol U1 Pino D15 [D15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 209.55 mm): Symbol U1 Pino D16 [D16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 212.09 mm): Symbol U1 Pino E1 [E1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 214.63 mm): Symbol U1 Pino E2 [E2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 217.17 mm): Symbol U1 Pino E3 [E3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 219.71 mm): Symbol U1 Pino E4 [E4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 222.25 mm): Symbol U1 Pino E5 [E5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 224.79 mm): Symbol U1 Pino E6 [E6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 227.33 mm): Symbol U1 Pino E7 [E7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 229.87 mm): Symbol U1 Pino E8 [E8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 232.41 mm): Symbol U1 Pino E9 [E9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 234.95 mm): Symbol U1 Pino E10 [E10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 237.49 mm): Symbol U1 Pino E11 [E11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 240.03 mm): Symbol U1 Pino E12 [E12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 242.57 mm): Symbol U1 Pino E13 [E13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 245.11 mm): Symbol U1 Pino E14 [E14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 247.65 mm): Symbol U1 Pino E15 [E15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 250.19 mm): Symbol U1 Pino E16 [E16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 252.73 mm): Symbol U1 Pino F1 [F1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 255.27 mm): Symbol U1 Pino F2 [F2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 257.81 mm): Symbol U1 Pino F3 [F3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 260.35 mm): Symbol U1 Pino F4 [F4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 262.89 mm): Symbol U1 Pino F5 [F5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 265.43 mm): Symbol U1 Pino F6 [F6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 267.97 mm): Symbol U1 Pino F7 [F7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 270.51 mm): Symbol U1 Pino F8 [F8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 273.05 mm): Symbol U1 Pino F9 [F9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 275.59 mm): Symbol U1 Pino F10 [F10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 278.13 mm): Symbol U1 Pino F11 [F11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 280.67 mm): Symbol U1 Pino F12 [F12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 283.21 mm): Symbol U1 Pino F13 [F13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 285.75 mm): Symbol U1 Pino F14 [F14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 288.29 mm): Symbol U1 Pino F15 [F15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 290.83 mm): Symbol U1 Pino F16 [F16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 293.37 mm): Symbol U1 Pino G1 [G1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 295.91 mm): Symbol U1 Pino G2 [G2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 298.45 mm): Symbol U1 Pino G3 [G3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 300.99 mm): Symbol U1 Pino G4 [G4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 303.53 mm): Symbol U1 Pino G5 [G5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 306.07 mm): Symbol U1 Pino G6 [G6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 308.61 mm): Symbol U1 Pino G7 [G7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 311.15 mm): Symbol U1 Pino G8 [G8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 313.69 mm): Symbol U1 Pino G9 [G9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 316.23 mm): Symbol U1 Pino G10 [G10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 318.77 mm): Symbol U1 Pino G11 [G11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 321.31 mm): Symbol U1 Pino G12 [G12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 323.85 mm): Symbol U1 Pino G13 [G13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 326.39 mm): Symbol U1 Pino G14 [G14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 328.93 mm): Symbol U1 Pino G15 [G15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 331.47 mm): Symbol U1 Pino G16 [G16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 334.01 mm): Symbol U1 Pino H1 [H1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 336.55 mm): Symbol U1 Pino H2 [H2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 339.09 mm): Symbol U1 Pino H3 [H3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 341.63 mm): Symbol U1 Pino H4 [H4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 344.17 mm): Symbol U1 Pino H5 [H5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 346.71 mm): Symbol U1 Pino H6 [H6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 349.25 mm): Symbol U1 Pino H7 [H7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 351.79 mm): Symbol U1 Pino H8 [H8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 354.33 mm): Symbol U1 Pino H9 [H9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 356.87 mm): Symbol U1 Pino H10 [H10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 359.41 mm): Symbol U1 Pino H11 [H11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 361.95 mm): Symbol U1 Pino H12 [H12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 364.49 mm): Symbol U1 Pino H13 [H13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 367.03 mm): Symbol U1 Pino H14 [H14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 369.57 mm): Symbol U1 Pino H15 [H15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 372.11 mm): Symbol U1 Pino H16 [H16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 391.16 mm): Symbol Y1 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(36.83 mm, 393.70 mm): Symbol Y1 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 49.53 mm): Symbol U1 Pino T16 [T16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 52.07 mm): Symbol U1 Pino T15 [T15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 54.61 mm): Symbol U1 Pino T14 [T14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 57.15 mm): Symbol U1 Pino T13 [T13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 59.69 mm): Symbol U1 Pino T12 [T12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 62.23 mm): Symbol U1 Pino T11 [T11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 64.77 mm): Symbol U1 Pino T10 [T10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 67.31 mm): Symbol U1 Pino T9 [T9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 69.85 mm): Symbol U1 Pino T8 [T8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 72.39 mm): Symbol U1 Pino T7 [T7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 74.93 mm): Symbol U1 Pino T6 [T6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 77.47 mm): Symbol U1 Pino T5 [T5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 80.01 mm): Symbol U1 Pino T4 [T4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 82.55 mm): Symbol U1 Pino T3 [T3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 85.09 mm): Symbol U1 Pino T2 [T2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 87.63 mm): Symbol U1 Pino T1 [T1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 90.17 mm): Symbol U1 Pino R16 [R16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 92.71 mm): Symbol U1 Pino R15 [R15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 95.25 mm): Symbol U1 Pino R14 [R14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 97.79 mm): Symbol U1 Pino R13 [R13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 100.33 mm): Symbol U1 Pino R12 [R12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 102.87 mm): Symbol U1 Pino R11 [R11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 105.41 mm): Symbol U1 Pino R10 [R10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 107.95 mm): Symbol U1 Pino R9 [R9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 110.49 mm): Symbol U1 Pino R8 [R8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 113.03 mm): Symbol U1 Pino R7 [R7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 115.57 mm): Symbol U1 Pino R6 [R6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 118.11 mm): Symbol U1 Pino R5 [R5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 120.65 mm): Symbol U1 Pino R4 [R4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 123.19 mm): Symbol U1 Pino R3 [R3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 125.73 mm): Symbol U1 Pino R2 [R2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 128.27 mm): Symbol U1 Pino R1 [R1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 130.81 mm): Symbol U1 Pino P16 [P16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 133.35 mm): Symbol U1 Pino P15 [P15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 135.89 mm): Symbol U1 Pino P14 [P14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 138.43 mm): Symbol U1 Pino P13 [P13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 140.97 mm): Symbol U1 Pino P12 [P12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 143.51 mm): Symbol U1 Pino P11 [P11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 146.05 mm): Symbol U1 Pino P10 [P10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 148.59 mm): Symbol U1 Pino P9 [P9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 151.13 mm): Symbol U1 Pino P8 [P8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 153.67 mm): Symbol U1 Pino P7 [P7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 156.21 mm): Symbol U1 Pino P6 [P6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 158.75 mm): Symbol U1 Pino P5 [P5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 161.29 mm): Symbol U1 Pino P4 [P4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 163.83 mm): Symbol U1 Pino P3 [P3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 166.37 mm): Symbol U1 Pino P2 [P2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 168.91 mm): Symbol U1 Pino P1 [P1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 171.45 mm): Symbol U1 Pino N16 [N16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 173.99 mm): Symbol U1 Pino N15 [N15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 176.53 mm): Symbol U1 Pino N14 [N14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 179.07 mm): Symbol U1 Pino N13 [N13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 181.61 mm): Symbol U1 Pino N12 [N12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 184.15 mm): Symbol U1 Pino N11 [N11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 186.69 mm): Symbol U1 Pino N10 [N10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 189.23 mm): Symbol U1 Pino N9 [N9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 191.77 mm): Symbol U1 Pino N8 [N8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 194.31 mm): Symbol U1 Pino N7 [N7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 196.85 mm): Symbol U1 Pino N6 [N6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 199.39 mm): Symbol U1 Pino N5 [N5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 201.93 mm): Symbol U1 Pino N4 [N4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 204.47 mm): Symbol U1 Pino N3 [N3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 207.01 mm): Symbol U1 Pino N2 [N2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 209.55 mm): Symbol U1 Pino N1 [N1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 212.09 mm): Symbol U1 Pino M16 [M16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 214.63 mm): Symbol U1 Pino M15 [M15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 217.17 mm): Symbol U1 Pino M14 [M14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 219.71 mm): Symbol U1 Pino M13 [M13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 222.25 mm): Symbol U1 Pino M12 [M12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 224.79 mm): Symbol U1 Pino M11 [M11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 227.33 mm): Symbol U1 Pino M10 [M10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 229.87 mm): Symbol U1 Pino M9 [M9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 232.41 mm): Symbol U1 Pino M8 [M8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 234.95 mm): Symbol U1 Pino M7 [M7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 237.49 mm): Symbol U1 Pino M6 [M6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 240.03 mm): Symbol U1 Pino M5 [M5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 242.57 mm): Symbol U1 Pino M4 [M4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 245.11 mm): Symbol U1 Pino M3 [M3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 247.65 mm): Symbol U1 Pino M2 [M2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 250.19 mm): Symbol U1 Pino M1 [M1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 252.73 mm): Symbol U1 Pino L16 [L16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 255.27 mm): Symbol U1 Pino L15 [L15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 257.81 mm): Symbol U1 Pino L14 [L14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 260.35 mm): Symbol U1 Pino L13 [L13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 262.89 mm): Symbol U1 Pino L12 [L12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 265.43 mm): Symbol U1 Pino L11 [L11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 267.97 mm): Symbol U1 Pino L10 [L10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 270.51 mm): Symbol U1 Pino L9 [L9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 273.05 mm): Symbol U1 Pino L8 [L8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 275.59 mm): Symbol U1 Pino L7 [L7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 278.13 mm): Symbol U1 Pino L6 [L6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 280.67 mm): Symbol U1 Pino L5 [L5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 283.21 mm): Symbol U1 Pino L4 [L4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 285.75 mm): Symbol U1 Pino L3 [L3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 288.29 mm): Symbol U1 Pino L2 [L2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 290.83 mm): Symbol U1 Pino L1 [L1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 293.37 mm): Symbol U1 Pino K16 [K16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 295.91 mm): Symbol U1 Pino K15 [K15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 298.45 mm): Symbol U1 Pino K14 [K14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 300.99 mm): Symbol U1 Pino K13 [K13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 303.53 mm): Symbol U1 Pino K12 [K12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 306.07 mm): Symbol U1 Pino K11 [K11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 308.61 mm): Symbol U1 Pino K10 [K10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 311.15 mm): Symbol U1 Pino K9 [K9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 313.69 mm): Symbol U1 Pino K8 [K8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 316.23 mm): Symbol U1 Pino K7 [K7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 318.77 mm): Symbol U1 Pino K6 [K6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 321.31 mm): Symbol U1 Pino K5 [K5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 323.85 mm): Symbol U1 Pino K4 [K4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 326.39 mm): Symbol U1 Pino K3 [K3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 328.93 mm): Symbol U1 Pino K2 [K2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 331.47 mm): Symbol U1 Pino K1 [K1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 334.01 mm): Symbol U1 Pino J16 [J16, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 336.55 mm): Symbol U1 Pino J15 [J15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 339.09 mm): Symbol U1 Pino J14 [J14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 341.63 mm): Symbol U1 Pino J13 [J13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 344.17 mm): Symbol U1 Pino J12 [J12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 346.71 mm): Symbol U1 Pino J11 [J11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 349.25 mm): Symbol U1 Pino J10 [J10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 351.79 mm): Symbol U1 Pino J9 [J9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 354.33 mm): Symbol U1 Pino J8 [J8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 356.87 mm): Symbol U1 Pino J7 [J7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 359.41 mm): Symbol U1 Pino J6 [J6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 361.95 mm): Symbol U1 Pino J5 [J5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 364.49 mm): Symbol U1 Pino J4 [J4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 367.03 mm): Symbol U1 Pino J3 [J3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 369.57 mm): Symbol U1 Pino J2 [J2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 372.11 mm): Symbol U1 Pino J1 [J1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 391.16 mm): Symbol Y1 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(92.71 mm, 393.70 mm): Symbol Y1 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 49.53 mm): Symbol U3 Pino 1 [PC5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 52.07 mm): Symbol U3 Pino 2 [PC4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 54.61 mm): Symbol U3 Pino 3 [PC3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 57.15 mm): Symbol U3 Pino 4 [PC2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 59.69 mm): Symbol U3 Pino 5 [PC1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 62.23 mm): Symbol U3 Pino 6 [PC0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 64.77 mm): Symbol U3 Pino 7 [PA15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 67.31 mm): Symbol U3 Pino 8 [PA14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 69.85 mm): Symbol U3 Pino 9 [PA13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 72.39 mm): Symbol U3 Pino 10 [VSSIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 74.93 mm): Symbol U3 Pino 11 [VDDIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 77.47 mm): Symbol U3 Pino 12 [PA12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 80.01 mm): Symbol U3 Pino 13 [PA11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 82.55 mm): Symbol U3 Pino 14 [PA10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 85.09 mm): Symbol U3 Pino 15 [PA9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 87.63 mm): Symbol U3 Pino 16 [AGND, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 90.17 mm): Symbol U3 Pino 17 [DP, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 92.71 mm): Symbol U3 Pino 18 [DM, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 95.25 mm): Symbol U3 Pino 19 [VCCA, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 97.79 mm): Symbol U3 Pino 20 [NC, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 100.33 mm): Symbol U3 Pino 21 [VDDA12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 102.87 mm): Symbol U3 Pino 22 [PA8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 105.41 mm): Symbol U3 Pino 23 [PA7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 107.95 mm): Symbol U3 Pino 24 [PA6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 110.49 mm): Symbol U3 Pino 25 [PA5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 113.03 mm): Symbol U3 Pino 26 [PA3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 115.57 mm): Symbol U3 Pino 27 [PA4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 118.11 mm): Symbol U3 Pino 28 [VDD33, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 120.65 mm): Symbol U3 Pino 29 [CAP, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 123.19 mm): Symbol U3 Pino 30 [VSS33, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 125.73 mm): Symbol U3 Pino 31 [RESETn, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 128.27 mm): Symbol U3 Pino 32 [PA2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 130.81 mm): Symbol U3 Pino 33 [PA1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 133.35 mm): Symbol U3 Pino 34 [PA0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 135.89 mm): Symbol U3 Pino 35 [PB15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 138.43 mm): Symbol U3 Pino 36 [PB14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 140.97 mm): Symbol U3 Pino 37 [PB13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 143.51 mm): Symbol U3 Pino 38 [PB12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 146.05 mm): Symbol U3 Pino 39 [PB11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 148.59 mm): Symbol U3 Pino 40 [PB5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 151.13 mm): Symbol U3 Pino 41 [PB4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 153.67 mm): Symbol U3 Pino 42 [PB3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 156.21 mm): Symbol U3 Pino 43 [PB2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 158.75 mm): Symbol U3 Pino 44 [PB1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 161.29 mm): Symbol U3 Pino 45 [PB0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 163.83 mm): Symbol U3 Pino 46 [PN5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 166.37 mm): Symbol U3 Pino 47 [PN4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 168.91 mm): Symbol U3 Pino 48 [VDDIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 171.45 mm): Symbol U3 Pino 49 [VSSIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 173.99 mm): Symbol U3 Pino 50 [PN1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 209.55 mm): Symbol U2 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 212.09 mm): Symbol U2 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 214.63 mm): Symbol U2 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 217.17 mm): Symbol U2 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 219.71 mm): Symbol U2 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 222.25 mm): Symbol U2 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 224.79 mm): Symbol U2 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 227.33 mm): Symbol U2 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 229.87 mm): Symbol U2 Pino 9 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 232.41 mm): Symbol U2 Pino 10 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 234.95 mm): Symbol U2 Pino 11 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 237.49 mm): Symbol U2 Pino 12 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 240.03 mm): Symbol U2 Pino 13 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 242.57 mm): Symbol U2 Pino 14 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 245.11 mm): Symbol U2 Pino 15 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 247.65 mm): Symbol U2 Pino 16 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 250.19 mm): Symbol U2 Pino 17 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 252.73 mm): Symbol U2 Pino 18 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 255.27 mm): Symbol U2 Pino 19 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 257.81 mm): Symbol U2 Pino 20 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 260.35 mm): Symbol U2 Pino 21 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 262.89 mm): Symbol U2 Pino 22 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 265.43 mm): Symbol U2 Pino 23 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 267.97 mm): Symbol U2 Pino 24 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 270.51 mm): Symbol U2 Pino 25 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 273.05 mm): Symbol U2 Pino 26 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 275.59 mm): Symbol U2 Pino 27 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 309.88 mm): Symbol U6 Pino 1 [CS, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 312.42 mm): Symbol U6 Pino 2 [IO1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 314.96 mm): Symbol U6 Pino 3 [IO2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 317.50 mm): Symbol U6 Pino 4 [GND, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 344.17 mm): Symbol Y2 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 346.71 mm): Symbol Y2 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.08 mm, 383.54 mm): Symbol R101 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 49.53 mm): Symbol U3 Pino 100 [PC8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 52.07 mm): Symbol U3 Pino 99 [PC9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 54.61 mm): Symbol U3 Pino 98 [AVSS0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 57.15 mm): Symbol U3 Pino 97 [AVDD0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 59.69 mm): Symbol U3 Pino 96 [ADC1_REFP, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 62.23 mm): Symbol U3 Pino 95 [DACVDD, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 64.77 mm): Symbol U3 Pino 94 [DACVSS, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 67.31 mm): Symbol U3 Pino 93 [PD10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 69.85 mm): Symbol U3 Pino 92 [PC6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 72.39 mm): Symbol U3 Pino 91 [PC7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 74.93 mm): Symbol U3 Pino 90 [PC10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 77.47 mm): Symbol U3 Pino 89 [PC11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 80.01 mm): Symbol U3 Pino 88 [PC12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 82.55 mm): Symbol U3 Pino 87 [PC13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 85.09 mm): Symbol U3 Pino 86 [PD0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 87.63 mm): Symbol U3 Pino 85 [PD1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 90.17 mm): Symbol U3 Pino 84 [PD2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 92.71 mm): Symbol U3 Pino 83 [VDDIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 95.25 mm): Symbol U3 Pino 82 [PD3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 97.79 mm): Symbol U3 Pino 81 [PD4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 100.33 mm): Symbol U3 Pino 80 [PD5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 102.87 mm): Symbol U3 Pino 79 [PD6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 105.41 mm): Symbol U3 Pino 78 [PD7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 107.95 mm): Symbol U3 Pino 77 [PD8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 110.49 mm): Symbol U3 Pino 76 [PD9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 113.03 mm): Symbol U3 Pino 75 [VSSIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 115.57 mm): Symbol U3 Pino 74 [VDDIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 118.11 mm): Symbol U3 Pino 73 [PD11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 120.65 mm): Symbol U3 Pino 72 [PM0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 123.19 mm): Symbol U3 Pino 71 [PM1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 125.73 mm): Symbol U3 Pino 70 [PM2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 128.27 mm): Symbol U3 Pino 69 [PM3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 130.81 mm): Symbol U3 Pino 68 [PM4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 133.35 mm): Symbol U3 Pino 67 [VDDIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 135.89 mm): Symbol U3 Pino 66 [PM7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 138.43 mm): Symbol U3 Pino 65 [PD12, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 140.97 mm): Symbol U3 Pino 64 [PD13, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 143.51 mm): Symbol U3 Pino 63 [PM15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 146.05 mm): Symbol U3 Pino 62 [PD14, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 148.59 mm): Symbol U3 Pino 61 [EFLASHVDD, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 151.13 mm): Symbol U3 Pino 60 [EFLASHVSS, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 153.67 mm): Symbol U3 Pino 59 [PD15, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 156.21 mm): Symbol U3 Pino 58 [VDDIO, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 158.75 mm): Symbol U3 Pino 57 [PM8, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 161.29 mm): Symbol U3 Pino 56 [PM9, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 163.83 mm): Symbol U3 Pino 55 [PM10, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 166.37 mm): Symbol U3 Pino 54 [PM11, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 168.91 mm): Symbol U3 Pino 53 [PM5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 171.45 mm): Symbol U3 Pino 52 [PM6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 173.99 mm): Symbol U3 Pino 51 [PN0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 209.55 mm): Symbol U2 Pino 54 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 212.09 mm): Symbol U2 Pino 53 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 214.63 mm): Symbol U2 Pino 52 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 217.17 mm): Symbol U2 Pino 51 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 219.71 mm): Symbol U2 Pino 50 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 222.25 mm): Symbol U2 Pino 49 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 224.79 mm): Symbol U2 Pino 48 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 227.33 mm): Symbol U2 Pino 47 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 229.87 mm): Symbol U2 Pino 46 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 232.41 mm): Symbol U2 Pino 45 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 234.95 mm): Symbol U2 Pino 44 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 237.49 mm): Symbol U2 Pino 43 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 240.03 mm): Symbol U2 Pino 42 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 242.57 mm): Symbol U2 Pino 41 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 245.11 mm): Symbol U2 Pino 40 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 247.65 mm): Symbol U2 Pino 39 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 250.19 mm): Symbol U2 Pino 38 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 252.73 mm): Symbol U2 Pino 37 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 255.27 mm): Symbol U2 Pino 36 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 257.81 mm): Symbol U2 Pino 35 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 260.35 mm): Symbol U2 Pino 34 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 262.89 mm): Symbol U2 Pino 33 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 265.43 mm): Symbol U2 Pino 32 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 267.97 mm): Symbol U2 Pino 31 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 270.51 mm): Symbol U2 Pino 30 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 273.05 mm): Symbol U2 Pino 29 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 275.59 mm): Symbol U2 Pino 28 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 309.88 mm): Symbol U6 Pino 8 [VCC, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 312.42 mm): Symbol U6 Pino 7 [IO3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 314.96 mm): Symbol U6 Pino 6 [CLK, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 317.50 mm): Symbol U6 Pino 5 [IO0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 344.17 mm): Symbol Y2 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 346.71 mm): Symbol Y2 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(187.96 mm, 383.54 mm): Symbol R101 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 331.47 mm): Symbol RN1 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 334.01 mm): Symbol RN1 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 336.55 mm): Symbol RN1 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 339.09 mm): Symbol RN1 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 351.79 mm): Symbol RN3 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 354.33 mm): Symbol RN3 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 356.87 mm): Symbol RN3 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 359.41 mm): Symbol RN3 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 372.11 mm): Symbol RN5 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 374.65 mm): Symbol RN5 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 377.19 mm): Symbol RN5 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 379.73 mm): Symbol RN5 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 392.43 mm): Symbol RN7 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 394.97 mm): Symbol RN7 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 397.51 mm): Symbol RN7 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 400.05 mm): Symbol RN7 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 49.53 mm): Symbol U4 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 52.07 mm): Symbol U4 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 54.61 mm): Symbol U4 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 57.15 mm): Symbol U4 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 59.69 mm): Symbol U4 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 62.23 mm): Symbol U4 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 64.77 mm): Symbol U4 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 67.31 mm): Symbol U4 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 69.85 mm): Symbol U4 Pino 9 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 72.39 mm): Symbol U4 Pino 10 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 74.93 mm): Symbol U4 Pino 11 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 77.47 mm): Symbol U4 Pino 12 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 80.01 mm): Symbol U4 Pino 13 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 82.55 mm): Symbol U4 Pino 14 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 85.09 mm): Symbol U4 Pino 15 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 87.63 mm): Symbol U4 Pino 16 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 90.17 mm): Symbol U4 Pino 17 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 92.71 mm): Symbol U4 Pino 18 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 95.25 mm): Symbol U4 Pino 19 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 97.79 mm): Symbol U4 Pino 20 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 100.33 mm): Symbol U4 Pino 21 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 102.87 mm): Symbol U4 Pino 22 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 105.41 mm): Symbol U4 Pino 23 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 107.95 mm): Symbol U4 Pino 24 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 134.62 mm): Symbol U5 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 137.16 mm): Symbol U5 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 139.70 mm): Symbol U5 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 142.24 mm): Symbol U5 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 144.78 mm): Symbol U5 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 147.32 mm): Symbol U5 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 149.86 mm): Symbol U5 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 152.40 mm): Symbol U5 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 154.94 mm): Symbol U5 Pino 9 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 157.48 mm): Symbol U5 Pino 10 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 160.02 mm): Symbol U5 Pino 11 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 162.56 mm): Symbol U5 Pino 12 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 165.10 mm): Symbol U5 Pino 13 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 167.64 mm): Symbol U5 Pino 14 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 170.18 mm): Symbol U5 Pino 15 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 172.72 mm): Symbol U5 Pino 16 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 175.26 mm): Symbol U5 Pino 17 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 177.80 mm): Symbol U5 Pino 18 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 180.34 mm): Symbol U5 Pino 19 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 182.88 mm): Symbol U5 Pino 20 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 185.42 mm): Symbol U5 Pino 21 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 187.96 mm): Symbol U5 Pino 22 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 190.50 mm): Symbol U5 Pino 23 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 193.04 mm): Symbol U5 Pino 24 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 219.71 mm): Symbol J4 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 222.25 mm): Symbol J4 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 224.79 mm): Symbol J4 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 227.33 mm): Symbol J4 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 229.87 mm): Symbol J4 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 232.41 mm): Symbol J4 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 234.95 mm): Symbol J4 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 237.49 mm): Symbol J4 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 240.03 mm): Symbol J4 Pino 9 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 242.57 mm): Symbol J4 Pino 10 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 245.11 mm): Symbol J4 Pino 11 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 247.65 mm): Symbol J4 Pino 12 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 250.19 mm): Symbol J4 Pino 13 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 252.73 mm): Symbol J4 Pino 14 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 255.27 mm): Symbol J4 Pino 15 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 257.81 mm): Symbol J4 Pino 16 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 260.35 mm): Symbol J4 Pino 17 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 262.89 mm): Symbol J4 Pino 18 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 265.43 mm): Symbol J4 Pino 19 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 267.97 mm): Symbol J4 Pino 20 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 270.51 mm): Symbol J4 Pino 21 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 302.26 mm): Symbol J104 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 304.80 mm): Symbol J104 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 307.34 mm): Symbol J104 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(222.25 mm, 309.88 mm): Symbol J104 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 331.47 mm): Symbol RN1 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 334.01 mm): Symbol RN1 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 336.55 mm): Symbol RN1 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 339.09 mm): Symbol RN1 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 351.79 mm): Symbol RN3 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 354.33 mm): Symbol RN3 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 356.87 mm): Symbol RN3 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 359.41 mm): Symbol RN3 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 372.11 mm): Symbol RN5 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 374.65 mm): Symbol RN5 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 377.19 mm): Symbol RN5 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 379.73 mm): Symbol RN5 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 392.43 mm): Symbol RN7 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 394.97 mm): Symbol RN7 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 397.51 mm): Symbol RN7 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(245.11 mm, 400.05 mm): Symbol RN7 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 331.47 mm): Symbol RN2 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 334.01 mm): Symbol RN2 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 336.55 mm): Symbol RN2 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 339.09 mm): Symbol RN2 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 351.79 mm): Symbol RN4 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 354.33 mm): Symbol RN4 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 356.87 mm): Symbol RN4 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 359.41 mm): Symbol RN4 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 372.11 mm): Symbol RN6 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 374.65 mm): Symbol RN6 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 377.19 mm): Symbol RN6 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 379.73 mm): Symbol RN6 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 392.43 mm): Symbol RN8 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 394.97 mm): Symbol RN8 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 397.51 mm): Symbol RN8 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(266.70 mm, 400.05 mm): Symbol RN8 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 49.53 mm): Symbol U4 Pino 48 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 52.07 mm): Symbol U4 Pino 47 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 54.61 mm): Symbol U4 Pino 46 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 57.15 mm): Symbol U4 Pino 45 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 59.69 mm): Symbol U4 Pino 44 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 62.23 mm): Symbol U4 Pino 43 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 64.77 mm): Symbol U4 Pino 42 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 67.31 mm): Symbol U4 Pino 41 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 69.85 mm): Symbol U4 Pino 40 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 72.39 mm): Symbol U4 Pino 39 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 74.93 mm): Symbol U4 Pino 38 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 77.47 mm): Symbol U4 Pino 37 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 80.01 mm): Symbol U4 Pino 36 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 82.55 mm): Symbol U4 Pino 35 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 85.09 mm): Symbol U4 Pino 34 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 87.63 mm): Symbol U4 Pino 33 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 90.17 mm): Symbol U4 Pino 32 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 92.71 mm): Symbol U4 Pino 31 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 95.25 mm): Symbol U4 Pino 30 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 97.79 mm): Symbol U4 Pino 29 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 100.33 mm): Symbol U4 Pino 28 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 102.87 mm): Symbol U4 Pino 27 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 105.41 mm): Symbol U4 Pino 26 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 107.95 mm): Symbol U4 Pino 25 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 134.62 mm): Symbol U5 Pino 48 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 137.16 mm): Symbol U5 Pino 47 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 139.70 mm): Symbol U5 Pino 46 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 142.24 mm): Symbol U5 Pino 45 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 144.78 mm): Symbol U5 Pino 44 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 147.32 mm): Symbol U5 Pino 43 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 149.86 mm): Symbol U5 Pino 42 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 152.40 mm): Symbol U5 Pino 41 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 154.94 mm): Symbol U5 Pino 40 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 157.48 mm): Symbol U5 Pino 39 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 160.02 mm): Symbol U5 Pino 38 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 162.56 mm): Symbol U5 Pino 37 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 165.10 mm): Symbol U5 Pino 36 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 167.64 mm): Symbol U5 Pino 35 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 170.18 mm): Symbol U5 Pino 34 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 172.72 mm): Symbol U5 Pino 33 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 175.26 mm): Symbol U5 Pino 32 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 177.80 mm): Symbol U5 Pino 31 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 180.34 mm): Symbol U5 Pino 30 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 182.88 mm): Symbol U5 Pino 29 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 185.42 mm): Symbol U5 Pino 28 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 187.96 mm): Symbol U5 Pino 27 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 190.50 mm): Symbol U5 Pino 26 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 193.04 mm): Symbol U5 Pino 25 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 219.71 mm): Symbol J4 Pino MP2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 222.25 mm): Symbol J4 Pino MP1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 224.79 mm): Symbol J4 Pino 40 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 227.33 mm): Symbol J4 Pino 39 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 229.87 mm): Symbol J4 Pino 38 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 232.41 mm): Symbol J4 Pino 37 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 234.95 mm): Symbol J4 Pino 36 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 237.49 mm): Symbol J4 Pino 35 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 240.03 mm): Symbol J4 Pino 34 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 242.57 mm): Symbol J4 Pino 33 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 245.11 mm): Symbol J4 Pino 32 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 247.65 mm): Symbol J4 Pino 31 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 250.19 mm): Symbol J4 Pino 30 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 252.73 mm): Symbol J4 Pino 29 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 255.27 mm): Symbol J4 Pino 28 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 257.81 mm): Symbol J4 Pino 27 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 260.35 mm): Symbol J4 Pino 26 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 262.89 mm): Symbol J4 Pino 25 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 265.43 mm): Symbol J4 Pino 24 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 267.97 mm): Symbol J4 Pino 23 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 270.51 mm): Symbol J4 Pino 22 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 302.26 mm): Symbol J104 Pino MP2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 304.80 mm): Symbol J104 Pino MP1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 307.34 mm): Symbol J104 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(278.13 mm, 309.88 mm): Symbol J104 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 331.47 mm): Symbol RN2 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 334.01 mm): Symbol RN2 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 336.55 mm): Symbol RN2 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 339.09 mm): Symbol RN2 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 351.79 mm): Symbol RN4 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 354.33 mm): Symbol RN4 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 356.87 mm): Symbol RN4 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 359.41 mm): Symbol RN4 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 372.11 mm): Symbol RN6 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 374.65 mm): Symbol RN6 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 377.19 mm): Symbol RN6 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 379.73 mm): Symbol RN6 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 392.43 mm): Symbol RN8 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 394.97 mm): Symbol RN8 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 397.51 mm): Symbol RN8 Pino 7 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(307.34 mm, 400.05 mm): Symbol RN8 Pino 8 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 49.53 mm): Symbol U101 Pino 1 [QB, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 52.07 mm): Symbol U101 Pino 2 [QC, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 54.61 mm): Symbol U101 Pino 3 [QD, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 57.15 mm): Symbol U101 Pino 4 [QE, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 59.69 mm): Symbol U101 Pino 5 [QF, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 62.23 mm): Symbol U101 Pino 6 [QG, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 64.77 mm): Symbol U101 Pino 7 [QH, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 67.31 mm): Symbol U101 Pino 8 [GND, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 92.71 mm): Symbol U102 Pino 1 [QB, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 95.25 mm): Symbol U102 Pino 2 [QC, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 97.79 mm): Symbol U102 Pino 3 [QD, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 100.33 mm): Symbol U102 Pino 4 [QE, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 102.87 mm): Symbol U102 Pino 5 [QF, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 105.41 mm): Symbol U102 Pino 6 [QG, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 107.95 mm): Symbol U102 Pino 7 [QH, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 110.49 mm): Symbol U102 Pino 8 [GND, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 135.89 mm): Symbol U205 Pino 1 [Y4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 138.43 mm): Symbol U205 Pino 2 [Y6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 140.97 mm): Symbol U205 Pino 3 [Z, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 143.51 mm): Symbol U205 Pino 4 [Y7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 146.05 mm): Symbol U205 Pino 5 [Y5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 148.59 mm): Symbol U205 Pino 6 [EN, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 151.13 mm): Symbol U205 Pino 7 [VEE, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 153.67 mm): Symbol U205 Pino 8 [GND, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 179.07 mm): Symbol U206 Pino 1 [Y4, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 181.61 mm): Symbol U206 Pino 2 [Y6, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 184.15 mm): Symbol U206 Pino 3 [Z, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 186.69 mm): Symbol U206 Pino 4 [Y7, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 189.23 mm): Symbol U206 Pino 5 [Y5, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 191.77 mm): Symbol U206 Pino 6 [EN, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 194.31 mm): Symbol U206 Pino 7 [VEE, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 196.85 mm): Symbol U206 Pino 8 [GND, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 222.25 mm): Symbol U211 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 224.79 mm): Symbol U211 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 227.33 mm): Symbol U211 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 265.43 mm): Symbol U212 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 267.97 mm): Symbol U212 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 270.51 mm): Symbol U212 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 308.61 mm): Symbol U213 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 311.15 mm): Symbol U213 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(336.55 mm, 313.69 mm): Symbol U213 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 49.53 mm): Symbol U101 Pino 16 [VCC, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 52.07 mm): Symbol U101 Pino 15 [QA, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 54.61 mm): Symbol U101 Pino 14 [SER, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 57.15 mm): Symbol U101 Pino 13 [OE, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 59.69 mm): Symbol U101 Pino 12 [RCLK, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 62.23 mm): Symbol U101 Pino 11 [SRCLK, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 64.77 mm): Symbol U101 Pino 10 [SRCLR, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 67.31 mm): Symbol U101 Pino 9 [QH_out, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 92.71 mm): Symbol U102 Pino 16 [VCC, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 95.25 mm): Symbol U102 Pino 15 [QA, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 97.79 mm): Symbol U102 Pino 14 [SER, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 100.33 mm): Symbol U102 Pino 13 [OE, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 102.87 mm): Symbol U102 Pino 12 [RCLK, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 105.41 mm): Symbol U102 Pino 11 [SRCLK, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 107.95 mm): Symbol U102 Pino 10 [SRCLR, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 110.49 mm): Symbol U102 Pino 9 [QH_out, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 135.89 mm): Symbol U205 Pino 16 [VCC, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 138.43 mm): Symbol U205 Pino 15 [Y2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 140.97 mm): Symbol U205 Pino 14 [Y1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 143.51 mm): Symbol U205 Pino 13 [Y0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 146.05 mm): Symbol U205 Pino 12 [Y3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 148.59 mm): Symbol U205 Pino 11 [A, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 151.13 mm): Symbol U205 Pino 10 [B, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 153.67 mm): Symbol U205 Pino 9 [C, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 179.07 mm): Symbol U206 Pino 16 [VCC, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 181.61 mm): Symbol U206 Pino 15 [Y2, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 184.15 mm): Symbol U206 Pino 14 [Y1, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 186.69 mm): Symbol U206 Pino 13 [Y0, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 189.23 mm): Symbol U206 Pino 12 [Y3, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 191.77 mm): Symbol U206 Pino 11 [A, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 194.31 mm): Symbol U206 Pino 10 [B, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 196.85 mm): Symbol U206 Pino 9 [C, Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 222.25 mm): Symbol U211 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 224.79 mm): Symbol U211 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 227.33 mm): Symbol U211 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 265.43 mm): Symbol U212 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 267.97 mm): Symbol U212 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 270.51 mm): Symbol U212 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 308.61 mm): Symbol U213 Pino 6 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 311.15 mm): Symbol U213 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(392.43 mm, 313.69 mm): Symbol U213 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 154.94 mm): Symbol J107 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 157.48 mm): Symbol J107 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 160.02 mm): Symbol J107 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 190.50 mm): Symbol J108 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 193.04 mm): Symbol J108 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 195.58 mm): Symbol J108 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 224.79 mm): Symbol J109 Pino 1 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 227.33 mm): Symbol J109 Pino 2 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(467.36 mm, 229.87 mm): Symbol J109 Pino 3 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(523.24 mm, 154.94 mm): Symbol J107 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(523.24 mm, 157.48 mm): Symbol J107 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(523.24 mm, 190.50 mm): Symbol J108 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(523.24 mm, 193.04 mm): Symbol J108 Pino 4 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(523.24 mm, 224.79 mm): Symbol J109 Pino 5 [Passivo, Linha]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(523.24 mm, 227.33 mm): Symbol J109 Pino 4 [Passivo, Linha]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 49.53 mm): Rótulo global 'JTAG_GND'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 52.07 mm): Rótulo global 'JTAG_TMS'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 54.61 mm): Rótulo global 'JTAG_TCK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 85.09 mm): Rótulo global 'SWD_3V3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 87.63 mm): Rótulo global 'SWD_DIO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 119.38 mm): Rótulo global 'UART_GND'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 121.92 mm): Rótulo global 'UART_RX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 260.35 mm): Rótulo global 'TP_+5V'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 294.64 mm): Rótulo global 'TP_-5V'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(459.74 mm, 330.20 mm): Rótulo global 'TP_REF'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(530.86 mm, 49.53 mm): Rótulo global 'JTAG_3V3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(530.86 mm, 52.07 mm): Rótulo global 'JTAG_TDI'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(530.86 mm, 54.61 mm): Rótulo global 'JTAG_TDO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(530.86 mm, 85.09 mm): Rótulo global 'SWD_CLK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(530.86 mm, 87.63 mm): Rótulo global 'SWD_GND'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(530.86 mm, 119.38 mm): Rótulo global 'UART_TX'
+
+ ** ERC messages: 751  Errors 735  Warnings 16
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

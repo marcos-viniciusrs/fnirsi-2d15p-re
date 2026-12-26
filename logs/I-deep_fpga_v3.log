@@ -1,0 +1,276 @@
+ffs.csv cols: ['q', 'x', 'y', 'num', 'slice', 'sel', 'd', 'ce', 'sr', 'reset', 'sync', 'latch', 'shift', 'disgsr', 'clock', 'edge', 'routed', 'fanout'] (12006 rows)
+
+=== ALL 93 USER IOBs GROUPED BY FUNCTION ===
+
+[ADC_CH1A] (8 IOBs)
+  x10y0  .F0  IN  Bank0:IO_BE7P(B12)       peer=x18y47.B5
+  x10y0  .F3  IN  Bank0:IO_BE7N(C10)       peer=x17y48.B5
+  x12y0  .F0  IN  Bank0:IO_BE8P(C11)       peer=x17y48.D5
+  x12y0  .F3  IN  Bank0:IO_BE8N(A11)       peer=x18y47.A5
+  x15y0  .F3  IN  Bank0:IO_BE10N(C9)       peer=x18y47.D5
+  x17y0  .F0  IN  Bank0:IO_BE11P(A10)      peer=x18y47.C5
+  x26y0  .F0  IN  Bank0:IO_BE17P(A13)      peer=x17y48.C5
+  x26y0  .F3  IN  Bank0:IO_BE17N(A12)      peer=x17y48.A5
+
+[ADC_CH1B] (8 IOBs)
+  x28y0  .F0  IN  Bank0:IO_BE18P(A8)       peer=x29y45.D5
+  x28y0  .F3  IN  Bank0:IO_BE18N(A7)       peer=x29y45.C5
+  x29y0  .F0  IN  Bank0:IO_BE19P(C6)       peer=x29y45.B5
+  x30y0  .F0  IN  Bank0:IO_BE20P(A5)       peer=x30y46.C5
+  x30y0  .F3  IN  Bank0:IO_BE20N(A6)       peer=x29y45.A5
+  x31y0  .F0  IN  Bank0:IO_BE21P(C5)       peer=x30y46.D5
+  x34y0  .F0  IN  Bank0:IO_BE24P(A3)       peer=x30y46.A5
+  x37y0  .F0  IN  Bank0:IO_BE26P(C4)       peer=x30y46.B5
+
+[ADC_CH2A] (8 IOBs)
+  x40y17 .F0  IN  Bank3:IO_R6/7            peer=x37y53.B5
+  x40y17 .F3  IN  Bank3:IO_R6/7            peer=x37y53.A5
+  x40y20 .F0  IN  Bank3:IO_R8/9            peer=x37y53.D5
+  x40y20 .F3  IN  Bank3:IO_R8/9            peer=x37y53.C5
+  x40y26 .F0  IN  Bank3:IO_R11P(H1)        peer=x37y54.B5
+  x40y26 .F3  IN  Bank3:IO_R11N(H5)        peer=x37y54.A5
+  x40y29 .F0  IN  Bank3:IO_R12P(K1)        peer=x37y54.D5
+  x40y34 .F3  IN  Bank3:IO_R14/15          peer=x37y54.C5
+
+[ADC_CH2B] (8 IOBs)
+  x40y32 .F0  IN  Bank3:IO_R12/13          peer=x36y58.D5
+  x40y34 .F0  IN  Bank3:IO_R14/15          peer=x36y58.B5
+  x40y44 .F0  IN  Bank3:IO_R17P(K5)        peer=x37y59.B5
+  x40y44 .F3  IN  Bank3:IO_R17N(J6)        peer=x37y59.D5
+  x40y47 .F0  IN  Bank3:IO_R18P(P1)        peer=x36y58.C5
+  x40y52 .F3  IN  Bank3:IO_R19/20          peer=x37y59.A5
+  x40y56 .F0  IN  Bank3:IO_R21P(K6)        peer=x36y58.A5
+  x40y56 .F3  IN  Bank3:IO_R21N(M3)        peer=x37y59.C5
+
+[DDS_DAC_OUT] (8 IOBs)
+  x2y0   .A0  OUT Bank0:IO_BE1P(E16)       peer=L_7_16_18
+  x2y0   .A1  OUT Bank0:IO_BE1N(F16)       peer=L_7_16_18
+  x21y0  .A0  OUT Bank0:IO_BE13P(C16)      peer=M_0_17_24
+  x21y0  .A1  OUT Bank0:IO_BE13N(C15)      peer=M_0_17_24
+  x22y0  .A0  OUT Bank0:IO_BE14P(B14)      peer=M_0_17_24
+  x22y0  .A1  OUT Bank0:IO_BE14N(A14)      peer=M_0_17_24
+  x23y0  .A0  OUT Bank0:IO_BE15P(B16)      peer=M_0_17_24
+  x23y0  .A1  OUT Bank0:IO_BE15N(B15)      peer=M_0_17_24
+
+[DOMAIN_M3_17_21_IN] (17 IOBs)
+  x0y5   .Q0  IN  Bank1:IO_L17/18          peer=x1y3.MI7
+  x0y5   .Q1  IN  Bank1:IO_L17/18          peer=x1y3.MI5
+  x0y8   .Q0  IN  Bank1:IO_L16P(D14)       peer=x1y5.MI3
+  x0y8   .Q1  IN  Bank1:IO_L16N(D16)       peer=x1y5.MI5
+  x0y10  .Q1  IN  Bank1:IO_L15N(K16)       peer=x1y7.MI6
+  x0y11  .Q0  IN  Bank1:IO_L15P(J16)       peer=x1y7.MI7
+  x0y11  .Q1  IN  Bank1:IO_L15N(K16)       peer=x1y6.MI3
+  x0y14  .Q0  IN  Bank1:IO_L14P(L16)       peer=x1y11.MI4
+  x0y14  .Q1  IN  Bank1:IO_L14N(M16)       peer=x27y15.MI1
+  x0y26  .Q1  IN  Bank1:IO_L10N(N16)       peer=x1y21.MI6
+  x2y71  .Q1  IN  Bank2:IO_TE19N(R16)      peer=x6y12.D4 x27y15.MI6
+  x5y0   .Q0  IN  Bank0:IO_BE2P(F12)       peer=x7y1.MI1
+  x5y0   .Q1  IN  Bank0:IO_BE2N(E12)       peer=x6y1.MI1
+  x7y0   .Q0  IN  Bank0:IO_BE4P(D11)       peer=x7y1.MI7
+  x7y0   .Q1  IN  Bank0:IO_BE4N(D12)       peer=x6y1.MI7
+  x9y0   .Q0  IN  Bank0:IO_BE5P(E11)       peer=x7y1.MI5
+  x9y0   .Q1  IN  Bank0:IO_BE5N(E10)       peer=x12y1.MI1
+
+[DOMAIN_M3_17_21_OUT] (26 IOBs)
+  x28y71 .A1  OUT Bank2:x28y71             peer=L_15_16_28
+  x29y71 .A0  OUT Bank2:x29y71             peer=M_3_17_21
+  x29y71 .A1  OUT Bank2:x29y71             peer=M_3_17_21
+  x31y71 .A1  OUT Bank2:IO_TE3N(P5)        peer=M_3_17_21
+  x40y2  .A1  OUT Bank3:IO_R1N(D3)         peer=L_15_16_28
+  x40y5  .A0  OUT Bank3:IO_R2P(E3)         peer=M_3_17_21
+  x40y10 .A1  OUT Bank3:IO_R4N(A2)         peer=M_3_17_21
+  x40y13 .A0  OUT Bank3:IO_R5P(C3)         peer=L_15_16_28
+  x40y13 .A1  OUT Bank3:IO_R5N(C2)         peer=L_15_16_28
+  x40y16 .A0  OUT Bank3:IO_R6/7            peer=M_3_17_21
+  x40y16 .A1  OUT Bank3:IO_R6/7            peer=L_15_16_28
+  x40y23 .A0  OUT Bank3:IO_R10P(G1)        peer=L_15_16_28
+  x40y23 .A1  OUT Bank3:IO_R10N(G3)        peer=L_15_16_28
+  x40y29 .A1  OUT Bank3:IO_R12N(J1)        peer=M_3_17_21
+  x40y35 .A0  OUT Bank3:IO_R14/15          peer=M_3_17_21
+  x40y50 .A0  OUT Bank3:y50                peer=L_15_16_28
+  x40y53 .A0  OUT Bank3:IO_R19/20          peer=M_3_17_21
+  x40y53 .A1  OUT Bank3:IO_R19/20          peer=M_3_17_21
+  x40y58 .A0  OUT Bank3:IO_R22/L4          peer=M_3_17_21
+  x40y58 .A1  OUT Bank3:IO_R22/L4          peer=M_3_17_21
+  x40y59 .A1  OUT Bank3:IO_R22/L4          peer=L_15_16_28
+  x40y62 .A1  OUT Bank3:IO_R23N(N4)        peer=M_3_17_21
+  x40y65 .A0  OUT Bank3:IO_R24P(N1)        peer=L_15_16_28
+  x40y65 .A1  OUT Bank3:IO_R24N(M1)        peer=M_3_17_21
+  x40y67 .A0  OUT Bank3:y68                peer=M_3_17_21
+  x40y67 .A1  OUT Bank3:y68                peer=M_3_17_21
+
+[MCU_SPI_CS_N] (1 IOBs)
+  x31y0  .Q1  IN  Bank0:IO_BE21N(B6)       peer=x4y42.D6 x1y30.SR0 x1y31.SR0 x2y15.SR0
+
+[MCU_SPI_MISO] (1 IOBs)
+  x36y0  .A0  OUT Bank0:IO_BE25P(D5)       peer=
+
+[MCU_SPI_MOSI] (1 IOBs)
+  x29y0  .Q1  IN  Bank0:IO_BE19N(C7)       peer=x22y6.MI4
+
+[USER_IN_OTHER] (2 IOBs)
+  x0y59  .Q0  IN  Bank1:IO_L1P(P16)        peer=x40y41.A1
+  x0y68  .F0  IN  Bank1:y68                peer=x2y29.C7 x3y29.D4 x3y29.D5 x3y27.MI0
+
+[USER_OUT_OTHER] (5 IOBs)
+  x0y69  .B4  OUT Bank1:y68                peer=
+  x14y71 .A1  OUT Bank2:IO_TE15N(T15)      peer=
+  x40y0  .A1  OUT Bank0:x40y0              peer=
+  x40y2  .A0  OUT Bank3:IO_R1P(B3)         peer=M_3_4_21
+  x40y41 .A1  OUT Bank3:IO_R16N(K2)        peer=
+
+=== CARRY CHAIN COUNTER CONSTANTS (CLK1_DISPLAY_IO, CLK6_AUX_IO, CLK9_SLOW_AUX, CLK4_MEAS_CNT) ===
+  M005 [CLK6_AUX_IO    ] x=1 y=24..26 len=10 Qs=8 init=666A
+    SR=[('x2y29.F5', 8)] CE=[('x2y29.F7', 8)] top_cones=[('x1y24.F1', 1)]
+  M011 [CLK6_AUX_IO    ] x=1 y=46..48 len=10 Qs=8 init=666A
+    SR=[('0', 8)] CE=[('x4y46.F2', 8)] top_cones=[('x2y47.F4', 4), ('x2y48.F4', 4), ('x1y46.F1', 1)]
+  L017 [CLK6_AUX_IO    ] x=2 y=23..26 len=14 Qs=8 init=A55A/C33C
+    SR=[('0', 8)] CE=[('x5y30.F6', 4), ('x2y29.F5', 2), ('1', 2)] top_cones=[]
+  L019 [CLK6_AUX_IO    ] x=2 y=60..61 len=8 Qs=4 init=A55A/C33C
+    SR=[('0', 4)] CE=[('1', 4)] top_cones=[]
+  M023 [CLK1_DISPLAY_IO] x=2 y=22..24 len=10 Qs=2 init=999A
+    SR=[('0', 2)] CE=[('1', 2)] top_cones=[]
+  M024 [CLK6_AUX_IO    ] x=2 y=27..29 len=10 Qs=9 init=666A
+    SR=[('x4y42.F7', 9)] CE=[('1', 9)] top_cones=[('x2y29.F5', 8), ('x2y29.F4', 5), ('x2y29.F6', 2)]
+    >>> COMPARATOR: x2y29.F5 == 1 when 8-bit value == 66 (0x42) [bits 0..8]
+  M036 [CLK1_DISPLAY_IO] x=3 y=23..25 len=10 Qs=2 init=999A
+    SR=[('0', 2)] CE=[('1', 2)] top_cones=[]
+  M049 [CLK1_DISPLAY_IO] x=4 y=21..23 len=10 Qs=2 init=999A
+    SR=[('0', 2)] CE=[('1', 2)] top_cones=[]
+  L062 [CLK5_DDS       ] x=5 y=11..14 len=16 Qs=12 init=A55A/C33C
+    SR=[('0', 12)] CE=[('1', 8), ('x5y31.F0', 2), ('x6y30.F6', 2)] top_cones=[('x5y13.F0', 1), ('x5y13.F1', 1)]
+  L084 [CLK1_DISPLAY_IO] x=7 y=6..7 len=8 Qs=1 init=A55A/C33C
+    SR=[('0', 1)] CE=[('1', 1)] top_cones=[]
+  M089 [CLK1_DISPLAY_IO] x=7 y=15..17 len=12 Qs=2 init=666A
+    SR=[('0', 2)] CE=[('1', 2)] top_cones=[]
+  M099 [CLK1_DISPLAY_IO] x=9 y=1..3 len=10 Qs=2 init=666A
+    SR=[('0', 2)] CE=[('1', 2)] top_cones=[]
+  M117 [CLK1_DISPLAY_IO] x=11 y=1..3 len=10 Qs=6 init=999A
+    SR=[('0', 6)] CE=[('1', 6)] top_cones=[]
+  L122 [CLK1_DISPLAY_IO] x=12 y=2..3 len=8 Qs=3 init=A55A/C33C
+    SR=[('0', 3)] CE=[('1', 3)] top_cones=[]
+  M128 [CLK1_DISPLAY_IO] x=12 y=35..37 len=10 Qs=8 init=666A
+    SR=[('x20y29.Q2', 8)] CE=[('x13y34.Q3', 8)] top_cones=[('x12y35.F1', 1)]
+  M136 [CLK1_DISPLAY_IO] x=13 y=32..34 len=10 Qs=8 init=666A
+    SR=[('x20y29.Q2', 8)] CE=[('x12y33.Q3', 8)] top_cones=[('x13y32.F1', 1)]
+  L142 [CLK1_DISPLAY_IO] x=14 y=27..30 len=14 Qs=3 init=A55A/C33C
+    SR=[('0', 3)] CE=[('x10y29.F4', 2), ('1', 1)] top_cones=[]
+  M147 [CLK1_DISPLAY_IO] x=14 y=38..40 len=10 Qs=5 init=999A
+    SR=[('0', 5)] CE=[('1', 5)] top_cones=[('x14y40.F2', 4)]
+  M155 [CLK1_DISPLAY_IO] x=15 y=39..41 len=10 Qs=6 init=666A
+    SR=[('0', 6)] CE=[('1', 6)] top_cones=[]
+  L160 [CLK4_MEAS_CNT  ] x=17 y=35..39 len=18 Qs=7 init=A55A/C33C
+    SR=[('0', 5), ('x20y36.Q3', 2)] CE=[('1', 5), ('x21y38.Q2', 2)] top_cones=[('x18y38.F2', 4), ('x18y38.F3', 4)]
+  M165 [CLK1_DISPLAY_IO] x=17 y=37..39 len=10 Qs=5 init=999A
+    SR=[('0', 5)] CE=[('1', 5)] top_cones=[('x18y38.F2', 4), ('x18y38.F3', 4)]
+  M172 [CLK1_DISPLAY_IO] x=18 y=32..34 len=10 Qs=6 init=666A
+    SR=[('0', 6)] CE=[('1', 6)] top_cones=[('x19y23.F4', 1), ('x19y23.F5', 1), ('x19y23.F6', 1)]
+  L177 [CLK4_MEAS_CNT  ] x=19 y=33..37 len=18 Qs=13 init=A55A/C33C
+    SR=[('0', 8), ('x15y39.Q6', 2), ('x20y36.Q2', 2)] CE=[('1', 6), ('x21y36.F5', 4), ('x22y44.F5', 2)] top_cones=[]
+  M183 [CLK1_DISPLAY_IO] x=19 y=40..42 len=10 Qs=6 init=666A
+    SR=[('0', 6)] CE=[('1', 6)] top_cones=[]
+  L187 [CLK1_DISPLAY_IO] x=20 y=21..23 len=10 Qs=6 init=A55A/C33C
+    SR=[('0', 4), ('x22y17.Q4', 2)] CE=[('1', 4), ('x17y18.Q0', 2)] top_cones=[('x15y23.F1', 1)]
+  M204 [CLK1_DISPLAY_IO] x=21 y=32..34 len=10 Qs=6 init=666A
+    SR=[('0', 6)] CE=[('1', 6)] top_cones=[('x15y28.F7', 1), ('x19y24.F5', 1), ('x22y21.F5', 1)]
+  L208 [CLK4_MEAS_CNT  ] x=22 y=22..25 len=14 Qs=10 init=A55A/C33C
+    SR=[('x19y26.Q6', 6), ('0', 4)] CE=[('x22y30.F7', 6), ('x21y29.Q6', 2), ('1', 2)] top_cones=[]
+  L209 [CLK4_MEAS_CNT  ] x=22 y=27..30 len=14 Qs=12 init=A55A/C33C
+    SR=[('0', 6), ('x19y26.Q6', 6)] CE=[('x21y29.Q6', 6), ('x23y32.F3', 6)] top_cones=[]
+  L211 [CLK4_MEAS_CNT  ] x=22 y=37..41 len=18 Qs=12 init=A55A/C33C
+    SR=[('x23y38.Q0', 4), ('x25y41.Q6', 4), ('x31y0.Q1', 2)] CE=[('x27y40.F4', 8), ('x18y40.F2', 2), ('x22y44.F5', 2)] top_cones=[]
+  L225 [CLK4_MEAS_CNT  ] x=25 y=37..41 len=18 Qs=15 init=A55A/C33C
+    SR=[('x25y41.Q7', 10), ('x23y38.Q0', 3), ('0', 2)] CE=[('x21y38.Q3', 13), ('x22y44.F5', 2)] top_cones=[]
+  L233 [CLK1_DISPLAY_IO] x=26 y=46..47 len=8 Qs=2 init=A55A/C33C
+    SR=[('x34y50.Q1', 2)] CE=[('1', 2)] top_cones=[]
+  L245 [CLK4_MEAS_CNT  ] x=28 y=40..43 len=16 Qs=12 init=A55A/C33C
+    SR=[('x27y41.F7', 6), ('0', 6)] CE=[('1', 12)] top_cones=[('x26y42.F7', 2)]
+  L321 [CLK9_SLOW_AUX  ] x=38 y=66..69 len=14 Qs=12 init=A55A/C33C
+    SR=[('x23y65.Q6', 6), ('0', 4), ('x39y65.F0', 2)] CE=[('1', 8), ('x38y68.F2', 4)] top_cones=[('x38y68.F2', 1)]
+
+=== TRACE AUXILIARY IOBs (B3 / x0y68 / x0y69 / x14y71 / x40y0 / x0y59) ===
+  IOB x40y2.A0 (OUT) ball=Bank3:IO_R1P(B3) peer=M_3_4_21
+  IOB x40y2.A1 (OUT) ball=Bank3:IO_R1N(D3) peer=L_15_16_28
+  IOB x0y68.F0 (IN) ball=Bank1:y68 peer=x2y29.C7 x3y29.D4 x3y29.D5 x3y27.MI0
+    consumers of x0y68.F0: [('x2y29.F2', 'MI'), ('x2y29.F7', 'C'), ('x3y27.F0', 'MI'), ('x3y29.F4', 'D'), ('x3y29.F5', 'D'), ('x3y32.F0', 'MI'), ('x3y32.F2', 'MI'), ('x4y31.F2', 'MI'), ('x7y31.F2', 'MI')]
+  IOB x0y69.B4 (OUT) ball=Bank1:y68 peer=
+  IOB x14y71.A1 (OUT) ball=Bank2:IO_TE15N(T15) peer=
+  IOB x40y0.A1 (OUT) ball=Bank0:x40y0 peer=
+  IOB x0y59.Q0 (IN) ball=Bank1:IO_L1P(P16) peer=x40y41.A1
+    consumers of x0y59.Q0: []
+  IOB x40y41.A1 (OUT) ball=Bank3:IO_R16N(K2) peer=
+
+=== THE 9 MISSING-MI FFs ===
+  x13y15.Q2: FF={'q': 'x13y15.Q2', 'x': '13', 'y': '15', 'num': '2', 'slice': '1', 'sel': 'MI', 'd': '?', 'ce': '1', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'M_3_17_21', 'edge': 'rise', 'routed': '1', 'fanout': '1'}
+    LE: fp=1 qp=1 initf=0002 A=x13y15.F3 B=x11y26.Q0 C=x11y26.Q1 D=x10y22.Q6 MI=? sel_mi=0
+    consumers (1): [('x7y30.F5', 'D')]
+  x14y7.Q6: FF={'q': 'x14y7.Q6', 'x': '14', 'y': '7', 'num': '6', 'slice': '3', 'sel': 'MI', 'd': '?', 'ce': '1', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'L_8_16_22', 'edge': 'rise', 'routed': '1', 'fanout': '3'}
+    LE: fp=0 qp=1 initf=0000 A=? B=? C=? D=? MI=? sel_mi=0
+    consumers (3): [('x7y4.F1', 'A'), ('x23y11.F5', 'A'), ('x26y5.F2', 'D')]
+  x15y13.Q2: FF={'q': 'x15y13.Q2', 'x': '15', 'y': '13', 'num': '2', 'slice': '1', 'sel': 'MI', 'd': '?', 'ce': '1', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'M_3_17_21', 'edge': 'rise', 'routed': '1', 'fanout': '3'}
+    LE: fp=1 qp=1 initf=F0CC A=? B=x13y15.Q7 C=x15y15.Q3 D=x14y14.Q0 MI=? sel_mi=0
+    consumers (3): [('x5y16.F5', 'E'), ('x7y15.F1', 'B'), ('x7y15.F3', 'B')]
+  x1y13.Q4: FF={'q': 'x1y13.Q4', 'x': '1', 'y': '13', 'num': '4', 'slice': '2', 'sel': 'MI', 'd': '?', 'ce': '1', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'L_8_10_22', 'edge': 'rise', 'routed': '1', 'fanout': '2'}
+    LE: fp=0 qp=1 initf=0000 A=? B=? C=? D=? MI=? sel_mi=0
+    consumers (2): [('x1y15.F4', 'D'), ('x1y15.F5', 'D')]
+  x21y21.Q6: FF={'q': 'x21y21.Q6', 'x': '21', 'y': '21', 'num': '6', 'slice': '3', 'sel': 'MI', 'd': '?', 'ce': 'x27y14.Q6', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'L_8_16_22', 'edge': 'rise', 'routed': '1', 'fanout': '1'}
+    LE: fp=1 qp=1 initf=AC0F A=x22y20.F6 B=x20y22.F0 C=x22y19.Q1 D=x22y19.Q0 MI=? sel_mi=0
+    consumers (1): [('x18y26.F7', 'C')]
+  x23y20.Q4: FF={'q': 'x23y20.Q4', 'x': '23', 'y': '20', 'num': '4', 'slice': '2', 'sel': 'MI', 'd': '?', 'ce': '1', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'L_8_16_22', 'edge': 'rise', 'routed': '1', 'fanout': '22'}
+    LE: fp=0 qp=1 initf=0000 A=x23y23.Q3 B=? C=? D=? MI=? sel_mi=0
+    consumers (21): [('x21y16.F7', 'D'), ('x21y17.F6', 'E'), ('x21y20.F6', 'B'), ('x22y16.F4', 'D'), ('x22y16.F6', 'D'), ('x23y19.F6', 'MI'), ('x23y21.F4', 'C'), ('x25y20.F4', 'B')]
+  x25y21.Q6: FF={'q': 'x25y21.Q6', 'x': '25', 'y': '21', 'num': '6', 'slice': '3', 'sel': 'MI', 'd': '?', 'ce': 'x25y19.Q7', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'L_8_16_22', 'edge': 'rise', 'routed': '1', 'fanout': '1'}
+    LE: fp=1 qp=1 initf=CCA0 A=x21y20.Q5 B=x26y22.Q3 C=x27y20.Q3 D=x21y16.Q6 MI=? sel_mi=0
+    consumers (1): [('x23y25.F6', 'C')]
+  x3y14.Q2: FF={'q': 'x3y14.Q2', 'x': '3', 'y': '14', 'num': '2', 'slice': '1', 'sel': 'MI', 'd': '?', 'ce': '1', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'M_0_6_24_29', 'edge': 'rise', 'routed': '1', 'fanout': '2'}
+    LE: fp=0 qp=1 initf=0000 A=? B=? C=? D=? MI=? sel_mi=0
+    consumers (2): [('x1y15.F4', 'C'), ('x1y15.F5', 'C')]
+  x4y54.Q6: FF={'q': 'x4y54.Q6', 'x': '4', 'y': '54', 'num': '6', 'slice': '3', 'sel': 'MI', 'd': '?', 'ce': '1', 'sr': '0', 'reset': '0', 'sync': '0', 'latch': '0', 'shift': '0', 'disgsr': '0', 'clock': 'L_8_16_22', 'edge': 'rise', 'routed': '1', 'fanout': '4'}
+    LE: fp=0 qp=1 initf=0000 A=? B=? C=? D=? MI=? sel_mi=0
+    consumers (4): [('x4y34.F5', 'C'), ('x4y64.F4', 'D'), ('x5y54.F7', 'D'), ('x7y63.F6', 'D')]
+
+=== CLK1_DISPLAY_IO: 17 INPUTS FANOUT & 26 OUTPUTS FANIN ===
+Display INs: 17, Display OUTs: 26
+  IN  x0y5  .Q0 Bank1:IO_L17/18        -> x1y3.Q7    (fanout= 2): x1y1.F1(MI,init=0000,q=x1y1.Q1), x1y1.Q1(d,init=0000,q=x1y1.Q1)
+  IN  x0y5  .Q1 Bank1:IO_L17/18        -> x1y3.Q5    (fanout= 2): x2y2.F7(MI,init=0000,q=x2y2.Q7), x2y2.Q7(d,init=0000,q=x2y2.Q7)
+  IN  x0y8  .Q0 Bank1:IO_L16P(D14)     -> x1y5.Q3    (fanout= 2): x1y5.F4(MI,init=0000,q=x1y5.Q4), x1y5.Q4(d,init=0000,q=x1y5.Q4)
+  IN  x0y8  .Q1 Bank1:IO_L16N(D16)     -> x1y5.Q5    (fanout= 2): x1y5.F1(MI,init=0000,q=x1y5.Q1), x1y5.Q1(d,init=0000,q=x1y5.Q1)
+  IN  x0y10 .Q1 Bank1:IO_L15N(K16)     -> x1y7.Q6    (fanout= 2): x1y5.F6(MI,init=0000,q=x1y5.Q6), x1y5.Q6(d,init=0000,q=x1y5.Q6)
+  IN  x0y11 .Q0 Bank1:IO_L15P(J16)     -> x1y7.Q7    (fanout= 2): x1y5.F2(MI,init=0000,q=x1y5.Q2), x1y5.Q2(d,init=0000,q=x1y5.Q2)
+  IN  x0y11 .Q1 Bank1:IO_L15N(K16)     -> x1y6.Q3    (fanout= 2): x1y5.F7(MI,init=0000,q=x1y5.Q7), x1y5.Q7(d,init=0000,q=x1y5.Q7)
+  IN  x0y14 .Q0 Bank1:IO_L14P(L16)     -> x1y11.Q4   (fanout= 2): x1y6.F2(MI,init=0000,q=x1y6.Q2), x1y6.Q2(d,init=0000,q=x1y6.Q2)
+  IN  x0y14 .Q1 Bank1:IO_L14N(M16)     -> x27y15.Q1  (fanout= 2): x28y15.F0(MI,init=A808,q=x28y15.Q0), x28y15.Q0(d,init=A808,q=x28y15.Q0)
+  IN  x0y26 .Q1 Bank1:IO_L10N(N16)     -> x1y21.Q6   (fanout= 2): x1y14.F6(MI,init=0000,q=x1y14.Q6), x1y14.Q6(d,init=0000,q=x1y14.Q6)
+  IN  x2y71 .Q1 Bank2:IO_TE19N(R16)    -> x6y12.D4 x27y15.Q6 (fanout= 0): 
+  IN  x5y0  .Q0 Bank0:IO_BE2P(F12)     -> x7y1.Q1    (fanout= 2): x7y1.F3(MI,init=0000,q=x7y1.Q3), x7y1.Q3(d,init=0000,q=x7y1.Q3)
+  IN  x5y0  .Q1 Bank0:IO_BE2N(E12)     -> x6y1.Q1    (fanout= 2): x5y1.F7(MI,init=0000,q=x5y1.Q7), x5y1.Q7(d,init=0000,q=x5y1.Q7)
+  IN  x7y0  .Q0 Bank0:IO_BE4P(D11)     -> x7y1.Q7    (fanout= 2): x10y1.F0(MI,init=0000,q=x10y1.Q0), x10y1.Q0(d,init=0000,q=x10y1.Q0)
+  IN  x7y0  .Q1 Bank0:IO_BE4N(D12)     -> x6y1.Q7    (fanout= 2): x6y1.F5(MI,init=0000,q=x6y1.Q5), x6y1.Q5(d,init=0000,q=x6y1.Q5)
+  IN  x9y0  .Q0 Bank0:IO_BE5P(E11)     -> x7y1.Q5    (fanout= 2): x7y2.F5(MI,init=0000,q=x7y2.Q5), x7y2.Q5(d,init=0000,q=x7y2.Q5)
+  IN  x9y0  .Q1 Bank0:IO_BE5N(E10)     -> x12y1.Q1   (fanout= 2): x12y1.F5(MI,init=0000,q=x12y1.Q5), x12y1.Q5(d,init=0000,q=x12y1.Q5)
+  OUT x28y71.A1 Bank2:x28y71           <- L_15_16_28
+  OUT x29y71.A0 Bank2:x29y71           <- M_3_17_21
+  OUT x29y71.A1 Bank2:x29y71           <- M_3_17_21
+  OUT x31y71.A1 Bank2:IO_TE3N(P5)      <- M_3_17_21
+  OUT x40y2 .A1 Bank3:IO_R1N(D3)       <- L_15_16_28
+  OUT x40y5 .A0 Bank3:IO_R2P(E3)       <- M_3_17_21
+  OUT x40y10.A1 Bank3:IO_R4N(A2)       <- M_3_17_21
+  OUT x40y13.A0 Bank3:IO_R5P(C3)       <- L_15_16_28
+  OUT x40y13.A1 Bank3:IO_R5N(C2)       <- L_15_16_28
+  OUT x40y16.A0 Bank3:IO_R6/7          <- M_3_17_21
+  OUT x40y16.A1 Bank3:IO_R6/7          <- L_15_16_28
+  OUT x40y23.A0 Bank3:IO_R10P(G1)      <- L_15_16_28
+  OUT x40y23.A1 Bank3:IO_R10N(G3)      <- L_15_16_28
+  OUT x40y29.A1 Bank3:IO_R12N(J1)      <- M_3_17_21
+  OUT x40y35.A0 Bank3:IO_R14/15        <- M_3_17_21
+  OUT x40y50.A0 Bank3:y50              <- L_15_16_28
+  OUT x40y53.A0 Bank3:IO_R19/20        <- M_3_17_21
+  OUT x40y53.A1 Bank3:IO_R19/20        <- M_3_17_21
+  OUT x40y58.A0 Bank3:IO_R22/L4        <- M_3_17_21
+  OUT x40y58.A1 Bank3:IO_R22/L4        <- M_3_17_21
+  OUT x40y59.A1 Bank3:IO_R22/L4        <- L_15_16_28
+  OUT x40y62.A1 Bank3:IO_R23N(N4)      <- M_3_17_21
+  OUT x40y65.A0 Bank3:IO_R24P(N1)      <- L_15_16_28
+  OUT x40y65.A1 Bank3:IO_R24N(M1)      <- M_3_17_21
+  OUT x40y67.A0 Bank3:y68              <- M_3_17_21
+  OUT x40y67.A1 Bank3:y68              <- M_3_17_21

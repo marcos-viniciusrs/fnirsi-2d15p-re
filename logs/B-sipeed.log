@@ -1,0 +1,8 @@
+200 258 https://dl.sipeed.com/TANG/Premier/IDE/Anlogic_20240310.lic
+vendor/downloads/Anlogic_20240310.lic.part: ASCII text
+200 4285 https://dl.sipeed.com/TANG/Premier/IDE/TD_5.0.3_28716_NL_Linux.zip
+vendor/downloads/TD_5.0.3_28716_NL_Linux.zip.part: HTML document, Unicode text, UTF-8 text
+200 57 https://dl.sipeed.com/TANG/Premier/IDE/download_link.txt
+vendor/downloads/download_link.txt.part: ASCII text
+200 4285 https://dl.sipeed.com/TANG/Premier/IDE/TD1909_linux.rar
+vendor/downloads/TD1909_linux.rar.part: HTML document, Unicode text, UTF-8 text

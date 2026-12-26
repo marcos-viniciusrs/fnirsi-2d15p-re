@@ -1,0 +1,19 @@
+{
+  "mux": 419,
+  "wire_uses": 228,
+  "supported": 228,
+  "inverted_y": 121,
+  "no_reflection": 228,
+  "nodes": 419,
+  "endpoints": 186,
+  "statuses": {
+    "plb_port": 131,
+    "tie": 50,
+    "pib_port": 5
+  },
+  "roots": 84,
+  "roots_no_terminal": 0,
+  "unused_segment": {},
+  "open_roots": 0,
+  "cycles": 0
+}

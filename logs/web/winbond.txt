@@ -1,0 +1,2505 @@
+                                                                                                              W9864G6KH
+
+
+                                                     1M  4 BANKS  16 BITS SDRAM
+Table of Contents-
+1.   GENERAL DESCRIPTION ......................................................................................................... 3
+2.   FEATURES ................................................................................................................................. 3
+3.   ORDER INFORMATION ............................................................................................................. 3
+4.   PIN CONFIGURATION ............................................................................................................... 4
+5.   PIN DESCRIPTION..................................................................................................................... 5
+6.   BLOCK DIAGRAM ...................................................................................................................... 6
+7.   FUNCTIONAL DESCRIPTION ................................................................................................... 7
+     7.1        Power Up and Initialization ............................................................................................. 7
+     7.2        Programming Mode Register Set command .................................................................. 7
+     7.3        Bank Activate Command ................................................................................................ 7
+     7.4        Read and Write Access Modes ...................................................................................... 7
+     7.5        Burst Read Command .................................................................................................... 8
+     7.6        Burst Command .............................................................................................................. 8
+     7.7        Read Interrupted by a Read ........................................................................................... 8
+     7.8        Read Interrupted by a Write............................................................................................ 8
+     7.9        Write Interrupted by a Write ............................................................................................ 8
+     7.10       Write Interrupted by a Read............................................................................................ 8
+     7.11       Burst Stop Command ..................................................................................................... 9
+     7.12       Addressing Sequence of Sequential Mode .................................................................... 9
+     7.13       Addressing Sequence of Interleave Mode ..................................................................... 9
+     7.14       Auto-precharge Command ........................................................................................... 10
+     7.15       Precharge Command.................................................................................................... 10
+     7.16       Self Refresh Command ................................................................................................ 10
+     7.17       Power Down Mode ....................................................................................................... 11
+     7.18       No Operation Command ............................................................................................... 11
+     7.19       Deselect Command ...................................................................................................... 11
+     7.20       Clock Suspend Mode.................................................................................................... 11
+8.   OPERATION MODE ................................................................................................................. 12
+9.   ELECTRICAL CHARACTERISTICS ......................................................................................... 13
+     9.1        Absolute Maximum Ratings .......................................................................................... 13
+     9.2        Recommended DC Operating Conditions .................................................................... 13
+
+
+                                                                                          Publication Release Date: Aug. 07, 2013
+                                                                 -1-                                                 Revision A01
+                                                                                                             W9864G6KH
+
+      9.3       Capacitance .................................................................................................................. 13
+      9.4       DC Characteristics ........................................................................................................ 14
+      9.5       AC Characteristics and Operating Condition ................................................................ 15
+10.   TIMING WAVEFORMS ............................................................................................................. 17
+      10.1      Command Input Timing ................................................................................................ 17
+      10.2      Read Timing.................................................................................................................. 18
+      10.3      Control Timing of Input/Output Data ............................................................................. 19
+      10.4      Mode Register Set Cycle .............................................................................................. 20
+11.   OPERATINOPERATING TIMING EXAMPLE ........................................................................... 21
+      11.1      Interleaved Bank Read (Burst Length = 4, CAS Latency = 3) ...................................... 21
+      11.2      Interleaved Bank Read (Burst Length = 4, CAS Latency = 3, Auto-precharge) ........... 22
+      11.3      Interleaved Bank Read (Burst Length = 8, CAS Latency = 3) ...................................... 23
+      11.4      Interleaved Bank Read (Burst Length = 8, CAS Latency = 3, Auto-precharge) ........... 24
+      11.5      Interleaved Bank Write (Burst Length = 8) ................................................................... 25
+      11.6      Interleaved Bank Write (Burst Length = 8, Auto-precharge) ........................................ 26
+      11.7      Page Mode Read (Burst Length = 4, CAS Latency = 3) .............................................. 27
+      11.8      Page Mode Read/Write (Burst Length = 8, CAS Latency = 3) ..................................... 28
+      11.9      Auto-precharge Read (Burst Length = 4, CAS Latency = 3) ........................................ 29
+      11.10      Auto-precharge Write (Burst Length = 4) .................................................................... 30
+      11.11      Auto Refresh Cycle ..................................................................................................... 31
+      11.12      Self Refresh Cycle....................................................................................................... 32
+      11.13      Bust Read and Single Write (Burst Length = 4, CAS Latency = 3)............................. 33
+      11.14      Power down Mode....................................................................................................... 34
+      11.15      Auto-precharge Timing (Write Cycle) .......................................................................... 35
+      11.16      Auto-precharge Timing (Read Cycle) ......................................................................... 36
+      11.17      Timing Chart of Read to Write Cycle........................................................................... 37
+      11.18      Timing Chart of Write to Read Cycle........................................................................... 37
+      11.19      Timing Chart of Burst Stop Cycle (Burst Stop Command) .......................................... 38
+      11.20      Timing Chart of Burst Stop Cycle (Precharge Command) .......................................... 38
+      11.21      CKE/DQM Input Timing (Write Cycle) ......................................................................... 39
+      11.22      CKE/DQM Input Timing (Read Cycle)......................................................................... 40
+12.   PACKAGE SPECIFICATION .................................................................................................... 41
+13.   REVISION HISTORY ................................................................................................................ 42
+
+
+
+
+                                                                                         Publication Release Date: Aug. 07, 2013
+                                                                 -2-                                                Revision A01
+                                                                                W9864G6KH
+
+1. GENERAL DESCRIPTION
+W9864G6KH is a high-speed synchronous dynamic random access memory (SDRAM), organized as
+1M words  4 banks  16 bits. W9864G6KH delivers a data bandwidth of up to 200M words per
+second. For different application, W9864G6KH is sorted into the following speed grades: -5, -6, -6I
+and -7. The -5 parts can run up to 200MHz/CL3. The -6 and -6I parts can run up to 166MHz/CL3 (the -
+6I industrial grade which is guaranteed to support -40°C ~ 85°C). The -7 parts can run up to
+143MHz/CL3 and with tRP = 18nS.
+
+
+Accesses to the SDRAM are burst oriented. Consecutive memory location in one page can be
+accessed at a burst length of 1, 2, 4, 8 or full page when a bank and row is selected by an ACTIVE
+command. Column addresses are automatically generated by the SDRAM internal counter in burst
+operation. Random column read is also possible by providing its address at each clock cycle.
+
+
+The multiple bank nature enables interleaving among internal banks to hide the precharging time.By
+having a programmable Mode Register, the system can change burst length, latency cycle, interleave
+or sequential burst to maximize its performance. W9864G6KH is ideal for main memory in high
+performance applications.
+
+2. FEATURES
+    3.3V ± 0.3V for -5, -6 and -6I speed grades power supply
+    2.7V~3.6V for -7 speed grades power supply
+    1,048,576 words 4 banks  16 bits organization
+    Self Refresh Current: Standard and Low Power
+    CAS Latency: 2 & 3
+    Burst Length: 1, 2, 4, 8 and full page
+    Sequential and Interleave Burst
+    Byte data controlled by LDQM, UDQM
+    Auto-precharge and controlled precharge
+    Burst read, single write operation
+    4K refresh cycles/64mS
+    Interface: LVTTL
+    Packaged in TSOP II 54-pin, 400 mil using Lead free materials with RoHS complian
+3. ORDER INFORMATION
+                                                         SELF REFRESH               OPERATING
+      PART NUMBER                    SPEED
+                                                        CURRENT (MAX.)             TEMPERATURE
+    W9864G6KH-5                  200MHz/CL3                     2 mA                 0°C ~ 70°C
+    W9864G6KH-6                  166MHz/CL3                     2 mA                 0°C ~ 70°C
+    W9864G6KH-6I                 166MHz/CL3                     2 mA                -40°C ~ 85°C
+    W9864G6KH-7                  143MHz/CL3                     2 mA                 0°C ~ 70°C
+
+
+
+                                                                  Publication Release Date: Aug. 07, 2013
+                                                  -3-                                        Revision A01
+                                                  W9864G6KH
+
+4. PIN CONFIGURATION
+                  VDD    1          54    VSS
+
+                  DQ0    2          53    DQ15
+
+                 VDDQ    3          52    VSSQ
+                  DQ1    4          51    DQ14
+
+                  DQ2    5          50    DQ13
+                 VSSQ    6          49    VDDQ
+
+                  DQ3    7          48    DQ12
+
+                  DQ4    8          47    DQ11
+                 VDDQ    9          46    VSSQ
+
+                  DQ5    10         45    DQ10
+
+                  DQ6    11         44    DQ9
+                 VSSQ    12         43    VDDQ
+
+                  DQ7    13         42    DQ8
+                  VDD    14         41    VSS
+
+                LDQM     15         40    NC
+
+                   WE    16         39    UDQM
+
+                  CAS    17         38    CLK
+
+                  RAS    18         37    CKE
+                   CS    19         36    NC
+
+                  BS0    20         35    A11
+
+                  BS1    21         34    A9
+
+                A10/AP   22         33    A8
+
+                   A0    23         32    A7
+
+                   A1    24         31    A6
+
+                   A2    25         30    A5
+
+                   A3    26         29    A4
+                  VDD    27         28    VSS
+
+
+
+
+                                    Publication Release Date: Aug. 07, 2013
+                              -4-                              Revision A01
+                                                                             W9864G6KH
+
+5. PIN DESCRIPTION
+PIN NUMBER       PIN NAME    FUNCTION                            DESCRIPTION
+                                             Multiplexed pins for row and column address.
+                                             Row address: A0A11. Column address: A0A7.
+ 23 ~ 26, 22,
+                  A0A11       Address
+   29 ~35                                    A10 is sampled during a precharge command to
+                                             determine if all banks are to be precharged or bank
+                                             selected by BS0, BS1.
+                                             Select bank to activate during row address latch time,
+    20, 21       BS0, BS1    Bank Select
+                                             or bank to read/write during address latch time.
+2, 4, 5, 7, 8, 10,
+ 11, 13, 42, 44,                 Data
+ 45, 47, 48, 50, DQ0DQ15
+                                             Multiplexed pins for data output and input.
+                             Input/ Output
+      51, 53
+                                             Disable or enable the command decoder. When
+      19            CS       Chip Select     command decoder is disabled, new command is
+                                             ignored and previous operation continues.
+                                             Command input. When sampled at the rising edge of
+                            Row Address
+      18           RAS                       the clock RAS , CAS and WE define the
+                              Strobe
+                                             operation to be executed.
+                               Column
+      17           CAS      Address Strobe Referred to RAS
+      16           WE        Write Enable    Referred to RAS
+                                             The output buffer is placed at Hi-Z (with latency of 2)
+                  UDQM       Input/output    when DQM is sampled high in read cycle. In write
+    39, 15
+                  LDQM          mask         cycle, sampling DQM high will block the write
+                                             operation with zero latency.
+                                             System clock used to sample inputs on the rising
+      38           CLK       Clock Inputs
+                                             edge of clock.
+                                             CKE controls the clock activation and deactivation.
+      37           CKE      Clock Enable     When CKE is low, Power Down mode, Suspend
+                                             mode, or Self Refresh mode is entered.
+  1, 14, 27        VDD          Power        Power for input buffers and logic circuit inside DRAM.
+                                             Ground for input buffers and logic circuit inside
+  28, 41, 54       VSS         Ground
+                                             DRAM.
+                            Power for I/O    Separated power from VDD, to improve DQ noise
+ 3, 9, 43, 49      VDDQ
+                               buffer        immunity.
+                            Ground for I/O   Separated ground from VSS, to improve DQ noise
+ 6, 12, 46, 52     VSSQ
+                               buffer        immunity.
+    36, 40         NC       No Connection No connection.
+
+
+
+
+                                                              Publication Release Date: Aug. 07, 2013
+                                             -5-                                         Revision A01
+                                                                                                                     W9864G6KH
+
+6. BLOCK DIAGRAM
+
+
+
+
+    CLK
+               CLOCK
+               BUFFER
+
+
+    CKE
+
+
+
+
+                           CONTROL
+    CS
+                            SIGNAL
+
+                          GENERATOR
+    RAS       COMMAND
+
+    CAS
+              DECODER
+                                                                 COLUMN DECODER                            COLUMN DECODER
+    WE
+
+
+
+
+                                                   ROW DECODER                               ROW DECODER
+                                                                       CELL ARRAY                               CELL ARRAY
+    A10                                                                  BANK #0                                 BANK #1
+
+
+
+    A0                    MODE
+                          REGISTER                                                                         SENSE AMPLIFIER
+                                                                  SENSE AMPLIFIER
+    A9        ADDRESS
+    A11        BUFFER
+    BS0
+    BS1
+
+
+
+
+                                                                                                                             DQ0
+                                                                          DATA CONTROL                            DQ
+                                                                             CIRCUIT                              BUFFER
+                                                                                                                             DQ15
+           REFRESH      COLUMN
+          COUNTER       COUNTER
+                                                                                                                             UDQM
+                                                                                                                             LDQM
+
+
+
+
+                                                                 COLUMN DECODER                            COLUMN DECODER
+
+
+
+
+                                               ROW DECODER                                   ROW DECODER
+                                                                      CELL ARRAY                               CELL ARRAY
+                                                                       BANK #2                                   BANK #3
+
+
+
+
+                                                                 SENSE AMPLIFIER                           SENSE AMPLIFIER
+
+
+
+
+                                      NOTE:
+                                              The cell array configuration is 4096 * 256 * 16
+
+
+
+
+                                                                                         Publication Release Date: Aug. 07, 2013
+                                                                             -6-                                    Revision A01
+                                                                               W9864G6KH
+
+7. FUNCTIONAL DESCRIPTION
+7.1   Power Up and Initialization
+The default power up state of the mode register is unspecified. The following power up and
+initialization sequence need to be followed to guarantee the device being preconditioned to each user
+specific needs.
+During power up, all VDD and VDDQ pins must be ramp up simultaneously to the specified voltage
+when the input signals are held in the "NOP" state. The power up voltage must not exceed VDD + 0.3V
+on any of the input pins or VDD supplies. After power up, an initial pause of 200 µS is required
+followed by a precharge of all banks using the precharge command. To prevent data contention on
+the DQ bus during power up, it is required that the DQM and CKE pins be held high during the initial
+pause period. Once all banks have been precharged, the Mode Register Set Command must be
+issued to initialize the Mode Register. An additional eight Auto Refresh cycles (CBR) are also required
+before or after programming the Mode Register to ensure proper subsequent operation.
+
+
+7.2   Programming Mode Register Set command
+After initial power up, the Mode Register Set Command must be issued for proper device operation.
+All banks must be in a precharged state and CKE must be high at least one cycle before the Mode
+Register Set Command can be issued. The Mode Register Set Command is activated by the low
+signals of RAS , CAS , CS and WE at the positive edge of the clock. The address input data
+during this cycle defines the parameters to be set as shown in the Mode Register Operation table. A
+new command may be issued following the mode register set command once a delay equal to tRSC
+has elapsed. Please refer to the next page for Mode Register Set Cycle and Operation Table.
+
+
+7.3   Bank Activate Command
+The Bank Activate command must be applied before any Read or Write operation can be executed.
+The operation is similar to RAS activate in EDO DRAM. The delay from when the Bank Activate
+command is applied to when the first read or write operation can begin must not be less than the RAS
+to CAS delay time (tRCD). Once a bank has been activated it must be precharged before another Bank
+Activate command can be issued to the same bank. The minimum time interval between successive
+Bank Activate commands to the same bank is determined by the RAS cycle time of the device (tRC).
+The minimum time interval between interleaved Bank Activate commands (Bank A to Bank B and vice
+versa) is the Bank to Bank delay time (tRRD). The maximum time that each bank can be held active is
+specified as tRAS (max.).
+
+
+7.4   Read and Write Access Modes
+After a bank has been activated, a read or write cycle can be followed. This is accomplished by setting
+RAS high and CAS low at the clock rising edge after minimum of tRCD delay. WE pin voltage level
+defines whether the access cycle is a read operation ( WE high), or a write operation ( WE low). The
+address inputs determine the starting column address. Reading or writing to a different row within an
+activated bank requires the bank be precharged and a new Bank Activate command be issued. When
+more than one bank is activated, interleaved bank Read or Write operations are possible. By using the
+programmed burst length and alternating the access and precharge operations between multiple
+banks, seamless data access operation among many different pages can be realized. Read or Write
+Commands can also be issued to the same bank or between active banks on every clock cycle.
+
+                                                                 Publication Release Date: Aug. 07, 2013
+                                                 -7-                                        Revision A01
+                                                                                W9864G6KH
+
+7.5   Burst Read Command
+The Burst Read command is initiated by applying logic low level to CS and CAS while holding
+ RAS and WE high at the rising edge of the clock. The address inputs determine the starting column
+address for the burst. The Mode Register sets type of burst (sequential or interleave) and the burst
+length (1, 2, 4, 8, full page) during the Mode Register Set Up cycle. Table 2 and 3 in the next page
+explain the address sequence of interleave mode and sequence mode.
+
+
+7.6   Burst Command
+The Burst Write command is initiated by applying logic low level to CS , CAS and WE while
+holding RAS high at the rising edge of the clock. The address inputs determine the starting column
+address. Data for the first burst write cycle must be applied on the DQ pins on the same clock cycle
+that the Write Command is issued. The remaining data inputs must be supplied on each subsequent
+rising clock edge until the burst length is completed. Data supplied to the DQ pins after burst finishes
+will be ignored.
+
+
+7.7   Read Interrupted by a Read
+A Burst Read may be interrupted by another Read Command. When the previous burst is interrupted,
+the remaining addresses are overridden by the new read address with the full burst length. The data
+from the first Read Command continues to appear on the outputs until the CAS Latency from the
+interrupting Read Command the is satisfied.
+
+
+7.8   Read Interrupted by a Write
+To interrupt a burst read with a Write Command, DQM may be needed to place the DQs (output
+drivers) in a high impedance state to avoid data contention on the DQ bus. If a Read Command will
+issue data on the first and second clocks cycles of the write operation, DQM is needed to insure the
+DQs are tri-stated. After that point the Write Command will have control of the DQ bus and DQM
+masking is no longer needed.
+
+
+7.9   Write Interrupted by a Write
+A burst write may be interrupted before completion of the burst by another Write Command. When the
+previous burst is interrupted, the remaining addresses are overridden by the new address and data
+will be written into the device until the programmed burst length is satisfied.
+
+
+7.10 Write Interrupted by a Read
+A Read Command will interrupt a burst write operation on the same clock cycle that the Read
+Command is activated. The DQs must be in the high impedance state at least one cycle before the
+new read data appears on the outputs to avoid data contention. When the Read Command is
+activated, any residual data from the burst write cycle will be ignored.
+
+
+
+
+                                                                  Publication Release Date: Aug. 07, 2013
+                                                 -8-                                         Revision A01
+                                                                               W9864G6KH
+
+7.11 Burst Stop Command
+A Burst Stop Command may be used to terminate the existing burst operation but leave the bank
+open for future Read or Write Commands to the same page of the active bank, if the burst length is full
+page. Use of the Burst Stop Command during other burst length operations is illegal. The Burst Stop
+Command is defined by having RAS and CAS high with CS and WE low at the rising edge of
+the clock. The data DQs go to a high impedance state after a delay, which is equal to the CAS
+Latency in a burst read cycle, interrupted by Burst Stop.
+
+
+7.12 Addressing Sequence of Sequential Mode
+A column access is performed by increasing the address from the column address which is input to
+the device. The disturb address is varied by the Burst Length as shown in Table 2.
+
+                          Table 2 Address Sequence of Sequential Mode
+    DATA          ACCESS ADDRESS                                BURST LENGTH
+    Data 0                  n                            BL = 2 (disturb address is A0)
+    Data 1                n+1                           No address carry from A0 to A1
+    Data 2                n+2                      BL = 4 (disturb addresses are A0 and A1)
+    Data 3                n+3                           No address carry from A1 to A2
+    Data 4                n+4
+    Data 5                n+5                    BL = 8 (disturb addresses are A0, A1 and A2)
+    Data 6                n+6                           No address carry from A2 to A3
+    Data 7                n+7
+
+
+7.13 Addressing Sequence of Interleave Mode
+A column access is started in the input column address and is performed by inverting the address bit
+in the sequence shown in Table 3.
+
+                          Table 3 Address Sequence of Interleave Mode
+     DATA                            ACCESS ADDRESS                             BURST LENGTH
+    Data 0                       A8 A7 A6 A5 A4 A3 A2 A1 A0                           BL = 2
+    Data 1                      A8 A7 A6 A5 A4 A3 A2 A1 A0
+    Data 2                      A8 A7 A6 A5 A4 A3 A2 A1 A0                            BL = 4
+    Data 3                      A8 A7 A6 A5 A4 A3 A2 A1 A0
+    Data 4                      A8 A7 A6 A5 A4 A3 A2 A1 A0                            BL = 8
+    Data 5                   A8 A7 A6 A5 A4 A3 A2 A1 A0
+    Data 6                      A8 A7 A6 A5 A4 A3 A2 A1 A0
+    Data 7                  A8 A7 A6 A5 A4 A3 A2 A1 A0
+
+
+                                                                 Publication Release Date: Aug. 07, 2013
+                                                 -9-                                        Revision A01
+                                                                                W9864G6KH
+
+7.14 Auto-precharge Command
+If A10 is set to high when the Read or Write Command is issued, then the auto-precharge function is
+entered. During auto-precharge, a Read Command will execute as normal with the exception that the
+active bank will begin to precharge automatically before all burst read cycles have been completed.
+Regardless of burst length, it will begin a certain number of clocks prior to the end of the scheduled
+burst cycle. The number of clocks is determined by CAS Latency.
+A Read or Write Command with auto-precharge cannot be interrupted before the entire burst
+operation is completed for the same bank. Therefore, use of a Read, Write, or Precharge Command is
+prohibited during a read or write cycle with auto-precharge. Once the precharge operation has started,
+the bank cannot be reactivated until the Precharge time (tRP) has been satisfied. Issue of Auto-
+Precharge command is illegal if the burst is set to full page length. If A10 is high when a Write
+Command is issued, the Write with Auto-Precharge function is initiated. The SDRAM automatically
+enters the precharge operation two clocks delay from the last burst write cycle. This delay is referred
+to as write tWR. The bank undergoing auto-precharge cannot be reactivated until tWR and tRP are
+satisfied. This is referred to as tDAL, Data-in to Active delay (tDAL = tWR + tRP). When using the Auto-
+precharge Command, the interval between the Bank Activate Command and the beginning of the
+internal precharge operation must satisfy tRAS (min).
+
+
+7.15 Precharge Command
+The Precharge Command is used to precharge or close a bank that has been activated. The
+Precharge Command is entered when CS , RAS and WE are low and CAS is high at the rising
+edge of the clock. The Precharge Command can be used to precharge each bank separately or all
+banks simultaneously. Three address bits, A10, BS0, and BS1 are used to define which bank(s) is to
+be precharged when the command is issued. After the Precharge Command is issued, the precharged
+bank must be reactivated before a new read or write access can be executed. The delay between the
+Precharge Command and the Activate Command must be greater than or equal to the Precharge time
+(tRP).
+
+
+7.16 Self Refresh Command
+The Self Refresh Command is defined by having CS , RAS , CAS and CKE held low with WE
+high at the rising edge of the clock. All banks must be idle prior to issuing the Self Refresh Command.
+Once the command is registered, CKE must be held low to keep the device in Self Refresh mode.
+When the SDRAM has entered Self Refresh mode all of the external control signals, except CKE, are
+disabled. The clock is internally disabled during Self Refresh Operation to save power. The device will
+exit Self Refresh operation after CKE is returned high. Any subsequent commands can be issued after
+tXSR from the end of Self Refresh Command.
+If, during normal operation, AUTO REFRESH cycles are issued in bursts (as opposed to being evenly
+distributed), a burst of 4,096 AUTO REFRESH cycles should be completed just prior to entering and
+just after exiting the self refresh mode.
+
+
+
+
+                                                                  Publication Release Date: Aug. 07, 2013
+                                                 - 10 -                                      Revision A01
+                                                                             W9864G6KH
+
+7.17 Power Down Mode
+The Power Down mode is initiated by holding CKE low. All of the receiver circuits except CKE are
+gated off to reduce the power. The Power Down mode does not perform any refresh operations,
+therefore the device can not remain in Power Down mode longer than the Refresh period (tREF) of the
+device.
+The Power Down mode is exited by bringing CKE high. When CKE goes high, a No Operation
+Command is required on the next rising clock edge, depending on tCK. The input buffers need to be
+enabled with CKE held high for a period equal to tCKS (min.) + tCK (min.).
+
+
+7.18 No Operation Command
+The No Operation Command should be used in cases when the SDRAM is in a idle or a wait state to
+prevent the SDRAM from registering any unwanted commands between operations. A No Operation
+Command is registered when CS is low with RAS , CAS , and WE held high at the rising edge of
+the clock. A No Operation Command will not terminate a previous operation that is still executing,
+such as a burst read or write cycle.
+
+
+7.19 Deselect Command
+The Deselect Command performs the same function as a No Operation Command. Deselect
+Command occurs when CS is brought high, the RAS , CAS , and WE signals become don't Care.
+
+
+7.20 Clock Suspend Mode
+During normal access mode, CKE must be held high enabling the clock. When CKE is registered low
+while at least one of the banks is active, Clock Suspend Mode is entered. The Clock Suspend mode
+deactivates the internal clock and suspends any clocked operation that was currently being executed.
+There is a one clock delay between the registration of CKE low and the time at which the SDRAM
+operation suspends. While in Clock Suspend mode, the SDRAM ignores any new commands that are
+issued. The Clock Suspend mode is exited by bringing CKE high. There is a one clock cycle delay
+from when CKE returns high to when Clock Suspend mode is exited.
+
+
+
+
+                                                               Publication Release Date: Aug. 07, 2013
+                                               - 11 -                                     Revision A01
+                                                                                                   W9864G6KH
+
+8. OPERATION MODE
+Fully synchronous operations are performed to latch the commands at the positive edges of CLK.
+Table 1 shows the truth table for the operation commands.
+
+Table 1 Truth Table (Note (1), (2))
+                                  DEVICE                                                  A0-A9,
+         COMMAND                                 CKEn-1 CKEn DQM BS0, 1             A10            CS    RAS   CAS    WE
+                                  STATE                                                    A11
+ Bank Active                        Idle           H           x            x   v     v     V       L     L      H     H
+ Bank Precharge                    Any             H           x            x   v     L      x      L     L      H     L
+ Precharge All                     Any             H           x            x   x    H       x      L     L      H     L
+                                           (3)
+ Write                           Active            H           x            x   v     L      v      L     H      L     L
+                                           (3)
+ Write with Auto-precharge       Active            H           x            x   v    H       v      L     H      L     L
+                                           (3)
+ Read                            Active            H           x            x   v     L      v      L     H      L     H
+                                           (3)
+ Read with Auto-precharge        Active            H           x            x   v    H       v      L     H      L     H
+ Mode Register Set                  Idle           H           x            x   v     v      v      L     L      L     L
+ No-Operation                      Any             H           x            x   x     x      x      L     H      H     H
+                                           (4)
+ Burst Stop                      Active            H           x            x   x     x      x      L     H      H     L
+ Device Deselect                   Any             H           x            x   x     x      x     H      x      x     x
+ Auto-Refresh                       Idle           H           H            x   x     x      x      L     L      L     H
+ Self-Refresh Entry                 Idle           H           L            x   x     x      x      L     L      L     H
+                                    idle           L           H            x   x     x      x     H      x      x     x
+ Self Refresh Exit
+                                   (S.R)           L           H            x   x     x      x      L     H      H     x
+ Clock suspend Mode
+                                  Active           H           L            x   x     x      x      x     x      x     x
+ Entry
+                                    Idle           H           L            x   x     x      x     H      x      x     X
+ Power Down Mode Entry                     (5)
+                                 Active            H           L            x   x     x      x      L     H      H     H
+ Clock Suspend Mode Exit          Active           L           H            x   x     x      x      x     x      x     X
+                                   Any
+                                                   L           H            x   x     x      x     H      x      x     X
+ Power Down Mode Exit              (Power
+                                                   L           H            x   x     x      x      L     H      H     H
+                                   Down)
+ Data write/Output Enable         Active           H           x            L   x     x      x      x     x      x     x
+ Data write/Output Disable        Active          H            x        H       x     x      x      x     x      x     x
+
+Notes:
+(1) v = valid, x = Don't care, L = Low Level, H = High Level
+(2) CKEn signal is input leve l when commands are provided.
+(3) These are state of bank designated by BS0, BS1 signals.
+(4) Device state is full page burst operation.
+(5) Power Down Mode can not be entered in the burst cycle.
+    When this command asserts in the burst cycle, device state is clock suspend mode.
+
+
+
+
+                                                                                    Publication Release Date: Aug. 07, 2013
+                                                                   - 12 -                                      Revision A01
+                                                                                                  W9864G6KH
+
+9. ELECTRICAL CHARACTERISTICS
+9.1     Absolute Maximum Ratings
+              PARAMETER                         SYMBOL                      RATING                      UNIT        NOTES
+  Voltage on any pin relative to VSS            VIN, VOUT       -0.5 ~ VDD + 0.5 ( 4.6V max.)             V            1
+  Voltage on VDD/VDDQ supply relative
+                                               VDD, VDDQ                    -0.5 ~ 4.6                     V            1
+  to VSS
+  Operating Temperature (-5/-6/-7)                TOPR                          0 ~ 70                    °C            1
+  Operating Temperature (-6I)                     TOPR                       -40 ~ 85                     °C            1
+  Storage Temperature                             TSTG                      -55 ~ 150                     °C            1
+  Soldering Temperature (10s)                   TSOLDER                          260                      °C            1
+  Power Dissipation                                    PD                         1                       W             1
+  Short Circuit Output Current                     IOUT                          50                       mA            1
+Note:
+1. Exposure to conditions beyond those listed under Absolute Maximum Ratings may adversely affect the life and reliability of
+   the device.
+
+9.2     Recommended DC Operating Conditions
+(TA = 0°C~70°C for -5/-6/-7, TA= -40°C~85°C for -6I)
+
+                     PARAMETER                               SYM.       MIN.       TYP.       MAX.         UNIT     NOTES
+  Power Supply Voltage for -5/-6/-6I                          VDD        3.0          3.3       3.6            V         2
+  Power Supply Voltage for -7                                 VDD        2.7           -        3.6            V         2
+  Power Supply Voltage for -5/-6/-6I (for I/O Buffer)        VDDQ        3.0          3.3       3.6            V         2
+  Power Supply Voltage for -7 (for I/O Buffer)               VDDQ        2.7           -        3.6            V         2
+  Input High Voltage                                           VIH       2.0           -    VDD + 0.3          V         2
+  Input Low Voltage                                            VIL       -0.3          -        0.8            V         2
+Note: VIH(max) = VDD/ VDDQ+1.5V for pulse width < 5 nS
+      VIL(min) = VSS/ VSSQ-1.5V for pulse width < 5 nS
+
+
+
+9.3     Capacitance
+(VDD =3.3V ± 0.3V, TA = 25°C, f = 1 MHz)
+
+                               PARAMETER                                           SYM.       MIN.        MAX.        UNIT
+  Input Capacitance
+                                                                                      Ci1       2.5            4         pf
+  (A0 to A11, BS0, BS1, CS , RAS , CAS , WE , CKE)
+  Input Capacitance (CLK)                                                          CCLK         2.5            4         pf
+  Input/Output Capacitance (DQ0DQ15)                                                  Co        4          6.5          pf
+  Input Capacitance DQM                                                               Ci2       3.0         5.5          pf
+Note: These parameters are periodically sampled and not 100% tested
+
+
+
+                                                                                  Publication Release Date: Aug. 07, 2013
+                                                            - 13 -                                           Revision A01
+                                                                                                    W9864G6KH
+
+9.4     DC Characteristics
+(VDD = 3.3V ± 0.3V for-5/-6 ,VDD = 2.7V~3.6V for -7 on TA = 0°C~70°C, VDD =3.3V ± 0.3V for -6I on TA = -40°C~85°C)
+
+                                                                                    MAX.
+                      PARAMETER                            SYM.                                           UNIT       NOTES
+                                                                       -5           -6/-6I          -7
+  Operating Current
+  tCK = min., tRC = min.
+                                      1 Bank Operation      IDD1       55            50             45                 3
+  Active precharge command
+  cycling without burst operation
+  Standby Current
+  tCK = min., CS = VIH                CKE = VIH             IDD2       30            25             20                 3
+  VIH/L = VIH (min.)/VIL (max.)
+                                      CKE = VIL
+  Bank: Inactive State                                     IDD2P       2              2             2                  3
+                                      (Power Down mode)
+  Standby Current
+  CLK = VIL, CS = VIH                 CKE = VIH            IDD2S       12            12             12
+  VIH/L=VIH (min.)/VIL (max.)
+                                      CKE = VIL
+  Bank: Inactive State                                     IDD2PS      2              2             2     mA
+                                      (Power Down mode)
+  No Operating Current
+                                      CKE = VIH             IDD3       40            35             30
+  tCK = min., CS = VIH (min.)
+                                      CKE = VIL
+  Bank: Active State (4 Banks)                             IDD3P       12            12             12
+                                      (Power Down mode)
+  Burst Operating Current
+  (tCK = min.)                                              IDD4       80            75             70                3, 4
+  Read/Write command cycling
+  Auto Refresh Current
+  (tCK = min.)                                              IDD5       65            60             55                 3
+  Auto refresh command cycling
+  Self Refresh Current
+  Self refresh mode                                         IDD6       2              2             2
+  (CKE = 0.2V)
+
+
+
+                     PARAMETER                             SYMBOL            MIN.            MAX.        UNIT        NOTES
+ Input Leakage Current
+                                                               II(L)          -5              5           µA
+ (0V  VIN  VDD, all other pins not under test = 0V)
+ Output Leakage Current
+                                                              lO(L)           -5              5           µA
+ (Output disable, 0V  VOUT  VDDQ)
+ LVTTL Output “H” Level Voltage
+                                                              VOH             2.4              -          V
+ (IOUT = -2 mA)
+ LVTTL Output “L” Level Voltage
+                                                              VOL              -              0.4         V
+ (IOUT = 2 mA)
+
+
+
+
+                                                                               Publication Release Date: Aug. 07, 2013
+                                                           - 14 -                                         Revision A01
+                                                                                                     W9864G6KH
+
+9.5    AC Characteristics and Operating Condition
+(VDD = 3.3V ± 0.3V for-5/-6, VDD = 2.7V-3.6V for -7 on TA = 0°C~70°C, VDD = 3.3V ± 0.3V for -6I on TA = -40°C~85°C)
+(Notes: 5, 6)
+                                                               -5                -6/-6I              -7
+                PARAMETER                       SYM.                                                            UNIT NOTES
+                                                        MIN.        MAX.   MIN.     MAX.      MIN.    MAX.
+  Ref/Active to Ref/Active Command
+  Period
+                                                 tRC      55               60                  65
+
+  Active to precharge Command Period            tRAS      40    100000     42      100000      45    100000     nS
+  Active to Read/Write Command Delay
+  Time
+                                                tRCD      15               15                  20
+
+  Read/Write(a) to Read/Write(b)
+  Command Period
+                                                tCCD      1                 1                  1                tCK
+  Precharge to Active Command Period             tRP      15               15                  18
+                                                                                                                nS
+  Active(a) to Active(b) Command Period         tRRD      10               12                  14
+                                   CL* = 2                2                 2                  2
+  Write Recovery Time                            tWR                                                            tCK
+                                   CL* = 3                2                 2                  2
+                                   CL* = 2                10        1000   7.5      1000       10     1000
+  CLK Cycle Time                                 tCK
+                                   CL* = 3                5         1000    6       1000       7      1000
+  CLK High Level Width                           tCH      2                 2                  2                      8
+  CLK Low Level Width                            tCL      2                 2                  2                      8
+                                   CL* = 2                           6                    6               6
+  Access Time from CLK                           tAC                                                                  9
+                                   CL* = 3                          4.5                   5               5.5
+  Output Data Hold Time                          tOH      3                 3                  3                      9
+  Output Data High                 CL* = 2                           6                    6               6
+  Impedance Time
+                                                 tHZ                                                                  7
+                                   CL* = 3                          4.5                   5               5.5
+  Output Data Low Impedance Time                 tLZ      0                 0                  0                      9
+  Power Down Mode Entry Time                     tSB      0          5      0             6    0          7     nS
+  Transition Time of CLK (Rise and Fall)          tT                 1                    1               1
+  Data-in Set-up Time                            tDS     1.5               1.5                1.5                     8
+  Data-in Hold Time                              tDH      1                 1                  1                      8
+  Address Set-up Time                            tAS     1.5               1.5                1.5                     8
+  Address Hold Time                              tAH      1                 1                  1                      8
+  CKE Set-up Time                               tCKS     1.5               1.5                1.5                     8
+  CKE Hold Time                                 tCKH      1                 1                  1                      8
+  Command Set-up Time                           tCMS     1.5               1.5                1.5                     8
+  Command Hold Time                             tCMH      1                 1                  1                      8
+  Refresh Time                                   tREF                64               64                  64    mS
+  Mode register Set Cycle Time                  tRSC      2                 2                  2                tCK
+  Exit self refresh to ACTIVE command           tXSR      70               72                  75               nS
+*CL = CAS Latency
+
+
+                                                                                  Publication Release Date: Aug. 07, 2013
+                                                           - 15 -                                            Revision A01
+                                                                                            W9864G6KH
+
+Notes:
+1. Operation exceeds “Absolute Maximum Ratings” may cause permanent damage to the devices.
+2. All voltages are referenced to VSS.
+   • 2.7V~3.6V power supply for -7 speed grades.
+3. These parameters depend on the cycle rate and listed values are measured at a cycle rate with the minimum
+   values of tCK and tRC.
+4. These parameters depend on the output loading conditions. Specified values are obtained with output open.
+5. Power up sequence please refer to “Functional Description” section described before.
+6. AC test load diagram.
+
+
+
+
+                                                                      1.4 V
+
+
+
+                                                                                50 ohms
+
+
+
+
+                               output             Z = 50 ohms
+                                                                                30pF
+
+
+
+
+                                                     AC TEST LOAD
+
+
+
+7. tHZ defines the time at which the outputs achieve the open circuit condition and is not referenced to output
+   level.
+8. Assumed input rise and fall time (tT) = 1nS.
+   If tr & tf is longer than 1nS, transient time compensation should be considered,
+   i.e., [(tr + tf)/2-1]nS should be added to the parameter
+9. If clock rising time (tT) is longer than 1nS, (tT/2-0.5)nS should be added to the parameter.
+
+
+
+
+                                                                              Publication Release Date: Aug. 07, 2013
+                                                         - 16 -                                          Revision A01
+                                                                                     W9864G6KH
+
+10. TIMING WAVEFORMS
+10.1 Command Input Timing
+
+
+
+                              tCK                                              tCL     tCH
+          VIH
+   CLK
+          VIL
+                                                                                 tT      tT
+                                    tCMS    tCMH                        tCMH                    tCMS
+    CS
+
+
+
+                                    tCMS    tCMH
+
+
+  RAS
+
+
+                                    tCMS    tCMH
+
+
+  CAS
+
+
+                                    tCMS    tCMH
+
+
+   WE
+
+
+                                    tAS     tAH
+
+ A0-A11
+ BS0,1
+
+                tCKS   tCKH          tCKS    tCKH            tCKS      tCKH
+
+
+  CKE
+
+
+
+
+                                                                    Publication Release Date: Aug. 07, 2013
+                                                    - 17 -                                     Revision A01
+                                                                                  W9864G6KH
+
+10.2 Read Timing
+
+
+
+                          Read CAS Latency
+
+
+
+
+  CLK
+
+
+
+
+   CS
+
+
+
+
+  RAS
+
+
+
+
+  CAS
+
+
+
+
+   WE
+
+
+
+
+ A0-A11
+ BS0,1
+
+
+                                                      tAC          tAC                         tHZ
+                                                tLZ             tOH                      tOH
+
+
+                                                             Valid                     Valid
+   DQ                                                       Data-Out                  Data-Out
+
+           Read Command                                                Burst Length
+
+
+
+
+                                                              Publication Release Date: Aug. 07, 2013
+                                             - 18 -                                      Revision A01
+                                                                                                                        W9864G6KH
+
+10.3 Control Timing of Input/Output Data
+
+   Control Timing of Input Data
+   (Word Mask)
+        CLK
+
+
+                                tCMH         tCMS      tCMH          tCMS
+
+
+        DQM
+
+                     tDS        tDH                                  tDS        tDH             tDS        tDH          tDS       tDH
+
+
+                            Valid                                            Valid                      Valid                  Valid
+     DQ0~15                                                                 Data-in                    Data-in                Data-in
+                           Data-in
+
+
+   (Clock Mask)
+         CLK
+
+                               tCKH          tCKS       tCKH         tCKS
+
+
+        CKE
+
+                     tDS        tDH           tDS       tDH                                     tDS        tDH          tDS       tDH
+
+                            Valid                    Valid                                              Valid                  Valid
+     DQ0~15                Data-in                  Data-in                                            Data-in                Data-in
+
+
+
+
+   Control Timing of Output Data
+   (Output Enable)
+
+         CLK
+
+
+                              tCMH           tCMS      tCMH          tCMS
+
+
+        DQM
+
+                                    tAC                        tAC                  tHZ                           tAC                    tAC
+                                 tOH                     tOH                     tOH                        tLZ                   tOH
+
+                                                     Valid                   Valid                                             Valid
+     DQ0~15
+                                                    Data-Out                Data-Out                   OPEN                   Data-Out
+
+
+   (Clock Mask)
+
+        CLK
+
+
+                               tCKH          tCKS      tCKH          tCKS
+
+
+        CKE
+
+                                       tAC                     tAC                                                tAC                    tAC
+                                 tOH                    tOH                                                 tOH                    tOH
+
+                                                     Valid                                 Valid                               Valid
+     DQ0~15                                                                               Data-Out                            Data-Out
+                                                    Data-Out
+
+
+
+
+                                                                                                     Publication Release Date: Aug. 07, 2013
+                                                                      - 19 -                                                    Revision A01
+                                                                                         W9864G6KH
+
+10.4 Mode Register Set Cycle
+
+                                              tRSC
+
+
+          CLK
+                      tCMS      tCMH
+
+          CS
+
+                      tCMS      tCMH
+
+
+          RAS
+
+                      tCMS      tCMH
+
+          CAS
+
+                      tCMS      tCMH
+
+          WE
+
+                       tAS       tAH
+
+      A0-A11                 Register
+      BS0,1                  set data
+
+
+                                                                next
+                                                              command
+     A0                                                                             Burst Length
+                                                       A2     A1
+                                                              A0 A0          Sequential        Interleave
+     A1            Burst Length                         0     A0 0
+                                                               0                 1                  1
+                                                        0     A0 1
+                                                               0                 2                  2
+     A2
+                                                        0     A0 0
+                                                               1                 4                  4
+     A3         Addressing Mode                         0     A0 1
+                                                               1                 8                  8
+                                                        1     A0 0
+                                                               0
+     A4                                                 1     A0 1
+                                                               0             Reserved
+                                                                                                Reserved
+                                                        1     A0 0
+                                                               1
+     A5            CAS Latency                          1     A0 1
+                                                               1             Full Page
+     A6                                                       A0
+                                                              A3                  Addressing Mode
+                                                               0                     Sequential
+     A0
+     A7      "0"      (Test Mode)
+                                                               1                     Interleave
+     A8      "0"       Reserved
+                                                       A6     A5
+                                                              A0 A4                  CAS Latency
+     A9            WriteA0
+                         Mode                           0     A0 0
+                                                               0                      Reserved
+                                                        0     A0 1
+                                                               0                      Reserved
+    A10      "0"                                        0     A0 0
+                                                               1                          2
+                                                        0     A0 1
+                                                               1                          3
+    A0
+    A11      "0"                                                                      Reserved
+                       Reserved                         1     A0 0
+                                                               0
+    BS0      "0"                                                                  Single Write Mode
+                                                              A9
+                                                              A0
+    BS1      "0"                                               0              Burst read and Burst write
+                                                               1              Burst read and single write
+
+    * "Reserved" should stay "0" during MRS cycle.
+
+
+
+
+                                                                        Publication Release Date: Aug. 07, 2013
+                                                     - 20 -                                        Revision A01
+                                                                                                                                                             W9864G6KH
+
+11. OPERATINOPERATING TIMING EXAMPLE
+11.1 Interleaved Bank Read (Burst Length = 4, CAS Latency = 3)
+
+                  0   1      2     3      4          5      6      7       8      9         10         11     12     13     14      15     16         17    18     19     20     21        22      23
+    CLK
+
+
+     CS
+                                                     tRC                                                                                         tRC
+                                                                                                       tRC                                                                 tRC
+
+    RAS
+                                        tRAS                                          tRP                                           tRAS                                             tRP
+                                                                                        tRAS                                        tRP                                   tRAS
+    CAS
+
+
+    WE
+
+
+    BS0
+
+
+    BS1
+                      tRCD                                          tRCD                                           tRCD                                          tRCD
+    A10       RAa                                          RBb                                    RAc                                            RBd                                             RAe
+
+
+
+
+ A0-A9,       RAa                CAw                      RBb                  CBx                RAc                            CAy             RBd                           CBz               RAe
+  A11
+
+   DQM
+
+
+    CKE
+
+                                               tAC                                               tAC                                            tAC                                         tAC
+
+    DQ                                                    aw0     aw1   aw2     aw3                          bx0   bx1    bx2     bx3                      cy0   cy1    cy2    cy3
+
+
+
+                                 tRRD                                      tRRD                                           tRRD                                          tRRD
+
+
+
+ Bank #0    Active               Read                              Precharge                   Active                            Read                             Precharge                     Active
+
+ Bank #1                                                 Active                Read                                  Precharge                  Active                         Read
+ Bank #2
+           Idle
+ Bank #3
+
+
+
+
+                                                                                                                                 Publication Release Date: Aug. 07, 2013
+                                                                                            - 21 -                                                          Revision A01
+                                                                                                                                                         W9864G6KH
+
+11.2 Interleaved Bank Read (Burst Length = 4, CAS Latency = 3, Auto-precharge)
+
+                 0   1      2     3      4         5     6      7      8      9        10     11     12     13     14     15         16      17      18     19         20    21         22    23
+   CLK
+
+
+    CS
+                                                   tRC                                                                               tRC
+                                                                                       tRC                                                                             tRC
+   RAS
+                                      tRAS                                       tRP                                    tRAS                                           tRP
+                                                                       tRAS                                              tRP
+
+   CAS
+
+
+
+   WE
+
+
+   BS0
+
+   BS1
+                     tRCD                                tRCD                                        tRCD                                            tRCD
+
+   A10       RAa                       RBb                                                  RAc                                           RBd                                     RAe
+
+
+
+
+ A0-A9,
+             RAa                CAw RBb                                    CBx              RAc                  CAy                      RBd                    CBz              RAe
+  A11
+
+
+  DQM
+
+  CKE
+
+                                             tAC                                        tAC                                    tAC                                            tAC
+
+   DQ                                                  aw0   aw1    aw2    aw3                     bx0    bx1    bx2    bx3                cy0     cy1    cy2    cy3                         dz0
+
+
+
+
+                         tRRD                                   tRRD                                             tRRD                                       tRRD
+
+
+
+Bank #0     Active              Read                         AP*                        Active                   Read                              AP*                            Active
+
+Bank #1                               Active                               Read                           AP*                             Active                 Read
+Bank #2
+          Idle
+Bank #3
+
+                                                             * AP is the internal precharge start timing
+
+
+
+
+                                                                                                                        Publication Release Date: Aug. 07, 2013
+                                                                                       - 22 -                                                      Revision A01
+                                                                                                                                                         W9864G6KH
+
+11.3 Interleaved Bank Read (Burst Length = 8, CAS Latency = 3)
+
+                  0    1      2     3    4         5      6        7     8       9      10     11         12    13      14      15    16      17     18    19         20   21    22   23
+  CLK
+
+
+   CS
+                                                                          tRC
+
+
+
+  RAS
+                                                          tRAS                                                   tRP
+                                                   tRP                                                          tRAS
+
+  CAS
+
+
+   WE
+
+
+   BS0
+
+
+   BS1
+
+                       tRCD                                              tRCD                                                         tRCD
+
+   A10       RAa                                                 RBb                                                          RAc
+
+
+
+
+ A0-A9,          RAa               CAx                           RBb                  CBy                                     RAc                   CAz
+  A11
+
+
+  DQM
+
+
+  CKE
+
+                                             tAC                                                    tAC                                                         tAC
+
+   DQ                                                    ax0     ax1    ax2     ax3   ax4     ax5    ax6       by0     by1                   by4   by5    by6    by7       CZ0
+
+
+
+
+                                  tRRD                                                  tRRD
+
+
+
+Bank #0    Active                 Read                                                          Precharge                    Active                Read
+
+Bank #1                             Precharge                  Active                 Read                                                           Precharge
+Bank #2
+          Idle
+Bank #3
+
+
+
+
+                                                                                                                             Publication Release Date: Aug. 07, 2013
+                                                                                            - 23 -                                                      Revision A01
+                                                                                                                                                     W9864G6KH
+
+11.4 Interleaved Bank Read (Burst Length = 8, CAS Latency = 3, Auto-precharge)
+
+
+                  0   1      2     3      4         5      6    7       8      9       10     11    12    13         14      15    16     17     18    19          20   21         22   23
+   CLK
+                                                                 tRC
+    CS
+
+
+
+   RAS
+                                                    tRAS                                                   tRP                                              tRAS
+                                                                                                                     tRAS                                                    tRP
+
+   CAS
+
+
+    WE
+
+
+   BS0
+
+
+    BS1
+                      tRCD                                                      tRCD                                               tRCD
+
+
+    A10      RAa                                                       RBb                                                  RAc
+
+
+
+
+ A0-A9,                          CAx                                                        CBy                             RAc                 CAz
+             RAa                                                       RBb
+  A11
+
+
+  DQM
+
+
+
+   CKE
+                                              tAC                                                              tAC                                           tAC
+
+
+    DQ                                                  ax0    ax1     ax2    ax3   ax4      ax5   ax6   ax7     by0        by1                by4    by5      by6       CZ0
+
+
+
+
+                                   tRRD                                                     tRRD
+
+
+
+ Bank #0   Active                Read                                                       AP*                           Active               Read
+ Bank #1                                                             Active                 Read                                                      AP*
+
+ Bank #2
+           Idle
+ Bank #3                                                                                      * AP is the internal precharge start timing
+
+
+
+
+                                                                                                                            Publication Release Date: Aug. 07, 2013
+                                                                                          - 24 -                                                       Revision A01
+                                                                                                                                            W9864G6KH
+
+11.5 Interleaved Bank Write (Burst Length = 8)
+
+                  0   1      2     3       4   5      6    7       8      9       10     11      12     13    14         15   16    17      18     19      20     21     22    23
+   CLK
+
+
+    CS
+
+                                                                   tRC
+
+   RAS
+                                               tRAS                                                                tRP
+
+                                                                                                             tRAS
+
+   CAS
+
+                      tRCD                                                tRCD                                                                     tRCD
+
+    WE
+
+
+
+   BS0
+
+
+   BS1
+
+
+
+   A10       RAa                                                RBb                                                                       RAc
+
+
+
+
+ A0-A9,       RAa                CAx                            RBb                     CBy                                               RAc                   CAz
+  A11
+
+
+  DQM
+
+   CKE
+
+
+    DQ                            ax0    ax1              ax4    ax5     ax6     ax7    by0    by1     by2   by3                   by4    by5     by6     by7   CZ0     CZ1   CZ2
+
+
+                                    tRRD                                                        tRRD
+
+
+
+ Bank #0    Active               Write                                                        Precharge                                  Active                 Write
+
+ Bank #1                                                        Active                 Write                                                                       Precharge
+ Bank #2
+           Idle
+ Bank #3
+
+
+
+
+                                                                                                                   Publication Release Date: Aug. 07, 2013
+                                                                                  - 25 -                                                      Revision A01
+                                                                                                                                                         W9864G6KH
+
+11.6 Interleaved Bank Write (Burst Length = 8, Auto-precharge)
+
+
+
+                   0    1      2     3       4    5   6        7      8         9      10     11          12         13     14     15     16    17      18     19      20     21     22   23
+    CLK
+
+
+    CS
+                                                                          tRC
+
+    RAS
+                                                      tRAS                                                                         tRP
+                                                                                                                                   tRAS
+
+    CAS
+
+
+
+
+    WE
+
+
+
+    BS0
+
+
+    BS1
+                        tRCD                                                    tRCD                                                                           tRCD
+
+    A10           RAa                                               RBb                                                                               RAb
+
+
+
+
+  A0-A9,          RAa              CAx                              RBb                      CBy                                                      RAc                    CAz
+   A11
+
+
+   DQM
+
+   CKE
+
+
+     DQ                            ax0      ax1              ax4    ax5     ax6     ax7     by0     by1        by2    by3                      by4     by5    by6     by7   CZ0     CZ1   CZ2
+
+
+
+
+                                     tRRD                                                            tRRD
+
+
+
+
+ Bank #0     Active                Write                                                     AP*                                                     Active                 Write
+
+ Bank #1                                                           Active                   Write                                                                           AP*
+
+ Bank #2
+           Idle
+                                                                   * AP is the internal precharge start timing
+ Bank #3
+
+
+
+
+                                                                                                                                 Publication Release Date: Aug. 07, 2013
+                                                                                       - 26 -                                                               Revision A01
+                                                                                                                                                            W9864G6KH
+
+11.7 Page Mode Read (Burst Length = 4, CAS Latency = 3)
+
+              0     1      2     3      4         5       6     7          8         9    10         11     12    13         14     15    16         17    18    19    20    21   22   23
+    CLK
+
+                                                                      tCCD                 tCCD                   tCCD
+     CS
+                                                                    tRAS
+                                                                                                  tRAS
+    RAS
+
+
+
+    CAS
+
+
+
+
+     WE
+
+
+    BS0
+
+
+
+    BS1
+                    tRCD                          tRCD
+
+    A10       RAa                     RBb
+
+
+
+  A0-A9,     RAa               CAI    RBb                     CBx               CAy                       CAm                      CBz
+   A11
+
+
+   DQM
+
+    CKE
+                                                                                               tAC                     tAC
+                                            tAC                                tAC                                                             tAC
+
+     DQ                                                  a0    a1      a2       a3       bx0    bx1        Ay0   Ay1    Ay2       am0    am1    am2       bz0   bz1   bz2   bz3
+
+
+
+
+                        tRRD
+
+
+
+  Bank #0 Active               Read                                            Read                       Read                             Precharge
+  Bank #1                            Active                   Read                                                                Read                          AP*
+
+  Bank #2
+            Idle
+  Bank #3
+                                                                    * AP is the internal precharge start timing
+
+
+
+
+                                                                                                                              Publication Release Date: Aug. 07, 2013
+                                                                                          - 27 -                                                         Revision A01
+                                                                                                                                                               W9864G6KH
+
+11.8 Page Mode Read/Write (Burst Length = 8, CAS Latency = 3)
+
+                 0   1      2     3    4         5    6     7         8         9         10        11   12       13      14         15       16        17    18   19     20   21   22   23
+   CLK
+
+    CS
+                                                                                 tRAS
+
+  RAS
+
+
+  CAS
+
+
+   WE
+
+
+
+
+   BS0
+
+
+
+   BS1
+                     tRCD
+
+   A10       RAa
+
+
+
+
+ A0-A9,      RAa                CAx                                                                            CAy
+   A11
+
+
+
+
+  DQM
+
+  CKE
+                                           tAC                                                                                                               tWR
+
+   DQ                                                ax0   ax1       ax2       ax3       ax4       ax5         ay0       ay1       ay2       ay3       ay4
+
+                                                     Q Q         Q         Q         Q         Q              D      D         D         D         D
+
+
+
+Bank #0    Active               Read                                                                          Write                                           Precharge
+Bank #1
+Bank #2
+          Idle
+Bank #3
+
+
+
+
+                                                                                                                               Publication Release Date: Aug. 07, 2013
+                                                                                           - 28 -                                                         Revision A01
+                                                                                                                                            W9864G6KH
+
+11.9 Auto-precharge Read (Burst Length = 4, CAS Latency = 3)
+
+              0      1     2      3     4      5          6     7    8     9     10      11      12    13     14     15   16     17    18    19     20    21    22   23
+   CLK
+
+
+     CS
+                                                          tRC
+
+   RAS
+
+                                             tRAS                                 tRP                                     tRAS
+
+   CAS
+
+
+
+    WE
+
+
+   BS0
+
+
+
+    BS1
+                           tRCD                                                                        tRCD
+    A10            RAa                                                                         RAb
+
+
+
+
+  A0-A9,           RAa                CAw                                                                          CAx
+                                                                                               RAb
+   A11
+
+
+   DQM
+
+   CKE
+                                                    tAC                                                                    tAC
+
+    DQ                                                        aw0   aw1   aw2   aw3                                                   bx0     bx1        bx2   bx3
+
+
+
+
+ Bank #0          Active              Read                          AP*                       Active               Read                           AP*
+ Bank #1
+
+ Bank #2
+           Idle                                                      * AP is the internal precharge start timing
+ Bank #3
+
+
+
+
+                                                                                                                   Publication Release Date: Aug. 07, 2013
+                                                                                      - 29 -                                                  Revision A01
+                                                                                                                                              W9864G6KH
+
+11.10 Auto-precharge Write (Burst Length = 4)
+
+
+             0       1       2    3     4       5         6    7     8     9         10      11      12      13   14     15     16     17    18   19         20   21      22    23
+   CLK
+
+
+     CS
+
+                                                    tRC                                                                         tRC
+   RAS
+
+
+                                         tRAS                                  tRP                                tRAS                                 tRP
+   CAS
+
+
+
+    WE
+
+
+    BS0
+
+
+    BS1
+
+                           tRCD                                                                    tRCD
+    A10            RAa                                                                     RAb                                                                          RAc
+
+
+
+ A0-A9,            RAa                 CAw                                                 RAb            CAx                                                           RAc
+  A11
+
+
+   DQM
+
+   CKE
+
+
+    DQ                                aw0     aw1     aw2     aw3                                          bx0         bx1    bx2    bx3
+
+
+
+
+ Bank #0          Active              Write                         AP*                   Active          Write                             AP*                        Active
+
+ Bank #1
+
+ Bank #2
+           Idle                                               * AP is the internal precharge start timing
+ Bank #3
+
+
+
+
+                                                                                                                       Publication Release Date: Aug. 07, 2013
+                                                                                      - 30 -                                                      Revision A01
+                                                                                                                     W9864G6KH
+
+11.11 Auto Refresh Cycle
+
+               0       1     2      3      4   5   6   7         8   9   10   11   12   13   14     15   16   17     18   19   20     21   22   23
+   CLK
+
+                       tRP                                 tRC                                                 tRC
+    CS
+
+
+
+   RAS
+
+
+
+   CAS
+
+
+
+    WE
+
+
+
+
+  BS0,1
+
+
+
+    A10
+
+
+
+  A0-A9,
+   A11
+
+
+
+  DQM
+
+
+   CKE
+
+
+
+    DQ
+
+
+
+
+           All Banks              Auto
+                                                                                                     Auto Refresh (Arbitrary Cycle)
+           Prechage              Refresh
+
+
+
+
+                                                                                                  Publication Release Date: Aug. 07, 2013
+                                                                         - 31 -                                              Revision A01
+                                                                                                       W9864G6KH
+
+11.12 Self Refresh Cycle
+
+
+
+
+  CLK
+
+
+   CS
+                      tRP
+
+  RAS
+
+
+  CAS
+
+
+
+  WE
+
+
+
+ BS0,1
+
+
+
+  A10
+
+
+
+A0-A9,
+ A11
+
+
+
+ DQM
+
+
+
+                                   tSB                              tCKS
+  CKE
+                        tCKS
+
+   DQ
+
+
+
+
+                                                                                           tXSR
+                                           Self Refresh Cycle                  No Operation / Command Inhibit
+
+
+          All Banks         Self Refresh                        Self Refresh                                    Arbitrary Cycle
+          Precharge             Entry                                Exit
+
+
+
+
+                                                                                    Publication Release Date: Aug. 07, 2013
+                                                                - 32 -                                         Revision A01
+                                                                                                                                                W9864G6KH
+
+11.13 Bust Read and Single Write (Burst Length = 4, CAS Latency = 3)
+
+                 0   1       2     3    4   5         6       7       8       9   10       11    12       13       14     15   16   17        18       19       20       21   22   23
+  CLK
+
+
+
+    CS
+
+
+  RAS
+
+
+  CAS
+
+                     t RCD
+   WE
+
+
+
+   BS0
+
+
+   BS1
+
+
+
+   A10       RBa
+
+
+
+
+ A0-A9,      RBa                  CBv                                                  CBw            CBx      CBy      CBz
+   A11
+
+  DQM
+
+  CKE
+
+
+                                            tAC                                                                                     tAC
+
+   DQ                                             av0     av1     av2     av3          aw0            ax0      ay0                        az0      az1      az2      az3
+
+                                                  Q       Q       Q       Q            D              D        D                          Q        Q        Q        Q
+
+
+
+
+Bank #0    Active                Read                                                           Single Write Read
+Bank #1
+
+Bank #2
+          Idle
+Bank #3
+
+
+
+
+                                                                                                                        Publication Release Date: Aug. 07, 2013
+                                                                                  - 33 -                                                           Revision A01
+                                                                                                                                    W9864G6KH
+
+11.14 Power down Mode
+
+         0       1      2         3    4       5    6    7   8      9     10     11     12     13      14       15   16    17      18    19   20   21    22   23
+
+ CLK
+
+
+
+  CS
+
+
+
+
+ RAS
+
+
+
+ CAS
+
+
+
+
+  WE
+
+
+
+  BS
+
+
+
+
+  A10          RAa                                                                                                                      RAa
+
+
+
+
+A0-A9,
+               RAa                                 CAa                                                                                  RAa             CAx
+ A11
+
+
+
+ DQM
+
+                            tSB                                                                         tSB
+ CKE
+
+               tCKS                   tCKS                                                   tCKS                         tCKS
+
+  DQ                                                              ax0   ax1       ax2        ax3
+
+
+
+
+              Active                         NOP Read                                              Precharge                     NOP Active
+
+                             Active Standby                                                                    Precharge Standby
+                            Power Down mode                                                                    Power Down mode
+
+             Note: The Power Down Mode is entered by asserting CKE "low".
+                   All Input/Output buffers (except CKE buffers) are turned off in the Power Down mode.
+                   When CKE goes high, command input must be No operation at next CLK rising edge.
+                   Violating refresh requirements during power-down may result in a loss of data.
+
+
+
+
+                                                                                                              Publication Release Date: Aug. 07, 2013
+                                                                               - 34 -                                                    Revision A01
+                                                                                                                        W9864G6KH
+
+11.15 Auto-precharge Timing (Write Cycle)
+
+
+                                 0           1      2        3           4           5    6           7     8       9    10          11    12
+
+                    CLK
+
+ (1) CAS Latency = 2
+        (a) burst length = 1
+               Command         Write               AP                   Act
+                                           tWR              tRP
+
+                      DQ        D0
+        (b) burst length = 2
+               Command         Write                        AP                      Act
+                                                    tWR                 tRP
+
+                      DQ        D0         D1
+        (c) burst length = 4
+               Command         Write                                                AP                Act
+                                                                        tWR               tRP
+
+                      DQ        D0         D1      D2       D3
+        (d) burst length = 8
+               Command         Write                                                                                AP               Act
+                                                                                                            tWR          tRP
+
+                      DQ        D0         D1      D2       D3          D4          D5    D6          D7
+
+  (2) CAS Latency = 3
+        (a) burst length = 1
+               Command         Write               AP                               Act
+                                             tWR                  tRP
+
+                      DQ        D0
+        (b) burst length = 2
+               Command         Write                        AP                            Act
+                                                    tWR                       tRP
+
+                      DQ        D0         D1
+        (c) burst length = 4
+                Command        Write                                                AP                      Act
+                                                                        tWR                     tRP
+
+                      DQ        D0         D1       D2       D3
+        (d) burst length = 8
+                Command        Write                                                                                AP                     Act
+                                                                                                            tWR                tRP
+
+                      DQ        D0         D1       D2       D3         D4          D5    D6          D7
+
+
+
+
+                      Note )
+                                       Write       represents the Write with Auto precharge command.
+
+                                        AP         represents the start of internal precharing.
+
+                                        Act        represents the Bank Active command.
+
+                                       When the /auto precharge command is asserted,the period from Bank Activate
+                                       command to the start of intermal precgarging must be at least tRAS (min).
+
+
+
+
+                                                                                                      Publication Release Date: Aug. 07, 2013
+                                                                              - 35 -                                             Revision A01
+                                                                                                                    W9864G6KH
+
+11.16 Auto-precharge Timing (Read Cycle)
+
+
+                                  0         1    2            3          4            5         6      7      8     9           10    11
+     (1) CAS Latency=2
+        ( a ) burst length = 1
+                Command
+                                 Read       AP               Act
+                                                 tRP
+                      DQ                         Q0
+        ( b ) burst length = 2
+               Command           Read            AP                      Act
+                                                             tRP
+                      DQ                         Q0          Q1
+        ( c ) burst length = 4
+                Command          Read                                    AP                     Act
+                                                                                  tRP
+                      DQ
+                                                 Q0          Q1          Q2       Q3
+        ( d ) burst length = 8
+                Command
+                                 Read                                                                        AP                 Act
+                                                                                                                    tRP
+                      DQ                         Q0          Q1          Q2       Q3            Q4    Q5     Q6    Q7
+    (2) CAS Latency=3
+       ( a ) burst length = 1
+               Command           Read       AP                           Act
+                                                       tRP
+                      DQ                                     Q0
+       ( b ) burst length = 2
+               Command           Read            AP                               Act
+                                                                   tRP
+                     DQ                                      Q0          Q1
+       ( c ) burst length = 4
+               Command           Read                                    AP                           Act
+                                                                                          tRP
+                      DQ                                     Q0          Q1       Q2            Q3
+       ( d ) burst length = 8
+               Command           Read                                                                        AP                       Act
+                                                                                                                          tRP
+                      DQ                                     Q0          Q1       Q2            Q3    Q4     Q5    Q6           Q7
+
+
+
+                      Note )
+                                      Read       represents the Read with Auto precharge command.
+
+                                      AP         represents the start of internal precharging.
+
+                                      Act        represents the Bank Activate command.
+
+                                   When the Auto precharge command is asserted, the period from Bank Activate command to
+                                   the start of internal precgarging must be at leastRAS
+                                                                                      t (min).
+
+
+
+
+                                                                                                      Publication Release Date: Aug. 07, 2013
+                                                                             - 36 -                                              Revision A01
+                                                                                                                                      W9864G6KH
+
+11.17 Timing Chart of Read to Write Cycle
+
+
+         In the case of Burst Length = 4
+
+
+                                     0        1         2           3       4          5        6        7         8        9        10        11
+          (1) CAS Latency= 2
+
+                ( a ) Command                Read      Write
+                         DQM
+
+
+                           DQ
+                                                        D0       D1         D2         D3
+                ( b ) Command
+                                             Read                Write
+                         DQM
+
+
+                           DQ                                       D0      D1         D2       D3
+
+           (2) CAS Latency= 3
+                ( a ) Command                Read      Write
+                         DQM
+
+
+                           DQ                           D0          D1      D2         D3
+                 ( b ) Command               Read                Write
+                          DQM
+
+
+                           DQ                                       D0      D1         D2       D3
+
+
+                                              Note: The Output data must be masked by DQM to avoid I/O conflict
+
+
+
+
+11.18 Timing Chart of Write to Read Cycle
+
+
+                                In the c as e of B urs t Length=4
+
+
+                                         0        1         2           3        4          5        6       7         8        9         10        11
+             (1) CAS Latency= 2
+
+                 ( a ) Command                Write Read
+                           DQM
+
+                                DQ                D0                            Q0         Q1       Q2       Q3
+                  ( b ) Command
+                                              Write                 Read
+                           DQM
+
+                                DQ                D0        D1                             Q0       Q1       Q2        Q3
+             (2) CAS Latency= 3
+                 ( a ) Command                Write Read
+                           DQM
+
+
+                                DQ
+                                                  D0                                       Q0       Q1       Q2        Q3
+                  ( b ) Command
+                                              Write                 Read
+                            DQM
+
+
+                                DQ                D0        D1                                      Q0       Q1        Q2       Q3
+
+
+
+
+                                                                                                                 Publication Release Date: Aug. 07, 2013
+                                                                                     - 37 -                                                 Revision A01
+                                                                                                                                 W9864G6KH
+
+11.19 Timing Chart of Burst Stop Cycle (Burst Stop Command)
+
+                                             0      1        2         3         4         5       6     7       8       9       10       11
+              (1) Read cycle
+                 ( a ) CAS latency =2
+                                C omma nd   Read                                           BST
+
+                                     DQ                      Q0        Q1        Q2        Q3      Q4
+                 ( b )CAS latency = 3
+                                C omma nd   Read                                       BST
+                                     DQ                               Q0         Q1        Q2     Q3    Q4
+
+              (2) Write cycle
+
+                                C omma nd   Write
+                                                                                           BST
+
+                                     DQ      Q0     Q1      Q2        Q3         Q4
+
+
+
+
+                                                         Note:       BST         represents the Burst stop command
+
+
+
+
+11.20 Timing Chart of Burst Stop Cycle (Precharge Command)
+
+
+                                            0       1            2          3         4           5      6           7       8        9        10   11
+
+  (1) Read cycle
+     (a) CAS latency =2
+                  Command              Read                                                      PRCG
+
+                      DQ                                    Q0             Q1         Q2         Q3     Q4
+     (b) CAS latency =3
+                  Command              Read                                                      PRCG
+
+                       DQ                                                  Q0         Q1         Q2     Q3        Q4
+
+
+
+
+  (2) Write cycle
+
+
+                  Command              Write                                                            PRCG
+                                                                                                 tWR
+
+                      DQM
+                      DQ                    Q0      Q1           Q2         Q3         Q4
+
+
+
+
+                                                                                                             Publication Release Date: Aug. 07, 2013
+                                                                                 - 38 -                                                 Revision A01
+                                                                         W9864G6KH
+
+11.21 CKE/DQM Input Timing (Write Cycle)
+
+
+     CLK cycle No.      1    2    3         4         5             6         7
+
+           External
+    CLK
+
+           Internal
+
+             CKE
+
+             DQM
+
+              DQ        D1   D2   D3                  D5                      D6
+                                         DQM MASK                CKE MASK
+
+                                           ( 1)
+
+
+
+
+     CLK cycle No.      1    2    3         4         5            6          7
+
+           External
+    CLK
+            Internal
+
+             CKE
+              DQM
+
+              DQ        D1   D2   D3                               D5        D6
+
+
+                                        DQM MASK     CKE MASK
+
+                                            ( 2)
+
+
+
+
+       CLK cycle No.
+                        1    2    3         4         5            6          7
+
+            External
+
+     CLK
+             Internal
+
+              CKE
+
+              DQM
+
+              DQ        D1   D2   D3                  D4            D5        D6
+                                          CKE MASK
+
+
+                                           ( 3)
+
+
+
+
+                                                          Publication Release Date: Aug. 07, 2013
+                                       - 39 -                                        Revision A01
+                                                                                   W9864G6KH
+
+11.22 CKE/DQM Input Timing (Read Cycle)
+
+
+         CLK cycle No.        1    2    3         4          5          6          7
+
+                 External
+        CLK
+                 Internal
+
+                 CKE
+                 DQM
+
+
+                  DQ          Q1   Q2   Q3        Q4                               Q6
+                                                             Open        Open
+
+
+                                                  (1)
+
+
+
+
+              CLK cycle No.   1     2   3          4         5           6          7
+
+                 External
+        CLK
+                 Internal
+
+                  CKE
+                  DQM
+
+                  DQ          Q1   Q2   Q3              Q4                         Q6
+                                                                            Open
+
+
+
+                                                  (2)
+
+
+
+        CLK cycle No.         1    2    3         4          5          6          7
+
+                 External
+        CLK
+
+                 Internal
+
+                  CKE
+
+                  DQM
+
+                  DQ          Q1   Q2        Q3              Q4          Q5         Q6
+
+
+
+                                                  (3)
+
+
+
+
+                                                                  Publication Release Date: Aug. 07, 2013
+                                             - 40 -                                          Revision A01
+                                                                                                  W9864G6KH
+
+12. PACKAGE SPECIFICATION
+Package Outline 54L TSOP (II)-400 mil
+     54                                                                       28
+
+
+
+
+                                                                                     E1       E
+
+
+
+
+     1                                                                        27
+                                                                                                                    DETAIL “A”
+                                                  e           b
+
+
+                                            D                                                      RAD. R1
+    ZD
+                                                                                                  RAD. R
+
+                                                                                    A2    A
+
+                                                                                    A1                              θ1
+                   Y                                                                              C θ      L
+                                    SEATING PLANE
+                                                                                                               L1
+
+                                                                                                                DETAIL “A”
+
+  Controlling Dimension : Millimeters
+                       DIMENSION                        DIMENSION
+                          (MM)                            (INCH)
+  SYMBOL
+            MIN.         NOM.       MAX.        MIN.      NOM.        MAX.
+
+     A       ---          ---       1.20         ---        ---       0.047
+    A1      0.05          ---       0.15        0.002       ---       0.006
+    A2      0.95          1.00      1.05        0.037      0.039      0.041
+     b      0.30          ---       0.45        0.012       ---       0.018
+     c      0.12          ---       0.21        0.005       ---       0.008
+     D      22.09        22.22      22.35       0.870      0.875      0.880
+     E      11.56        11.76      11.96       0.455      0.463      0.471
+    H1      10.03        10.16      10.29       0.395      0.400      0.405
+     e                 0.80 BASIC                       0.031 BASIC
+     L      0.40          0.50      0.60        0.016      0.020      0.024
+     L1                0.80 BASIC                       0.031 BASIC
+     R      0.12          ---       0.25        0.005       ---       0.010
+    R1      0.12          ---       ---         0.005       ---        ---
+    ZD                  0.71 REF                        0.028 REF
+    θ        0°           ---        8°          0°         ---        8°
+    θ1       10°          15°       20°         10°         15°        20°
+     Y       ---          ---       0.10         ---        ---       0.004
+
+
+
+
+                                                                                   Publication Release Date: Aug. 07, 2013
+                                                            - 41 -                                            Revision A01
+                                                                             W9864G6KH
+
+13. REVISION HISTORY
+ VERSION          DATE         PAGE                             DESCRIPTION
+
+    A01       Aug. 07, 2013      All       Initial formally datasheet
+
+
+
+
+                                       Important Notice
+Winbond products are not designed, intended, authorized or warranted for use as components
+in systems or equipment intended for surgical implantation, atomic energy control
+instruments, airplane or spaceship instruments, transportation instruments, traffic signal
+instruments, combustion control instruments, or for other applications intended to support or
+sustain life. Further more, Winbond products are not intended for applications wherein failure
+of Winbond products could result or lead to a situation wherein personal injury, death or
+severe property or environmental damage could occur.
+Winbond customers using or selling these products for use in such applications do so at their
+own risk and agree to fully indemnify Winbond for any damages resulting from such improper
+use or sales.
+
+
+
+
+                                                               Publication Release Date: Aug. 07, 2013
+                                              - 42 -                                      Revision A01
+

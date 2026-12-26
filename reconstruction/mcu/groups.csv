@@ -1,0 +1,95 @@
+cmd,first,last,bits,direction,order,meaning,confidence
+0x01,0x01,0x01,8,W,byte,Base de tempo e opção S+0,média
+0x02,0x02,0x02,8,W,byte,"Controle composto, campos S+2..4 e S+3C2",baixa
+0x03,0x03,0x03,8,W,byte,"Controle composto, campos S+5..9",baixa
+0x04,0x04,0x04,8,W,byte,"Controle composto, campos S+A..D",baixa
+0x05,0x05,0x05,8,W,byte,"Nível de trigger ou posição em S+18, com alternativa S+42A",média
+0x08,0x08,0x08,8,W,byte,Controle composto S+28..2B,baixa
+0x09,0x09,0x09,8,W,byte,"Estado, opções e forma de atualização",baixa
+0x0A,0x0A,0x0A,8,W,byte,Parâmetro S+47,baixa
+0x0B,0x0B,0x0B,8,W,byte,Escala de S+48,baixa
+0x0C,0x0C,0x0C,8,W,byte,Escala de S+49,baixa
+0x0D,0x0D,0x0D,8,W,byte,Escala de S+4A,baixa
+0x0E,0x0E,0x0E,8,W,byte,"Posição provável de um traço, S+45",média
+0x0F,0x0F,0x0F,8,W,byte,"Posição provável do outro traço, S+46",média
+0x10,0x10,0x13,32,W,LE,Palavra de sintonia do gerador calculada em S+454,alta
+0x14,0x14,0x14,8,W,byte,"Ciclo ativo do gerador, S+458",alta
+0x15,0x15,0x15,8,W,byte,"Amplitude do gerador, S+459",alta
+0x16,0x16,0x16,8,W,byte,Ativação e forma de onda do gerador,alta
+0x17,0x17,0x17,8,W,byte,"Escalas verticais, dois nibbles de S+2C",alta
+0x1A,0x1A,0x1D,32,W,LE,Posição temporal com sinal e escala da base de tempo,alta
+0x1E,0x1E,0x1E,8,W,byte,Parâmetro S+2C4,baixa
+0x1F,0x1F,0x1F,8,W,byte,Parâmetro S+2C5,baixa
+0x20,0x20,0x20,8,W,byte,Parâmetro S+2C6,baixa
+0x21,0x21,0x21,8,W,byte,Parâmetro S+2C7,baixa
+0x22,0x22,0x23,16,W,LE,Reenvio do valor S+2C8 lido em 67/68,alta
+0x24,0x24,0x25,16,W,LE,"Posição em relação a 200, S+430/434",média
+0x26,0x26,0x27,16,W,LE,"Posição em relação a 200, S+430..43C",média
+0x28,0x28,0x28,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x29,0x29,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x2A,0x2A,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x2B,0x2B,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x2C,0x2C,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x2D,0x2D,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x2E,0x2E,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x2F,0x2F,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x30,0x30,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x31,0x31,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x32,0x32,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x33,0x33,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x34,0x34,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x35,0x35,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x36,0x36,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x37,0x37,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x38,0x38,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x39,0x39,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x3A,0x3A,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x3B,0x3B,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x3C,0x3C,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x3D,0x3D,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x3E,0x3E,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x3F,0x3F,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x40,0x40,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x41,0x41,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x42,0x42,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x43,0x43,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x44,0x44,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x45,0x45,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x46,0x46,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x47,0x47,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x48,0x48,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x28,0x49,0x49,8,R,byte,"Bloco de medidas ou estado, RAM S+4B..6C",alta
+0x60,0x60,0x60,8,R,byte,Resposta comparada com 1000 e gestão de evento,média
+0x61,0x61,0x61,8,R,byte,Estado copiado para S+44 sob condição,média
+0x62,0x62,0x62,8,R,byte,Atualização parcial de S+E2E,média
+0x63,0x63,0x63,8,R,byte,Byte de retorno em S+3BA,média
+0x64,0x64,0x64,8,R,byte,Byte de retorno em S+3BB,média
+0x65,0x65,0x65,8,R,byte,Byte de retorno em S+3BC,média
+0x66,0x66,0x66,8,R,byte,Byte de retorno em S+3BD,média
+0x67,0x67,0x67,8,R,byte,Byte alto de S+2C8,alta
+0x68,0x68,0x68,8,R,byte,Byte baixo de S+2C8,alta
+0x6C,0x6C,0x6C,8,R,byte,Byte alto da posição em S+438,média
+0x6D,0x6D,0x6D,8,R,byte,Byte baixo e conversão centrada em 200,média
+0x6E,0x6E,0x6E,8,R,byte,Byte de retorno em S+3BE,média
+0x6F,0x6F,0x6F,8,R,byte,Byte de retorno em S+3BF,média
+0x70,0x70,0x70,8,R,byte,Byte de retorno em S+3C0,média
+0x71,0x71,0x71,8,R,byte,Byte de retorno em S+3C1,média
+0x76,0x76,0x77,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x78,0x78,0x79,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x7A,0x7A,0x7B,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x7C,0x7C,0x7D,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x7E,0x7E,0x7F,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x80,0x80,0x81,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x82,0x82,0x83,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x84,0x84,0x85,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x86,0x86,0x87,16,W,LE,Transformação de S+444,baixa
+0x88,0x88,0x89,16,W,LE,Transformação de S+448,baixa
+0x8A,0x8A,0x8B,16,W,LE,Parâmetro dependente da base de tempo,média
+0x8C,0x8C,0x8F,32,R,BE,Par de índices de 32 bits usado no cálculo de 94 e 98,alta
+0x8C,0x90,0x93,32,R,BE,Par de índices de 32 bits usado no cálculo de 94 e 98,alta
+0x8C,0x94,0x97,32,W,LE,"Distância modular calculada pelo MCU após 8C, menos 1 se positiva",alta
+0x8C,0x98,0x9B,32,W,LE,"Segundo índice modular calculado pelo MCU após 8C, menos 1 se positivo",alta
+0x9C,0x9C,0x9D,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0x9E,0x9E,0x9F,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0xA0,0xA0,0xA1,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média
+0xA2,0xA2,0xA3,16,W,LE,Coeficiente de calibração indexado pela escala vertical,média

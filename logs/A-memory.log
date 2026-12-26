@@ -1,0 +1,7 @@
+v07 EMB9 54 FIFO 2 IDs 4 55 area [None, None, None]
+ROM [('addra_10', 'x4y10.Q4'), ('addra_11', 'x6y14.Q4'), ('addra_12', 'x2y14.Q5'), ('addra_3', 'x9y14.Q2'), ('addra_4', 'x6y14.Q6'), ('addra_5', 'x6y14.Q5'), ('addra_6', 'x6y15.Q6'), ('addra_7', 'x6y15.Q4'), ('addra_8', 'x6y15.Q5'), ('addra_9', 'x6y15.Q7'), ('clka', 'M_0_17_24'), ('doa_0', 'x8y34.F0'), ('doa_1', 'x8y34.F1'), ('doa_2', 'x8y34.F2'), ('doa_3', 'x8y34.F3'), ('doa_4', 'x8y35.F0'), ('doa_5', 'x8y35.F1'), ('doa_6', 'x8y35.F2'), ('doa_7', 'x8y35.F3')]
+v06 EMB9 54 FIFO 2 IDs 4 55 area [None, None, None]
+ROM [('addra_10', 'x15y17.Q5'), ('addra_11', 'x15y17.Q4'), ('addra_12', 'x6y19.Q4'), ('addra_3', 'x9y12.Q6'), ('addra_4', 'x11y13.Q6'), ('addra_5', 'x9y14.Q7'), ('addra_6', 'x9y14.Q6'), ('addra_7', 'x9y12.Q4'), ('addra_8', 'x11y13.Q7'), ('addra_9', 'x7y12.Q6'), ('clka', 'M_0_17_24'), ('doa_0', 'x8y22.F4'), ('doa_1', 'x8y22.F5'), ('doa_2', 'x8y22.F6'), ('doa_3', 'x8y22.F7'), ('doa_4', 'x8y23.F4'), ('doa_5', 'x8y23.F5'), ('doa_6', 'x8y23.F6'), ('doa_7', 'x8y23.F7')]
+ref/101d2ea8df EMB9 45 FIFO 0 IDs 4 48 area [45, 0, 0]
+ref/b23863583c EMB9 39 FIFO 0 IDs 4 42 area [39, 0, 12]
+ref/d6321b87ed EMB9 25 FIFO 0 IDs 4 28 area [25, 0, 12]

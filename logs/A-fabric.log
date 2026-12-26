@@ -1,0 +1,11 @@
+plb shape 1636 mux 136 of 150 attributes 275 LUT words 12
+pib shape 1420 mux 136 of 150 attributes 28 LUT words 0
+v07
+plb INIT!=0 14475 {'unique': 157820, 'different_descriptor': 16731} unmatched []
+pib INIT!=0 0 {'unique': 16003, 'different_descriptor': 1123} unmatched []
+led
+plb INIT!=0 60 {'unique': 405, 'different_descriptor': 81} unmatched []
+pib INIT!=0 0 {'unique': 11} unmatched []
+v06
+plb INIT!=0 14105 {'unique': 154025, 'different_descriptor': 12950} unmatched []
+pib INIT!=0 0 {'unique': 15451, 'different_descriptor': 881} unmatched []

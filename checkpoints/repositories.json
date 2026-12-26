@@ -1,0 +1,54 @@
+{
+  "repositories/Anlogic_AL3-10_Analyzing": [
+    "https://github.com/pecostm32/Anlogic_AL3-10_Analyzing.git",
+    "892333bec7b0af35ea86d1ac4ddf672276dce32f"
+  ],
+  "repositories/Anlogic_Doc_English": [
+    "https://github.com/kprasadvnsi/Anlogic_Doc_English.git",
+    "74712eb4cf235cb7d00410da011924ed94b0fe6d"
+  ],
+  "repositories/EG4S20BG256": [
+    "https://github.com/apprensemble/EG4S20BG256.git",
+    "8ee54f60ee4cf66d11ed0d8547aa89d6d17c7497"
+  ],
+  "repositories/FNIRSI_1014D_Firmware": [
+    "https://github.com/Donwulff/FNIRSI_1014D_Firmware.git",
+    "2d4d9db50636da4479b85778c283c60bdc0dde14"
+  ],
+  "repositories/NeoChen1024-prjtang": [
+    "https://github.com/NeoChen1024/prjtang.git",
+    "ff6573c4d953946efab5f8d7bd7a167e070e0658"
+  ],
+  "repositories/Tang_FPGA_Examples": [
+    "https://github.com/Lichee-Pi/Tang_FPGA_Examples.git",
+    "b1b18d4a448a2154d4ef13e57719653aeb8514ab"
+  ],
+  "repositories/hal": [
+    "https://github.com/emsec/hal.git",
+    "e79b8a8ac4893f6583b3865777a585653a18a82f"
+  ],
+  "repositories/mfkiwl-prjtang": [
+    "https://github.com/mfkiwl/prjtang.git",
+    "ff6573c4d953946efab5f8d7bd7a167e070e0658"
+  ],
+  "repositories/nextpnr": [
+    "https://github.com/YosysHQ/nextpnr.git",
+    "de88e260a2794c98be01448d290e695f5747bbb5"
+  ],
+  "repositories/pluribus": [
+    "https://github.com/awtoau/pluribus.git",
+    "1ceeb20c74a488006165758326a3c3f3f44f7259"
+  ],
+  "repositories/prjtang": [
+    "https://github.com/mmicko/prjtang.git",
+    "1d8b3c90aa2edb3fc53eec679f51a434a81a5cf4"
+  ],
+  "repositories/prjtang-doc": [
+    "https://github.com/mmicko/prjtang.git",
+    "19fbbe143938d61f87cb377b5c56ee08baa6ca9d"
+  ],
+  "repositories/yosys": [
+    "https://github.com/YosysHQ/yosys.git",
+    "792a22c398d562fbe7cfca49080e5c03ea26f6e9"
+  ]
+}

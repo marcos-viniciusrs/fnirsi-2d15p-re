@@ -1,0 +1,15 @@
+10000 Counter({1: 5001, 0: 4999}) [(4999, 0), (0, 1)]
+['x5y61.Q2', 'x2y62.Q3', 'x2y62.Q2', 'x2y62.Q1', 'x5y61.Q3', 'x1y63.Q5', 'x1y63.Q4', 'x2y62.Q0', 'x5y63.Q1', 'x5y63.Q0', 'x2y63.Q4', 'x2y63.Q7', 'x2y63.Q6', 'x2y63.Q5']
+Counter({(0, 1): 16382, (0, 0): 1, (1, 1): 1})
+[(0, (1, 0), (1, 0)), (4999, (5000, 1), (5000, 1)), (9999, (0, 0), (0, 1))]
+addresses 68 FFs 459 previous 384 new 75 only previous 0
+new bits [('0x3', 0), ('0x3', 1), ('0x3', 2), ('0x8', 1), ('0x9', 2), ('0xb', 1), ('0x13', 1), ('0x13', 2), ('0x16', 0), ('0x16', 1), ('0x16', 2), ('0x76', 0), ('0x76', 1), ('0x76', 2), ('0x78', 2), ('0x7c', 0), ('0x7c', 1), ('0x7c', 2), ('0x7c', 3), ('0x80', 0), ('0x80', 1), ('0x80', 2), ('0x81', 0), ('0x81', 1), ('0x81', 2), ('0x82', 0), ('0x82', 1), ('0x82', 2), ('0x82', 3), ('0x82', 4), ('0x82', 5), ('0x82', 6), ('0x82', 7), ('0x83', 0), ('0x83', 1), ('0x83', 2), ('0x84', 0), ('0x84', 1), ('0x84', 2), ('0x9a', 0), ('0x9a', 1), ('0x9a', 2), ('0x9c', 0), ('0x9c', 1), ('0x9c', 2), ('0x9c', 3), ('0x9c', 4), ('0x9c', 6), ('0x9d', 0), ('0x9d', 1), ('0x9d', 2), ('0x9e', 0), ('0x9e', 1), ('0x9e', 2), ('0x9e', 3), ('0x9e', 4), ('0x9f', 0), ('0x9f', 1), ('0x9f', 2), ('0xa0', 0)]
+TX signatures 52
+changed source counts 0 of 242 MCU R 0
+Counter({'seletor W': 68, 'assinatura distinta da modal': 53, 'sem correspondência': 5, 'assinatura modal': 5, 'direção aberta': 1})
+sem correspondência ['0x0C', '0x0D', '0x17', '0x97', '0x9B']
+assinatura modal ['0x2C', '0x2D', '0x39', '0x3A', '0x90']
+PASS B3: 32768 transitions
+verilog/b3_tb.v:17: $finish called at 65536000 (1ps)
+PASS SPI 1kHz FTW=0x0000866d AMP=0xa5
+PASS DDS 64-pt sine sweep: min=0 max=253 (expected 0..253)

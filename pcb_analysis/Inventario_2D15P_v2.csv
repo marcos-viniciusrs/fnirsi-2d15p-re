@@ -1,0 +1,567 @@
+﻿Placa;Ref;Identificacao;Face;X mm;Y mm;Rotacao graus;Footprint;Pads;Representacao;Evidencia;Observacao
+Principal;U1;EG4S20BG256 (Anlogic, 82231401222513);F;144.0;99.0;-135;BGA-256_17.0x17.0mm_Layout16x16_P1.0mm_Ball0.5mm_Pad0.4mm_NSMD;256;Footprint com pads;confirmado_foto_4K;A1 no vertice direito (F) confirmado por ponto laser + serigrafia. SDRAM interna 2Mx32 ativa.
+Principal;U2;Winbond W9864G6KH-6 (2510P, 64Mbit 4Mx16 SDRAM);F;118.838;85.371;180;TSOP-II-54_22.2x10.16mm_P0.8mm;54;Footprint com pads;confirmado_foto_4K;Controlador em aberto. 38 sinais SDR do MCU ausentes no LQFP100.
+Principal;U3;Synwit SWM341/34S candidato LQFP100;F;99.541;110.966;180;LQFP-100_14x14mm_P0.5mm;100;Footprint com pads;25 por lado em 00569 e 00899;Modelo exato aberto. Pinagem VET7/6 candidata.
+Principal;U4;"ADC Dual-8b QFP-48 CH2 (lixado; teardowns=""2515"", buses opostos)";F;159.644;83.041;45;LQFP-48_7x7mm_P0.5mm;48;Footprint com pads;QFP48 foto / canal candidato;Dois grupos de oito entradas por canal na FPGA. Ordem e continuidade em aberto.
+Principal;U5;"ADC Dual-8b QFP-48 CH1 (lixado; teardowns=""2515"", buses opostos)";F;160.043;115.66;-45;LQFP-48_7x7mm_P0.5mm;48;Footprint com pads;QFP48 foto / canal candidato;Dois grupos de oito entradas por canal na FPGA. Ordem e continuidade em aberto.
+Principal;J1;JTAG;F;127.475;118.604;90;PinHeader_1x06_P2.54mm_Vertical;6;Footprint com pads;serigrafia;Origem no 3V3. Ordem da esquerda para direita 3V3 TDI TDO TCK TMS GND
+Principal;Y1;Oscilador ativo 25.000 MHz (4 pinos SMD);F;126.619;97.022;0;Corpo_3.2x2.5;0;Contorno sem pads;confirmado_foto_4K;"Marcacao ""25.000 MHz"" nitida em frame_00899.png + resistor serie 22 ohm (220) -> U1 PLLs ED0101/ED0103."
+Principal;Y2;Cristal 12.000 MHz (SMD 4 pinos);F;105.795;96.71;0;Corpo_3.2x2.5;0;Contorno sem pads;confirmado_foto_4K;"Marcacao ""12.000 MHz"" nitida em frame_00899.png ao lado do MCU U3."
+Principal;SH1;Blindagem;F;199.265;108.813;0;Corpo_59x55;0;Contorno sem pads;visual;Interior oculto. Sem pads
+Principal;J101;Chicote vermelho;F;69.845;53.802;0;Corpo_21x6;0;Contorno sem pads;estimado;
+Principal;J102;Chicote multimetro;F;61.637;82.086;0;Corpo_6x12;0;Contorno sem pads;estimado;
+Principal;J103;USB-C ?;F;57.548;68.17;0;Corpo_7x8;0;Contorno sem pads;estimado;
+Principal;J104;FPC 6P Touch Capacitivo Goodix GT911;F;131.506;69.248;0;Corpo_6.8x4.1;0;Contorno sem pads;confirmado_foto_4K;Confirmado em boot I2C0 0x5D (regs 0x8040/0x8140): PA0=SDA, PA1=SCL, PA5=RST#, PD0=INT
+Principal;J105;Gancho de compensação (candidato);F;230.953;70.756;0;Corpo_8x7;0;Contorno sem pads;confirmado_foto_4K;Ligação com B3 pendente. Modelo B3 = CLK6/10000
+Principal;J106;3 furos;F;98.785;65.142;0;Corpo_6.7x1.8;0;Contorno sem pads;estimado;
+Principal;L101;Indutor ?;F;89.121;51.824;0;Corpo_9x9;0;Contorno sem pads;visual;Marcacao ou formato. Geometria estimada
+Principal;L102;1R5;F;72.38;68.17;0;Corpo_4.6x4.6;0;Contorno sem pads;visual;Marcacao ou formato. Geometria estimada
+Principal;L103;2R2;F;78.218;89.379;0;Corpo_3.9x3.9;0;Contorno sem pads;visual;Marcacao ou formato. Geometria estimada
+Principal;L104;2R2;F;117.79;58.727;0;Corpo_4.2x4.2;0;Contorno sem pads;visual;Marcacao ou formato. Geometria estimada
+Principal;L105;4R7;F;109.2;70.864;0;Corpo_3.9x3.9;0;Contorno sem pads;visual;Marcacao ou formato. Geometria estimada
+Principal;L106;2R2;F;102.148;130.466;0;Corpo_4.5x4.5;0;Contorno sem pads;visual;Marcacao ou formato. Geometria estimada
+Principal;C101;Polarizado ?;F;83.506;62.321;90;Corpo_4x2.8;2;Footprint com pads;estimado;
+Principal;C102;Polarizado ?;F;86.801;62.321;90;Corpo_4x2.8;2;Footprint com pads;estimado;
+Principal;U101;Nexperia 74HC595 (Shift Register 8b Front-End);F;112.607;129.068;0;TSSOP-16_4.4x5mm_P0.65mm;16;Footprint com pads;confirmado_foto_4K;Daisy-chain 16b comprovado no boot: PC8=SER, PC5=SRCLK, PC4=RCLK
+Principal;U102;Nexperia 74HC595 (Shift Register 8b Front-End);F;124.723;128.069;0;TSSOP-16_4.4x5mm_P0.65mm;16;Footprint com pads;confirmado_foto_4K;Daisy-chain 16b comprovado no boot: PC8=SER, PC5=SRCLK, PC4=RCLK
+Principal;U6;Winbond W25Q128JVSIQ (25Q128JVSQ 2441, 128Mbit SPI Flash);F;86.103;126.366;90;SOIC-8_3.9x4.9mm_P1.27mm;8;Footprint com pads;confirmado_foto_4K;Marcacao e datasheet confirmados em frame_01670.png. Conectada ao MCU U3.
+Principal;U103;CI sem codigo;F;107.652;52.923;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U104;CI sem codigo;F;111.339;50.062;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U105;CI sem codigo;F;113.668;54.569;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U106;CI sem codigo;F;112.994;58.617;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U107;CI sem codigo;F;113.116;70.971;180;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U108;CI sem codigo;F;116.563;68.385;180;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U109;CI sem codigo;F;121.557;69.464;180;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U110;CI sem codigo;F;124.617;68.601;180;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U111;CI sem codigo;F;75.281;89.168;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U112;CI sem codigo;F;97.846;129.667;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U113;SGMICRO SGM8091 (8091 CJL01, Op-Amp 350 MHz R2R);F;150.529;127.668;90;Corpo_2.8x1.6;0;Contorno sem pads;confirmado_foto_4K;Buffer de saida do DAC R-2R DDS (frame_02435.png + frame_00899.png).
+Principal;U114;CI pequeno ?;F;78.245;66.441;0;Corpo_2.6x1.6;0;Contorno sem pads;estimado;
+Principal;C103;Capacitor ?;F;79.499;63.19;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C104;Capacitor ?;F;89.618;63.949;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C105;Capacitor ?;F;106.394;49.18;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C106;Capacitor ?;F;108.322;49.18;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C107;Capacitor ?;F;114.116;49.621;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C108;Capacitor ?;F;110.538;52.923;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C109;Capacitor ?;F;119.009;54.679;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C110;Capacitor ?;F;120.93;54.569;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C111;Capacitor ?;F;110.113;58.399;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C112;Capacitor ?;F;120.763;57.962;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C113;Capacitor ?;F;111.239;66.981;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C114;Capacitor ?;F;113.254;66.981;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C115;Capacitor ?;F;119.424;68.385;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C116;Capacitor ?;F;127.17;69.679;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C117;Capacitor ?;F;109.008;76.761;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C118;Capacitor ?;F;112.064;76.761;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C119;Capacitor ?;F;119.017;76.547;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C120;Capacitor ?;F;118.98;94.413;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C121;Capacitor ?;F;120.646;94.308;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C122;Capacitor ?;F;108.293;96.71;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C123;Capacitor ?;F;94.312;99.0;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C124;Capacitor ?;F;89.77;117.59;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C125;Capacitor ?;F;95.19;129.468;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C126;Capacitor ?;F;104.399;134.641;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C127;Capacitor ?;F;106.125;134.641;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C128;Capacitor ?;F;146.563;120.628;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C129;Capacitor ?;F;147.672;127.968;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C130;Capacitor ?;F;153.633;136.621;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C131;Capacitor ?;F;77.584;68.493;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C132;Capacitor ?;F;77.414;72.154;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C133;Capacitor ?;F;72.138;91.375;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C134;Capacitor ?;F;72.213;93.053;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C135;Capacitor ?;F;74.958;91.375;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C136;Capacitor ?;F;75.03;93.053;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C137;Capacitor ?;F;74.999;94.727;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C138;Capacitor ?;F;71.877;94.831;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C139;Capacitor ?;F;107.914;55.227;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C140;Capacitor ?;F;114.268;52.264;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C141;Capacitor ?;F;116.1;66.008;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C142;Capacitor ?;F;116.61;71.187;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C143;Capacitor ?;F;121.836;66.549;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C144;Capacitor ?;F;122.022;72.584;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C145;Capacitor ?;F;124.965;71.294;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C146;Capacitor ?;F;125.179;62.103;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C147;Capacitor ?;F;125.201;64.058;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C148;Capacitor ?;F;102.773;100.558;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C149;Capacitor ?;F;102.628;99.0;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C150;Capacitor ?;F;86.93;107.478;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C151;Capacitor ?;F;86.994;109.224;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C152;Capacitor ?;F;87.257;113.521;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C153;Capacitor ?;F;111.64;107.478;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C154;Capacitor ?;F;111.519;111.58;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C155;Capacitor ?;F;94.374;126.366;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C156;Capacitor ?;F;108.577;126.767;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C157;Capacitor ?;F;98.192;134.245;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C158;Capacitor ?;F;98.054;136.325;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C159;Capacitor ?;F;94.91;136.325;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C160;Capacitor ?;F;154.515;126.667;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C161;Capacitor ?;F;154.503;128.469;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C162;Capacitor ?;F;166.103;101.698;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C163;Capacitor ?;F;166.057;105.006;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R101;Resistor ?;F;98.785;57.197;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R102;Resistor ?;F;98.823;58.617;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R103;Resistor ?;F;98.86;60.035;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R104;Resistor ?;F;77.331;70.11;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R105;Resistor ?;F;111.087;48.076;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R106;Resistor ?;F;110.691;60.689;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R107;Resistor ?;F;110.727;62.538;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R108;Resistor ?;F;110.764;64.383;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R109;Resistor ?;F;113.777;60.689;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R110;Resistor ?;F;113.81;62.538;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R111;Resistor ?;F;113.843;64.383;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R112;Resistor ?;F;113.377;73.657;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R113;Resistor ?;F;113.149;55.446;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R114;Resistor ?;F;122.862;96.293;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R115;Resistor ?;F;130.462;96.188;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R116;Resistor ?;F;106.474;99.0;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R117;Resistor ?;F;90.562;122.546;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R118;Resistor ?;F;90.63;124.458;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R119;Resistor ?;F;89.67;131.761;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R120;Resistor ?;F;89.624;133.252;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R121;Resistor ?;F;94.974;132.159;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R122;Resistor ?;F;95.037;134.046;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R123;Resistor ?;F;101.544;134.245;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R124;Resistor ?;F;101.7;136.127;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R125;Resistor ?;F;105.17;136.918;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R126;Resistor ?;F;149.416;125.162;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R127;Resistor ?;F;154.528;124.86;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R128;Resistor ?;F;154.592;130.266;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R129;Resistor ?;F;159.71;107.992;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R130;Resistor ?;F;166.079;103.457;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R131;Resistor ?;F;129.81;115.863;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R132;Resistor ?;F;131.661;115.863;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R133;Resistor ?;F;133.512;115.863;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R134;Resistor ?;F;87.918;117.489;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R135;Resistor ?;F;117.145;126.366;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R136;Resistor ?;F;120.797;124.86;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R137;Resistor ?;F;145.938;128.069;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R138;Resistor ?;F;71.073;88.642;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R139;Resistor ?;F;121.897;63.19;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z101;Passivo ?;F;93.663;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z102;Passivo ?;F;95.3;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z103;Passivo ?;F;96.937;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z104;Passivo ?;F;98.574;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z105;Passivo ?;F;100.211;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z106;Passivo ?;F;101.848;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z107;Passivo ?;F;103.485;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z108;Passivo ?;F;105.122;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z109;Passivo ?;F;106.759;123.452;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z110;Passivo ?;F;114.489;76.761;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z111;Passivo ?;F;116.382;76.547;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z112;Passivo ?;F;102.888;97.022;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z113;Passivo ?;F;99.78;97.543;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z114;Passivo ?;F;101.338;97.439;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z115;Passivo ?;F;119.259;124.559;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z116;Passivo ?;F;110.952;104.284;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z117;Passivo ?;F;112.506;104.284;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z118;Passivo ?;F;111.088;105.831;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z119;Passivo ?;F;112.64;105.831;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z120;Passivo ?;F;151.914;116.473;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z121;Passivo ?;F;153.14;117.692;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z122;Passivo ?;F;150.815;85.371;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z123;Passivo ?;F;151.973;84.313;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z124;Passivo ?;F;158.52;91.27;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z125;Passivo ?;F;157.361;92.424;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z126;Passivo ?;F;129.113;73.871;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z127;Passivo ?;F;116.359;93.576;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;TP101;Teste;F;78.134;94.936;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP102;Teste;F;111.046;98.896;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP103;Teste;F;116.177;64.275;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP104;Teste;F;116.201;52.703;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP105;Teste;F;119.772;63.19;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP106;Teste;F;123.193;64.817;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP107;Teste;F;127.149;67.63;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP108;Teste;F;116.004;72.906;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP109;Teste;F;134.073;73.55;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP110;Teste;F;135.341;73.55;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP111;Teste;F;136.282;93.785;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP112;Teste;F;134.934;95.04;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP113;Teste;F;153.227;85.265;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP114;Teste;F;157.696;89.904;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP115;Teste;F;155.654;111.273;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP116;Teste;F;157.836;109.532;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP117;Teste;F;86.327;116.168;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP118;Teste;F;116.823;114.132;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP119;Teste;F;117.731;113.01;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP120;Teste;F;118.884;114.234;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP121;Teste;F;119.793;113.112;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP122;Teste;F;93.047;135.236;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP123;Teste;F;127.634;133.053;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP124;Teste;F;151.662;125.664;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP125;Teste;F;152.453;130.266;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;Z128;Matriz SMD ?;F;137.678;109.224;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z129;Matriz SMD ?;F;136.919;109.983;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z130;Matriz SMD ?;F;136.16;110.741;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z131;Matriz SMD ?;F;135.402;111.5;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z132;Matriz SMD ?;F;138.256;109.802;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z133;Matriz SMD ?;F;137.497;110.561;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z134;Matriz SMD ?;F;136.738;111.319;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z135;Matriz SMD ?;F;135.98;112.078;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z136;Matriz SMD ?;F;138.834;110.38;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z137;Matriz SMD ?;F;138.075;111.139;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z138;Matriz SMD ?;F;137.316;111.897;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z139;Matriz SMD ?;F;136.558;112.656;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z140;Matriz SMD ?;F;139.412;110.958;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z141;Matriz SMD ?;F;138.653;111.717;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z142;Matriz SMD ?;F;137.895;112.475;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z143;Matriz SMD ?;F;137.136;113.234;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z144;Matriz SMD ?;F;139.99;111.536;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z145;Matriz SMD ?;F;139.231;112.295;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z146;Matriz SMD ?;F;138.473;113.053;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z147;Matriz SMD ?;F;137.714;113.812;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z148;Matriz SMD ?;F;140.568;112.114;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z149;Matriz SMD ?;F;139.809;112.873;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z150;Matriz SMD ?;F;139.051;113.632;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z151;Matriz SMD ?;F;138.292;114.39;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z152;Matriz SMD ?;F;141.146;112.692;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z153;Matriz SMD ?;F;140.387;113.451;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z154;Matriz SMD ?;F;139.629;114.21;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z155;Matriz SMD ?;F;138.87;114.968;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z156;Matriz SMD ?;F;141.724;113.27;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z157;Matriz SMD ?;F;140.965;114.029;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z158;Matriz SMD ?;F;140.207;114.788;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z159;Matriz SMD ?;F;139.448;115.546;45;Corpo_0.83x0.39;0;Contorno sem pads;estimado;Ilha junto ao BGA. Quantidade e populacao incertas
+Principal;Z160;Rede SMD ?;F;141.435;115.546;-45;Corpo_0.68x0.35;0;Contorno sem pads;estimado;
+Principal;Z161;Rede SMD ?;F;142.374;114.607;-45;Corpo_0.68x0.35;0;Contorno sem pads;estimado;
+Principal;Z162;SMD ?;F;154.549;119.629;0;Corpo_1.1x0.4;0;Contorno sem pads;estimado;
+Principal;Z163;SMD ?;F;154.549;120.134;0;Corpo_1.1x0.4;0;Contorno sem pads;estimado;
+Principal;Z164;SMD ?;F;154.549;120.64;0;Corpo_1.1x0.4;0;Contorno sem pads;estimado;
+Principal;Z165;SMD ?;F;154.549;121.146;0;Corpo_1.1x0.4;0;Contorno sem pads;estimado;
+Principal;Z166;SMD ?;F;154.549;121.652;0;Corpo_1.1x0.4;0;Contorno sem pads;estimado;
+Principal;Z167;SMD ?;F;154.549;122.158;0;Corpo_1.1x0.4;0;Contorno sem pads;estimado;
+Principal;Z168;SMD ?;F;154.549;122.663;0;Corpo_1.1x0.4;0;Contorno sem pads;estimado;
+Principal;Z169;SMD ?;F;154.549;123.169;0;Corpo_1.1x0.4;0;Contorno sem pads;estimado;
+Principal;TP126;Teste;B;142.158;96.507;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP127;Teste;B;141.363;97.519;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP128;Teste;B;146.926;97.591;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP129;Teste;B;149.058;99.65;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP130;Teste;B;154.296;98.314;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;C164;Capacitor ?;B;130.994;97.013;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C165;Capacitor ?;B;131.645;96.471;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C166;Capacitor ?;B;139.014;92.895;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C167;Capacitor ?;B;139.629;92.316;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C168;Capacitor ?;B;140.351;91.63;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C169;Capacitor ?;B;140.965;91.016;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C170;Capacitor ?;B;141.579;90.329;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C171;Capacitor ?;B;140.821;94.34;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C172;Capacitor ?;B;141.471;93.762;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C173;Capacitor ?;B;134.715;100.987;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C174;Capacitor ?;B;135.221;101.673;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C175;Capacitor ?;B;137.569;103.913;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C176;Capacitor ?;B;142.085;107.598;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C177;Capacitor ?;B;144.939;107.418;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C178;Capacitor ?;B;151.442;95.893;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C179;Capacitor ?;B;152.056;96.507;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C180;Capacitor ?;B;153.068;101.637;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C181;Capacitor ?;B;149.311;104.311;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C182;Capacitor ?;B;149.311;105.214;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C183;Capacitor ?;B;149.311;106.225;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R140;Resistor ?;B;156.97;98.964;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R141;Resistor ?;B;156.97;102.215;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R142;Resistor ?;B;152.49;102.974;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R143;Resistor ?;B;152.129;102.251;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z170;Passivo ?;B;143.061;97.519;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z171;Passivo ?;B;143.928;97.519;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z172;Passivo ?;B;144.686;97.519;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z173;Passivo ?;B;142.736;98.964;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z174;Passivo ?;B;145.192;98.964;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z175;Passivo ?;B;144.542;100.337;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z176;Passivo ?;B;143.747;100.951;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z177;Passivo ?;B;144.614;101.962;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z178;Passivo ?;B;147.54;99.686;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z179;Passivo ?;B;147.215;101.095;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z180;Passivo ?;B;148.046;101.095;90;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z181;Passivo ?;B;142.194;85.994;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z182;Passivo ?;B;142.194;86.825;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z183;Passivo ?;B;132.259;93.292;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z184;Passivo ?;B;132.873;92.714;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z185;Passivo ?;B;132.728;93.725;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z186;Passivo ?;B;131.934;94.159;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;SW101;Encoder rotativo;B;70.989;127.501;0;Corpo_12x12;0;Contorno sem pads;visual;Inclui eixo. Modelo e pinagem a medir
+Principal;SW102;Encoder rotativo;B;113.91;129.913;0;Corpo_12x12;0;Contorno sem pads;visual;Inclui eixo. Modelo e pinagem a medir
+Principal;SW103;Encoder rotativo;B;136.642;130.337;0;Corpo_12x12;0;Contorno sem pads;visual;Inclui eixo. Modelo e pinagem a medir
+Principal;SW104;Encoder rotativo;B;100.833;57.98;0;Corpo_12x12;0;Contorno sem pads;visual;Inclui eixo. Modelo e pinagem a medir
+Principal;J107;BNC Saida Gerador DDS (esquerda visto por tras);B;161.766;129.346;0;Corpo_11x10;0;Contorno sem pads;confirmado_foto_4K+bitstream;Alimentado por SGM8091 <- escada R-2R Z128..Z159 <- U1 Bank 0 (A14..F16).
+Principal;J108;BNC Canal 1 Osciloscopio (meio);B;186.041;129.832;0;Corpo_11x10;0;Contorno sem pads;confirmado_foto_4K;Entra no front-end blindado CH1 (HFD4/3-S -> KAQY214S -> ADA4817-1 -> 74HC4051 -> LMH6703 -> U5).
+Principal;J109;BNC Canal 2 Osciloscopio (direita);B;209.556;130.186;0;Corpo_11x10;0;Contorno sem pads;confirmado_foto_4K;Entra no front-end blindado CH2 (identico a CH1 -> U4).
+Principal;SW105;Contato teclado PCB;B;69.804;51.434;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW106;Contato teclado PCB;B;84.763;52.071;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW107;Contato teclado PCB;B;69.608;62.835;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW108;Contato teclado PCB;B;84.417;63.52;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW109;Contato teclado PCB;B;69.533;75.373;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW110;Contato teclado PCB;B;84.439;75.908;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW111;Contato teclado PCB;B;101.397;76.427;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW112;Contato teclado PCB;B;83.12;86.626;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW113;Contato teclado PCB;B;101.38;87.037;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW114;Contato teclado PCB;B;84.164;97.241;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW115;Contato teclado PCB;B;101.393;97.555;0;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;SW116;Contato teclado PCB;B;99.469;112.846;90;Corpo_4.1x5.7;0;Contorno sem pads;visual;Area de contato sob membrana
+Principal;J110;Bloco de contatos;B;87.484;46.434;0;Corpo_30x3.3;0;Contorno sem pads;estimado;
+Principal;L107;2R2;B;75.386;107.965;90;Corpo_4.2x4.2;0;Contorno sem pads;estimado;
+Principal;U115;CI sem codigo;B;80.276;105.66;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U116;CI sem codigo;B;103.775;110.962;180;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U117;CI sem codigo;B;183.741;119.422;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;U118;CI sem codigo;B;210.9;120.962;90;Corpo_2.8x1.6;0;Contorno sem pads;estimado;Encapsulamento candidato | Somente corpo
+Principal;R144;Resistor ?;B;97.295;76.145;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R145;Resistor ?;B;105.408;76.39;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R146;Resistor ?;B;97.242;86.656;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R147;Resistor ?;B;105.326;86.981;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R148;Resistor ?;B;97.109;97.066;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R149;Resistor ?;B;105.17;97.368;90;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R150;Resistor ?;B;83.228;107.785;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R151;Resistor ?;B;83.05;109.582;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R152;Resistor ?;B;93.719;110.283;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R153;Resistor ?;B;108.537;110.113;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R154;Resistor ?;B;108.414;111.793;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R155;Resistor ?;B;180.291;120.538;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;R156;Resistor ?;B;207.745;122.08;0;R_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C184;Capacitor ?;B;80.988;103.112;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C185;Capacitor ?;B;79.482;107.881;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C186;Capacitor ?;B;79.421;109.572;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C187;Capacitor ?;B;79.35;111.381;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C188;Capacitor ?;B;82.985;111.39;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C189;Capacitor ?;B;128.173;69.009;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C190;Capacitor ?;B;92.497;112.614;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C191;Capacitor ?;B;106.08;113.066;90;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C192;Capacitor ?;B;99.375;67.292;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C193;Capacitor ?;B;102.801;67.447;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C194;Capacitor ?;B;71.096;135.181;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C195;Capacitor ?;B;74.704;135.279;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C196;Capacitor ?;B;115.065;138.375;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C197;Capacitor ?;B;133.777;138.99;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C198;Capacitor ?;B;159.704;107.895;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C199;Capacitor ?;B;159.665;109.651;0;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C200;Capacitor ?;B;162.233;111.062;-45;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C201;Capacitor ?;B;162.186;119.063;45;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C202;Capacitor ?;B;154.886;118.267;-45;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C203;Capacitor ?;B;158.408;117.262;45;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;C204;Capacitor ?;B;160.203;114.869;45;C_0402_1005Metric;2;Footprint com pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z187;Passivo ?;B;78.612;54.385;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z188;Passivo ?;B;93.449;63.835;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z189;Passivo ?;B;88.956;67.852;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z190;Passivo ?;B;70.673;81.709;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z191;Passivo ?;B;68.45;84.524;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z192;Passivo ?;B;68.31;85.707;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z193;Passivo ?;B;71.31;85.828;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z194;Passivo ?;B;62.601;93.013;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z195;Passivo ?;B;62.669;95.222;-45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z196;Passivo ?;B;67.203;99.939;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z197;Passivo ?;B;69.022;98.893;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z198;Passivo ?;B;71.88;104.692;45;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z199;Passivo ?;B;73.146;103.503;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z200;Passivo ?;B;93.749;102.346;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z201;Passivo ?;B;98.406;102.736;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z202;Passivo ?;B;94.401;112.791;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z203;Passivo ?;B;107.947;113.58;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z204;Passivo ?;B;95.203;98.533;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z205;Passivo ?;B;165.174;64.648;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z206;Passivo ?;B;165.148;66.249;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z207;Passivo ?;B;165.122;67.856;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z208;Passivo ?;B;165.095;69.468;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z209;Passivo ?;B;173.056;93.298;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z210;Passivo ?;B;173.047;94.465;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z211;Passivo ?;B;176.185;100.031;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z212;Passivo ?;B;189.411;102.778;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z213;Passivo ?;B;191.83;102.223;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z214;Passivo ?;B;191.839;103.082;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z215;Passivo ?;B;173.741;114.213;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z216;Passivo ?;B;173.731;115.541;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z217;Passivo ?;B;199.947;115.313;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z218;Passivo ?;B;199.971;116.633;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z219;Passivo ?;B;202.612;101.128;90;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z220;Passivo ?;B;200.295;89.762;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z221;Passivo ?;B;200.314;90.702;0;Corpo_1.36x0.68;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z222;Passivo ?;B;150.656;116.897;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z223;Passivo ?;B;149.744;117.989;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z224;Passivo ?;B;151.72;117.94;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z225;Passivo ?;B;150.809;119.034;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z226;Passivo ?;B;155.093;114.587;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z227;Passivo ?;B;156.389;115.076;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z228;Passivo ?;B;157.224;116.553;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z229;Passivo ?;B;158.604;113.482;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z230;Passivo ?;B;160.038;112.423;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z231;Passivo ?;B;159.636;110.973;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z232;Passivo ?;B;158.213;111.587;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z233;Passivo ?;B;154.337;118.361;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z234;Passivo ?;B;158.94;84.83;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z235;Passivo ?;B;160.848;84.387;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z236;Passivo ?;B;163.081;83.228;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z237;Passivo ?;B;157.646;85.93;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z238;Passivo ?;B;160.169;86.558;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z239;Passivo ?;B;156.766;87.26;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z240;Passivo ?;B;159.272;88.837;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z241;Passivo ?;B;162.547;89.18;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z242;Passivo ?;B;156.379;89.989;-45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z243;Passivo ?;B;158.024;92.282;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z244;Passivo ?;B;159.389;93.08;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z245;Passivo ?;B;153.282;86.697;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z246;Passivo ?;B;152.293;87.816;45;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z247;Passivo ?;B;217.115;102.522;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z248;Passivo ?;B;217.154;103.588;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z249;Passivo ?;B;215.672;102.787;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;Z250;Passivo ?;B;215.713;103.961;0;Corpo_1.0x0.5;0;Contorno sem pads;visual;Tipo e tamanho por aparencia. Valor desconhecido
+Principal;D101;Diodo ?;B;186.96;117.972;90;Corpo_3.6x1.8;2;Footprint com pads;estimado;
+Principal;D102;Diodo ?;B;213.152;118.388;90;Corpo_3.6x1.8;2;Footprint com pads;estimado;
+Principal;X101;Ilha SMD ?;B;190.612;107.137;0;Corpo_2.9x2.9;0;Contorno sem pads;incerto;Aparentemente sem componente
+Principal;X102;Ilha SMD ?;B;216.633;106.455;0;Corpo_2.9x2.9;0;Contorno sem pads;incerto;Aparentemente sem componente
+Principal;H101;Furo referencia;B;122.654;102.728;0;Corpo_2.3x2.3;0;Contorno sem pads;visual;Centro estimado sem furacao
+Principal;H102;Furo referencia;B;148.874;131.381;0;Corpo_2.3x2.3;0;Contorno sem pads;visual;Centro estimado sem furacao
+Principal;H103;Furo referencia;B;120.186;50.256;0;Corpo_2.3x2.3;0;Contorno sem pads;visual;Centro estimado sem furacao
+Principal;H104;Furo referencia;B;60.278;46.648;0;Corpo_2.3x2.3;0;Contorno sem pads;visual;Centro estimado sem furacao
+Principal;TP131;Pad conector;B;88.505;91.605;0;TP_1.35;1;Footprint com pads;estimado;
+Principal;TP132;Pad conector;B;91.157;91.708;0;TP_1.35;1;Footprint com pads;estimado;
+Principal;TP133;Pad conector;B;93.695;91.806;0;TP_1.35;1;Footprint com pads;estimado;
+Principal;TP134;Pad conector;B;96.23;91.905;0;TP_1.35;1;Footprint com pads;estimado;
+Principal;TP135;Pad conector;B;88.476;94.221;0;TP_1.35;1;Footprint com pads;estimado;
+Principal;TP136;Pad conector;B;91.025;94.318;0;TP_1.35;1;Footprint com pads;estimado;
+Principal;TP137;Pad conector;B;93.68;94.42;0;TP_1.35;1;Footprint com pads;estimado;
+Principal;Z251;Passivo ?;F;212.623;76.547;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z252;Passivo ?;F;217.27;76.334;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z253;Passivo ?;F;217.199;77.936;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z254;Passivo ?;F;221.794;76.547;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z255;Passivo ?;F;221.723;78.042;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z256;Passivo ?;F;212.87;68.062;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z257;Passivo ?;F;212.772;70.433;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z258;Passivo ?;F;217.884;69.679;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z259;Passivo ?;F;217.817;71.187;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z260;Passivo ?;F;217.759;72.476;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z261;Passivo ?;F;208.406;76.547;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z262;Passivo ?;F;210.409;76.547;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z263;Passivo ?;F;197.034;79.428;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z264;Passivo ?;F;200.191;79.428;0;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z265;Passivo ?;F;208.573;69.572;90;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z266;Passivo ?;F;210.433;68.062;90;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z267;Passivo ?;F;215.536;70.11;90;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z268;Passivo ?;F;220.193;70.11;90;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;Z269;Passivo ?;F;221.674;70.11;90;Corpo_1.5x0.72;0;Contorno sem pads;estimado;
+Principal;U119;CI ou transistor ?;F;208.836;73.657;0;Corpo_2.8x1.6;0;Contorno sem pads;incerto;
+Principal;U120;CI ou transistor ?;F;213.06;73.657;0;Corpo_2.8x1.6;0;Contorno sem pads;incerto;
+Principal;U121;CI ou transistor ?;F;218.234;73.657;0;Corpo_2.8x1.6;0;Contorno sem pads;incerto;
+Principal;U122;CI ou transistor ?;F;222.458;73.657;0;Corpo_2.8x1.6;0;Contorno sem pads;incerto;
+Principal;TP138;Teste;F;210.489;66.657;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP139;Teste;F;210.623;73.871;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Principal;TP140;Teste;F;220.895;75.478;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Multimetro;U1;CI multimetro ?;F;157.667;111.667;-90;LQFP-64_10x10mm_P0.5mm;64;Footprint com pads;estimado;Marcacao removida. 16 terminais por lado
+Multimetro;U2;CI 5 pinos ?;F;148.048;110.619;90;SOT-23-5;5;Footprint com pads;estimado;
+Multimetro;U3;Synwit SWM341ZET6 (Cortex-M33 150MHz, 110 pinos decodificados);F;131.952;115.048;0;LQFP-144 (36p/lado, 20x20mm);144;Footprint com pads;Foto 4K (36p/lado) + Emulacao FW + SDK SWM341_Lib;"Corrigido de LQFP-100 para LQFP-144; 39p SDRAMC->U2, 20p LCDC 480x272 RGB565, GT911 I2C0, 74HC595 PC8/5/4, SPI0 PM2..5, UART3/2"
+Multimetro;T1;VPT 85BB-02A;F;139.0;114.095;0;Corpo_8.2x6.7;0;Contorno sem pads;marcacao;6 terminais. Funcao nao confirmada
+Multimetro;S1;HFD4/3-LS;F;135.143;104.714;0;Corpo_10.5x6.7;0;Contorno sem pads;marcacao;Rele. Geometria aproximada
+Multimetro;Y1;8.000 ?;F;170.0;110.571;90;Corpo_3.7x2.9;0;Contorno sem pads;visual;Leitura parcial do cristal
+Multimetro;J1;M3 M2 M1 M0 GND VDD VPP;F;170.095;118.238;0;Teste_7x2mm;7;Footprint com pads;serigrafia;Passo estimado. Pads de teste superficiais na foto
+Multimetro;J2;V/R;F;117.286;96.143;0;Corpo_3.6x1.5;0;Contorno sem pads;serigrafia;Terminal do bloco frontal
+Multimetro;J3;mA;F;153.333;96.714;0;Corpo_3.6x1.5;0;Contorno sem pads;serigrafia;Terminal do bloco frontal
+Multimetro;J4;A;F;171.952;96.857;0;Corpo_3.6x1.5;0;Contorno sem pads;serigrafia;Terminal do bloco frontal
+Multimetro;J5;COM;F;135.286;96.476;0;Corpo_3.6x1.5;0;Contorno sem pads;serigrafia;Terminal do bloco frontal
+Multimetro;P1;Chicote;F;125.429;110.81;0;Corpo_5.2x12.6;0;Contorno sem pads;estimado;
+Multimetro;F1;1 A;F;156.429;91.905;0;Corpo_12.5x4.7;0;Contorno sem pads;marcacao;Fusivel e suporte
+Multimetro;F2;10 A;F;170.0;91.905;0;Corpo_12.5x4.7;0;Contorno sem pads;marcacao;Fusivel e suporte
+Multimetro;D2;M7;F;160.095;99.286;0;Corpo_5.4x2.55;2;Footprint com pads;marcacao;
+Multimetro;D3;M7;F;160.048;96.048;0;Corpo_5.4x2.55;2;Footprint com pads;marcacao;
+Multimetro;D5;M7;F;165.429;97.714;90;Corpo_5.4x2.55;2;Footprint com pads;marcacao;
+Multimetro;D6;M7;F;170.333;103.619;90;Corpo_5.4x2.55;2;Footprint com pads;marcacao;
+Multimetro;D7;M7;F;173.619;103.619;90;Corpo_5.4x2.55;2;Footprint com pads;marcacao;
+Multimetro;D1;Diodo ?;F;143.476;109.714;0;Corpo_3.3x1.6;2;Footprint com pads;estimado;
+Multimetro;D4;A4 ?;F;145.429;115.333;90;Corpo_3.3x1.6;2;Footprint com pads;incerto;Confirmar referencia e tipo
+Multimetro;Q5;Transistor ?;F;141.952;102.238;0;Corpo_2.7x1.4;0;Contorno sem pads;estimado;
+Multimetro;Q6;Transistor ?;F;145.095;102.238;0;Corpo_2.7x1.4;0;Contorno sem pads;estimado;
+Multimetro;R1;Resistor ?;F;121.476;94.714;90;Corpo_3.7x1.55;2;Footprint com pads;visual;
+Multimetro;R2;Resistor ?;F;121.952;90.286;90;Corpo_3.7x1.55;2;Footprint com pads;visual;
+Multimetro;R3;Resistor ?;F;125.286;89.048;0;Corpo_3.7x1.55;2;Footprint com pads;visual;
+Multimetro;R4;Resistor ?;F;128.381;90.476;90;Corpo_3.7x1.55;2;Footprint com pads;visual;
+Multimetro;R7;Resistor ?;F;121.286;99.762;0;Corpo_3.7x1.55;2;Footprint com pads;visual;
+Multimetro;R11;Resistor ?;F;125.714;99.762;0;Corpo_3.7x1.55;2;Footprint com pads;visual;
+Multimetro;R21;Resistor ?;F;128.095;94.667;90;Corpo_3.7x1.55;2;Footprint com pads;visual;
+Multimetro;R17;Resistor ?;F;162.905;88.095;0;Corpo_6.5x2.9;2;Footprint com pads;visual;
+Multimetro;R18;R010 F;F;153.571;87.524;0;Corpo_8.0x2.9;2;Footprint com pads;marcacao;
+Multimetro;PT1;Disco verde PTC ?;F;123.381;96.905;0;Corpo_5.1x4.6;0;Contorno sem pads;incerto;
+Multimetro;R15;000;F;148.19;102.81;0;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;R22;1001;F;151.238;102.333;90;R_1206_3216Metric;2;Footprint com pads;visual;
+Multimetro;R16;470 ?;F;149.381;114.619;90;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;R6;R ?;F;165.571;109.905;90;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C18;Capacitor ?;F;131.333;112.429;0;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C15;Capacitor ?;F;146.143;107.571;0;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C16;Capacitor ?;F;149.381;107.762;0;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C17;Capacitor ?;F;147.286;114.429;90;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C11;Capacitor ?;F;154.81;103.333;0;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C12;Capacitor ?;F;154.81;101.667;0;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C9;Capacitor ?;F;158.048;103.429;90;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C8;Capacitor ?;F;160.857;103.762;0;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C6;Capacitor ?;F;163.571;104.381;90;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C5;Capacitor ?;F;165.619;106.19;90;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C2;Capacitor ?;F;167.476;109.048;90;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;C3;Capacitor ?;F;167.476;112.19;90;C_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;H1;Furo;F;144.714;83.857;0;Corpo_2.1x2.1;0;Contorno sem pads;estimado;
+Multimetro;C1;Capacitor ?;B;163.452;108.105;90;C_0603_1608Metric;2;Footprint com pads;visual;Conferir referencia
+Multimetro;C7;Capacitor ?;B;159.882;107.93;90;C_0603_1608Metric;2;Footprint com pads;visual;Conferir referencia
+Multimetro;C4;Capacitor ?;B;158.125;107.93;90;C_0603_1608Metric;2;Footprint com pads;visual;Conferir referencia
+Multimetro;C10;Capacitor ?;B;156.369;107.871;90;C_0603_1608Metric;2;Footprint com pads;visual;Conferir referencia
+Multimetro;C13;Capacitor ?;B;154.669;107.813;90;C_0603_1608Metric;2;Footprint com pads;visual;Conferir referencia
+Multimetro;C14;Capacitor ?;B;152.969;107.696;90;C_0603_1608Metric;2;Footprint com pads;visual;Conferir referencia
+Multimetro;C20;Capacitor ?;B;142.429;113.705;0;C_0603_1608Metric;2;Footprint com pads;visual;Conferir referencia
+Multimetro;C19;Capacitor ?;B;131.322;112.13;90;C_0603_1608Metric;2;Footprint com pads;visual;Conferir referencia
+Multimetro;R5;Resistor ?;B;161.582;109.855;90;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;R8;Resistor ?;B;134.722;102.33;0;Corpo_1.55x0.8;0;Contorno sem pads;visual;
+Multimetro;R9;Resistor ?;B;131.945;102.213;0;Corpo_1.55x0.8;0;Contorno sem pads;visual;
+Multimetro;R10;Resistor ?;B;129.395;102.855;90;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;R12;Resistor ?;B;145.375;105.305;0;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;R13;Resistor ?;B;141.975;106.88;0;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;R14;Resistor ?;B;142.712;104.313;90;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;R19;Resistor ?;B;143.902;115.98;0;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;R20;Resistor ?;B;131.322;115.046;0;R_0603_1608Metric;2;Footprint com pads;visual;
+Multimetro;Q1;Transistor ?;B;131.322;104.896;0;Corpo_2.7x1.4;0;Contorno sem pads;estimado;
+Multimetro;Q2;Transistor ?;B;134.495;104.721;0;Corpo_2.7x1.4;0;Contorno sem pads;estimado;
+Multimetro;Q3;Transistor ?;B;140.502;103.846;0;Corpo_2.7x1.4;0;Contorno sem pads;estimado;
+Multimetro;Q4;Transistor ?;B;137.499;103.73;0;Corpo_2.7x1.4;0;Contorno sem pads;estimado;
+Multimetro;U4;"ADC Dual-8b QFP-48 CH2 (lixado; teardowns=""2515"", buses opostos)";B;137.045;111.43;0;SOIC-8_3.9x4.9mm_P1.27mm;8;Footprint com pads;estimado;"2x8b em lados opostos via R-packs 4x -> U1 Bank 3 (CH2); classe AD9288/RS1506S 250/500 MSa/s"
+Multimetro;U32;CI 4 pinos ?;B;136.762;115.455;0;Corpo_3.8x1.9;0;Contorno sem pads;estimado;
+Multimetro;TP101;RX;B;129.112;107.405;0;TP_0.94;1;Footprint com pads;serigrafia;
+Multimetro;TP102;4V2;B;131.379;108.63;0;TP_0.94;1;Footprint com pads;serigrafia;
+Multimetro;TP103;TX;B;132.569;109.563;0;TP_0.94;1;Footprint com pads;serigrafia;
+Multimetro;TP104;EN;B;128.885;112.13;0;TP_0.94;1;Footprint com pads;serigrafia;
+Multimetro;TP105;3V3;B;132.512;113.238;0;TP_0.94;1;Footprint com pads;serigrafia;
+Multimetro;TP106;GND;B;127.412;116.155;0;TP_0.94;1;Footprint com pads;serigrafia;
+Alimentacao;L1;2R2;F;146.718;97.625;0;Corpo_7.2x7.2;0;Contorno sem pads;marcacao;
+Alimentacao;U2;CI QFN ?;F;147.75;106.25;0;Corpo_4.2x4.2;0;Contorno sem pads;incerto;Codigo ilegivel
+Alimentacao;J1;BAT;F;139.518;87.938;0;Corpo_8.2x4.3;0;Contorno sem pads;estimado;
+Alimentacao;J2;Ventoinha ?;F;148.335;88.062;0;Corpo_8.1x4.3;0;Contorno sem pads;estimado;
+Alimentacao;J3;Chicote;F;143.975;113.438;0;Corpo_14x4;0;Contorno sem pads;estimado;
+Alimentacao;D1;Potencia ?;F;149.235;102.75;0;Corpo_3.4x2.1;2;Footprint com pads;estimado;
+Alimentacao;C1;Capacitor ?;F;149.31;93.688;0;C_0402_1005Metric;2;Footprint com pads;estimado;
+Alimentacao;C9;Capacitor ?;F;142.71;95.875;90;C_0402_1005Metric;2;Footprint com pads;estimado;
+Alimentacao;C5;Capacitor ?;F;144.412;104.062;90;C_0402_1005Metric;2;Footprint com pads;estimado;
+Alimentacao;C6;Capacitor ?;F;152.312;106.25;90;C_0402_1005Metric;2;Footprint com pads;estimado;
+Alimentacao;C8;Capacitor ?;F;151.062;106.25;90;C_0402_1005Metric;2;Footprint com pads;estimado;
+Alimentacao;C101;Polarizado ?;F;141.87;104.562;90;Corpo_3.1x2.4;2;Footprint com pads;estimado;
+Alimentacao;R1;Resistor ?;F;139.688;100.0;0;R_0402_1005Metric;2;Footprint com pads;estimado;
+Alimentacao;R11;Resistor ?;F;146.202;109.75;90;R_0402_1005Metric;2;Footprint com pads;estimado;
+Alimentacao;R13;Resistor ?;F;147.452;109.75;90;R_0402_1005Metric;2;Footprint com pads;estimado;
+Alimentacao;TP101;Teste;F;139.977;97.875;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Alimentacao;TP102;Teste;F;140.028;102.25;0;TP_0.94;1;Footprint com pads;visual;Funcao desconhecida
+Alimentacao;H101;Fixacao;F;140.02;94.25;0;Corpo_2.2x2.2;0;Contorno sem pads;estimado;
+Alimentacao;H102;Fixacao;F;139.395;106.75;0;Corpo_2.2x2.2;0;Contorno sem pads;estimado;
+Principal;J_TFT_40P;"FPC 40P 0.5mm TFT 4.3"" 480x272 RGB";F;148.5;69.5;0;FPC_40P_P0.5mm;40;Footprint;confirmado_foto_4K;"Recebe overlay RGB+sync (26 outs) + DCLK (K2<-P16) de U1; origem UI 480x272 RGB565 em U3 (FB 0x80000000)"
+Principal;J_SWD;Header SWD 1x4 (3V3 DIO GND CLK);F;92.5;87.7;0;PinHeader_1x04_P2.54mm;4;Footprint;confirmado_foto_4K;Serigrafia 3V3/DIO/GND/CLK visivel em frame_00899.png e frame_01659.png ao lado de U3.
+Principal;J_UART;Header UART 1x3 (TX RX GND);F;91.5;91.0;0;PinHeader_1x03_P2.54mm;3;Footprint;confirmado_foto_4K;Serigrafia TX/RX/GND logo abaixo de J_SWD em frame_00899.png.
+Principal;K201;Hongfa HFD4/3-S (Rele sinal 3V CH1);F;192.0;120.5;0;Relay_HFD4_3S;8;Footprint;confirmado_foto_4K;Rele de acoplamento/atenuador CH1 dentro da blindagem SH1 (frame_02169.png).
+Principal;K202;Hongfa HFD4/3-S (Rele sinal 3V CH2);F;216.0;120.5;0;Relay_HFD4_3S;8;Footprint;confirmado_foto_4K;Rele de acoplamento/atenuador CH2 dentro da blindagem SH1 (frame_02169.png).
+Principal;U201;Cosmo KAQY214S (PhotoMOS SSR 400V CH1);F;180.5;121.0;0;SOP-4;4;Footprint;confirmado_foto_4K;Marcacao cosmo Y214S J50 + datasheet em frame_02185.png.
+Principal;U202;Cosmo KAQY214S (PhotoMOS SSR 400V CH2);F;204.5;121.0;0;SOP-4;4;Footprint;confirmado_foto_4K;Segundo PhotoMOS SSR simetrico para CH2 (frame_02185.png).
+Principal;U203;Analog Devices ADA4817-1 (1 GHz FastFET Op-Amp CH1);F;199.5;103.5;0;LFCSP-8_3x3mm;8;Footprint;confirmado_foto_4K;Marcacao 4817-1 ARD2 #126 + datasheet em frame_02222.png.
+Principal;U204;Analog Devices ADA4817-1 (1 GHz FastFET Op-Amp CH2);F;223.5;103.5;0;LFCSP-8_3x3mm;8;Footprint;confirmado_foto_4K;Segundo ADA4817-1 simetrico para CH2 (frame_02222.png).
+Principal;U205;Nexperia 74HC4051 (Mux Analogico 8:1 CH1);F;199.0;91.5;0;TSSOP-16;16;Footprint;confirmado_foto_4K;Marcacao HC4051 S290026 YXD24 39F + datasheet em frame_02285.png.
+Principal;U206;Nexperia 74HC4051 (Mux Analogico 8:1 CH2);F;223.0;91.5;0;TSSOP-16;16;Footprint;confirmado_foto_4K;Segundo 74HC4051 simetrico para CH2 (frame_02285.png).
+Principal;U207;TI/NS LMH6703 (1.2 GHz Driver ADC CH1);F;181.5;95.5;0;SOT-23-6;6;Footprint;confirmado_foto_4K;Marcacao 45RR LMH67 03MA + datasheet em frame_02251.png.
+Principal;U208;TI/NS LMH6703 (1.2 GHz Driver ADC CH2);F;206.0;95.5;0;SOT-23-6;6;Footprint;confirmado_foto_4K;Segundo LMH6703 simetrico para CH2 (frame_02251.png).
+Principal;U209;RUNIC RS621/RS622 (7 MHz R2R Op-Amp Offset CH1);F;190.5;87.0;0;SOT-23-5;5;Footprint;confirmado_foto_4K;Marcacao 621 L513A + datasheet em frame_02229.png.
+Principal;U210;RUNIC RS621/RS622 (7 MHz R2R Op-Amp Offset CH2);F;214.5;87.0;0;SOT-23-5;5;Footprint;confirmado_foto_4K;Segundo RS621/622 simetrico para CH2 (frame_02229.png).
+Principal;U211;NXA / TLV3501 candidato;F;184.5;82.5;0;SOT-23-6;6;Footprint;confirmado_foto_4K;Funcao de trigger analogico nao demonstrada
+Principal;U212;NXA / TLV3501 candidato;F;208.5;82.5;0;SOT-23-6;6;Footprint;confirmado_foto_4K;Funcao de trigger analogico nao demonstrada
+Principal;U213;Regulador DC-DC Buck SOT-23-6 (marcacao LDHNA, junto a L103/L106);F;101.0;130.5;90;SOT-23-6;6;Footprint;confirmado_foto_4K;Marcacao LDHNA visivel em frame_00899.png junto aos indutores 2R2.
+Principal;U214;SGMICRO SGM3204YN6G/TR (SL6TA, inversor -5V);F;123.0;70.5;0;SOT-23-6;6;Footprint;confirmado_foto_4K;Charge-pump voltage inverter gerando trilho -5V analogico
+Principal;TP_P5V;Ponto de teste +5V (serigrafado);F;174.5;64.0;0;TP_1.0;1;Footprint;confirmado_foto_4K;Serigrafia +5V ao lado do conector FPC 40 pinos (frame_00569.png).
+Principal;TP_N5V;Ponto de teste -5V (serigrafado);F;187.5;73.0;0;TP_1.0;1;Footprint;confirmado_foto_4K;Serigrafia -5V na area analogica (frame_00569.png).
+Principal;TP_P3V;Ponto de teste +3V (serigrafado);F;177.0;75.0;0;TP_1.0;1;Footprint;confirmado_foto_4K;Serigrafia +3V na area analogica (frame_00569.png).
+Principal;TP_REF;Ponto de teste REF (serigrafado);F;191.0;75.5;0;TP_1.0;1;Footprint;confirmado_foto_4K;Serigrafia REF junto ao buffer de referencia (frame_00569.png).
+2D15P_MAIN_V1.0;U_CP1;HX4004 / PS3120A (HX=JE, Charge Pump +5V);F;116.0;48.0;0;SOT-23-6;6;IC;Foto 4K + Datasheet;2x em paralelo prox. SL6TA (SGM3204YN6G)
+2D15P_MAIN_V1.0;Q_PNP1;S8550 (2TY, PNP 25V 500mA);F;158.0;128.0;0;SOT-23;3;Q;Foto 4K + Datasheet;Controle/polarizacao analogica prox. +3V/-5V
+2D15P_MAIN_V1.0;Q_NPN1;S9013 / S8050 (J3V/J3Y, NPN 25V 500mA);F;162.0;128.0;0;SOT-23;3;Q;Foto 4K + Datasheet;Complementar a 2TY (S8550) prox. +3V/-5V/REF

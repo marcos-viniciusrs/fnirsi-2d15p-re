@@ -1,0 +1,24 @@
+# Tabela de Barramentos Reconstruídos — FNIRSI 2D15P (FPGA v0.7)
+
+| Barramento | Largura | Direção | Origem | Destino | Domínio de Clock | Evidência | Confiança | Notas |
+|---|---|---|---|---|---|---|---|---|
+| MCU_SPI0 | 4 (1+1+1+1) | IN/OUT | U3 SWM341 SPI0 | U1 Bank0 (C7/B6/D5 + SCLK) | CLK7_SPI_SCLK + CLK2_SPI_STROBE | bitstream+MCU | alta | SPI Mode 3 MSB-first; 68 write regs + decoded read mux; CS_N=x31y0.Q1, MOSI=x29y0.Q1, MISO=x36y0.A0 |
+| SPI_RX_BYTE | 8 | INTERNAL | SPI RX shift reg (x22y6..x15y49) | 68 SPI write register banks (459 FFs) | CLK2_SPI_STROBE (M_0_6_24_29/L_5_7_18) | bitstream | alta | SHIFT_Q direct and buffered paths |
+| DDS_FTW | 31 | INTERNAL | SPI regs 0x10..0x13 | Phase accum x5y11.LE4..x5y14.LE7 | CLK5_DDS (62.5 MHz) | bitstream+MCU | alta | 31-bit phase increment; f_out = FTW * 62.5 MHz / 2^31 matches MCU formula to 0.15% |
+| DDS_ROM_ADDR | 10 | INTERNAL | Phase accum [30:21] (1-cycle pipe) | x8y27.EMB3 ADDRA[12:3] | CLK5_DDS (62.5 MHz) | bitstream | alta | 1024-entry sine ROM ED 0x002B |
+| DDS_ROM_DATA | 8 (of 9) | INTERNAL | x8y27.EMB3 DOA[7:0] | Waveform shaper -> DSP x16y13..14 Port A | CLK5_DDS (62.5 MHz) | bitstream | alta | Multiplied by 8-bit amplitude reg 0x15 in MULT18 DSP |
+| DDS_DAC_OUT | 8 | OUT | DSP x16y14..15 P[15:8] -> 8 FFs | U1 Bank0 (A14,B14,B15,B16,C15,C16,E16,F16) | CLK5_DDS (62.5 MHz) | bitstream+datasheet | alta | 8-bit parallel DAC output next to SMD resistor matrix Z128..Z159 |
+| ADC_CH1A_DATA | 8 | IN | U5? Dual-8b ADC Port A (Bank0 y=0) | DISRAM FIFO x18y47 + x17y48 (16x8) | CLK0_MAIN_SYS (125 MHz) | bitstream | grupo lógico / CI candidato | 8 parallel inputs -> MC1_DISRAM 16x8 FIFO |
+| ADC_CH1B_DATA | 8 | IN | U5? Dual-8b ADC Port B (Bank0 y=0) | DISRAM FIFO x29y45 + x30y46 (16x8) | CLK0_MAIN_SYS (125 MHz) | bitstream | grupo lógico / CI candidato | 8 parallel inputs -> MC1_DISRAM 16x8 FIFO (2x interleaved CH1 = 16b/clk) |
+| ADC_CH2A_DATA | 8 | IN | U4? Dual-8b ADC Port A (Bank3 x=40) | DISRAM FIFO x37y53 + x37y54 (16x8) | CLK8_SDRAM_CH2 (125 MHz ph) -> CLK0_MAIN_SYS | bitstream | grupo lógico / CI candidato | 8 parallel inputs -> MC1_DISRAM 16x8 async CDC FIFO |
+| ADC_CH2B_DATA | 8 | IN | U4? Dual-8b ADC Port B (Bank3 x=40) | DISRAM FIFO x36y58 + x37y59 (16x8) | CLK8_SDRAM_CH2 (125 MHz ph) -> CLK0_MAIN_SYS | bitstream | grupo lógico / CI candidato | 8 parallel inputs -> MC1_DISRAM 16x8 async CDC FIFO (2x interleaved CH2 = 16b/clk) |
+| CAL_DSP_BUS | 16+16 (multi-ch) | INTERNAL | ADC FIFOs + SPI cal regs 0x76..0x85, 0x9C..0xA3 | DSP_C03 (x16y40..57 MULT18) | CLK0_MAIN_SYS (125 MHz) | bitstream | alta | Real-time vertical gain/offset calibration multipliers |
+| INT_SDRAM_DQ | 32 | INOUT | U1 SDRAM Controller (x=0/x=40 OE=x23y61.Q6) | EG_PHY_SDRAM_2M_32 (stacked die) | CLK0_MAIN_SYS / CLK8_SDRAM_CH2 (125 MHz) | bitstream+datasheet | alta | 32-bit internal 64-Mbit (2M x 32) SDRAM data bus |
+| INT_SDRAM_ADDR_CTRL | 20+1 CLK | OUT | U1 SDRAM Controller (SR=x23y62.Q4) | EG_PHY_SDRAM_2M_32 (stacked die) | CLK8_SDRAM_CH2 (x40y40.CLKL_9_16_27) | bitstream+datasheet | alta | ADDR[10:0], BA[1:0], RAS/CAS/WE/CS/CKE/DQM + dedicated phase-shifted CLK |
+| SDRAM_RD_PTRS | 21 x 2 | INTERNAL | SPI regs 0x94..0x96 (21b), 0x98..0x9A (21b) | CLK3_SDRAM_RD 21-bit counters (2M depth) | CLK3_SDRAM_RD (M_0_4_24/L_7_10_18) | bitstream+MCU | alta | Modular ring-buffer read pointers matching 2^21 = 2M words of internal SDRAM |
+| DEEP_BRAM_BANK | 32 (8Kx32) + 16 (4Kx16) | INTERNAL | Capture/Decimation/Trigger | 32 EMB9K (8Kx1) + 8 EMB9K (4Kx2) + 16 EMB32K | CLK0_MAIN_SYS (125 MHz) | bitstream | alta | On-chip waveform capture, decimation, pre/post trigger, and persistence buffers |
+| DISPLAY_RGB_IN | 17 (16+1) | IN | U3 MCU LCDC (inferred: Bank1 x=0 + Bank0 x5/7/9) | CLK1_DISPLAY_IO 4-stage pipeline + overlay | CLK1_DISPLAY_IO (M_3_17_21/L_15_16_28) | bitstream+inference | media | 17 inputs into 4-stage FF delay line + DSP_C00/C01 blending; feeds TFT & SPI 0x5A/5B line buf |
+| DISPLAY_RGB_OUT | 26 | OUT | CLK1_DISPLAY_IO (x17..19y2..5 + 6 EMB9K) | U1 Bank3 x=40 + Bank2 y=71 -> TFT LCD | CLK1_DISPLAY_IO (M_3_17_21/L_15_16_28) | bitstream+inference | media | 26 registered outputs on Bank3/Bank2; 512x16 EMB9K taps line buffer to SPI M_4_13_26 |
+| SPI_LINE_READOUT | 8 (512x16->1024x8) | INTERNAL | 1 EMB9K (CLKA=M_3_17_21, CLKB=M_4_13_26) | SPI TX mux (cmd 0x5A/0x5B) | CLK1_DISPLAY_IO -> CLK7_SPI_SCLK | bitstream+MCU | alta | 400 words x 16-bit scanline readout observed in MCU emulation |
+| MEAS_COUNTERS | 32 x 4 | INTERNAL | Trigger/edge detectors | 4 x 32-bit carry chains (L160,L177,L211,L225) | CLK4_MEAS_CNT (M_2_4_25/L_1_10_19) | bitstream | alta | Hardware frequency/period/duty measurement counters feeding SPI read block |
+| EXT_SDRAM_U2_MCU | 16 DQ + 12 A + 2 BA + ctrl | ? | ? | U2 W9864G6KH-6 (64 Mbit 4Mx16) | ? | Synwit 1.35 §5.8 | aberta | Controlador de U2 ainda desconhecido |

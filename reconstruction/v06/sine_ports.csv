@@ -1,0 +1,79 @@
+site,port,node,direction,net,loads,sinks,basis
+x8y18.EMB2,addra_0,x8y23.A6,in,,0,,AL3+CRAM
+x8y18.EMB2,addra_1,x8y23.B6,in,,0,,AL3+CRAM
+x8y18.EMB2,addra_10,x8y23.A1,in,x15y17.Q5,0,,AL3+CRAM
+x8y18.EMB2,addra_11,x8y23.B1,in,x15y17.Q4,0,,AL3+CRAM
+x8y18.EMB2,addra_12,x8y23.C1,in,x6y19.Q4,0,,AL3+CRAM
+x8y18.EMB2,addra_2,x8y23.C6,in,,0,,AL3+CRAM
+x8y18.EMB2,addra_3,x8y23.D6,in,x9y12.Q6,0,,AL3+CRAM
+x8y18.EMB2,addra_4,x8y24.A6,in,x11y13.Q6,0,,AL3+CRAM
+x8y18.EMB2,addra_5,x8y24.B6,in,x9y14.Q7,0,,AL3+CRAM
+x8y18.EMB2,addra_6,x8y23.A0,in,x9y14.Q6,0,,AL3+CRAM
+x8y18.EMB2,addra_7,x8y23.B0,in,x9y12.Q4,0,,AL3+CRAM
+x8y18.EMB2,addra_8,x8y23.C0,in,x11y13.Q7,0,,AL3+CRAM
+x8y18.EMB2,addra_9,x8y23.D0,in,x7y12.Q6,0,,AL3+CRAM
+x8y18.EMB2,addrb_0,x8y23.A7,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_1,x8y23.B7,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_10,x8y23.A3,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_11,x8y23.B3,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_12,x8y23.C3,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_2,x8y23.C7,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_3,x8y23.D7,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_4,x8y24.A7,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_5,x8y24.B7,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_6,x8y23.A2,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_7,x8y23.B2,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_8,x8y23.C2,in,,0,,AL3+CRAM
+x8y18.EMB2,addrb_9,x8y23.D2,in,,0,,AL3+CRAM
+x8y18.EMB2,cea,x8y23.CE1,in,x8y23.GND,0,,AL3+CRAM
+x8y18.EMB2,ceb,x8y24.CE1,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,clka,x8y23.CLK_S0,in,M_0_17_24,0,,pattern
+x8y18.EMB2,clkb,x8y24.CLK_S0,in,,0,,pattern
+x8y18.EMB2,csa_0,x8y22.C6,in,x8y22.GND,0,,AL3+CRAM
+x8y18.EMB2,csa_1,x8y22.D6,in,x8y22.GND,0,,AL3+CRAM
+x8y18.EMB2,csa_2,x8y23.SR1,in,x8y23.GND,0,,AL3+CRAM
+x8y18.EMB2,csb_0,x8y22.C7,in,x8y22.GND,0,,AL3+CRAM
+x8y18.EMB2,csb_1,x8y22.D7,in,x8y22.GND,0,,AL3+CRAM
+x8y18.EMB2,csb_2,x8y24.SR1,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_0,x8y24.A0,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_1,x8y24.B0,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_2,x8y24.C0,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_3,x8y24.D0,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_4,x8y24.A2,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_5,x8y24.B2,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_6,x8y24.C2,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_7,x8y24.D2,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,dia_8,x8y24.C4,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_0,x8y24.A1,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_1,x8y24.B1,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_2,x8y24.C1,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_3,x8y24.D1,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_4,x8y24.A3,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_5,x8y24.B3,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_6,x8y24.C3,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_7,x8y24.D3,in,,0,,AL3+CRAM
+x8y18.EMB2,dib_8,x8y24.D4,in,,0,,AL3+CRAM
+x8y18.EMB2,doa_0,x8y22.F4,out,x8y22.F4,5,x6y21.A5 x5y23.B4 x5y23.C3 x7y22.D0 x10y19.MI5,AL3+CRAM
+x8y18.EMB2,doa_1,x8y22.F5,out,x8y22.F5,5,x5y20.A7 x6y21.B4 x5y20.B6 x7y20.D0 x10y19.MI4,AL3+CRAM
+x8y18.EMB2,doa_2,x8y22.F6,out,x8y22.F6,5,x4y23.A5 x5y23.B5 x5y23.B6 x7y22.D1 x6y20.MI6,AL3+CRAM
+x8y18.EMB2,doa_3,x8y22.F7,out,x8y22.F7,5,x5y22.A5 x4y21.A6 x5y22.A6 x3y22.D4 x6y20.MI7,AL3+CRAM
+x8y18.EMB2,doa_4,x8y23.F4,out,x8y23.F4,5,x6y23.A4 x6y23.A5 x5y22.A7 x7y20.D1 x6y19.MI6,AL3+CRAM
+x8y18.EMB2,doa_5,x8y23.F5,out,x8y23.F5,4,x3y21.A3 x4y22.A5 x3y21.D4 x4y20.D6,AL3+CRAM
+x8y18.EMB2,doa_6,x8y23.F6,out,x8y23.F6,5,x3y21.A0 x6y22.A5 x4y21.D5 x5y21.D7 x5y19.MI5,AL3+CRAM
+x8y18.EMB2,doa_7,x8y23.F7,out,x8y23.F7,5,x6y22.A2 x5y21.A6 x4y21.D4 x4y20.D7 x5y20.MI4,AL3+CRAM
+x8y18.EMB2,doa_8,x8y24.F4,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_0,x8y23.F0,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_1,x8y23.F1,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_2,x8y23.F2,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_3,x8y23.F3,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_4,x8y24.F0,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_5,x8y24.F1,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_6,x8y24.F2,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_7,x8y24.F3,out,,0,,AL3+CRAM
+x8y18.EMB2,dob_8,x8y24.F5,out,,0,,AL3+CRAM
+x8y18.EMB2,ocea,x8y23.CE0,in,x8y23.GND,0,,AL3+CRAM
+x8y18.EMB2,oceb,x8y24.CE0,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,rsta,x8y23.SR0,in,x8y23.GND,0,,AL3+CRAM
+x8y18.EMB2,rstb,x8y24.SR0,in,x8y24.GND,0,,AL3+CRAM
+x8y18.EMB2,wea,x8y23.CE2,in,x8y23.GND,0,,AL3+CRAM
+x8y18.EMB2,web,x8y24.CE2,in,x8y24.GND,0,,AL3+CRAM
