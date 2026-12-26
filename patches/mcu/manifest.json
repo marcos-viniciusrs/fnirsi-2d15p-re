@@ -1,0 +1,38 @@
+{
+  "id": "MCU-POS-198-EXP",
+  "changes": [
+    {
+      "version": "2.0.0.7",
+      "filename": "APP_2D15P_V2.0_251117(3).bin",
+      "app_sha256": "5bb552806e91ec7a61c3e5d083bd42501dc89704ad5d8a41cf3cc45137ae9845",
+      "patched_app_sha256": "4be6fa719ae3c71e3d7e8d6b8e070ababaeeaae2b23b1a81250940f888275ae9",
+      "bin_sha256": "49c8442b07f6f81e29167206c6249ab5d1934543ffadfb208d9076896ff1eeae",
+      "bin_offset": 20678,
+      "app_offset": 16582,
+      "old": "002c18bf01240246d0f1c70075eb0100b8bf012515ea04001cbf0021c7226ff0c700c730801a4ff0ff308841c2f10003a8bf43f00042",
+      "new": "99f8de3300290ad40246a4b1c62403b10134002901d1a2420dd922460be042423cb133b911f1010f02d1c62a00d802b9c62242f00042"
+    },
+    {
+      "version": "2.6.0.7",
+      "filename": "APP_2D15P_V2.6_260320.bin",
+      "app_sha256": "cc10c52619e86b79a29ca2ae46d6e6732f59a2f0dcda42fb6a10f63cecfdff0b",
+      "patched_app_sha256": "4b34db1f505d963ca62d2e6c9db89b26a2e6f93fda3f94529e82be115962f133",
+      "bin_sha256": "bb2347b031c76956508b3a1e8062d7f7ac6cd86941f19d9dad0b1994eb471e30",
+      "bin_offset": 20678,
+      "app_offset": 16582,
+      "old": "002c18bf01240246d0f1c70075eb0100b8bf012515ea04001cbf0021c7226ff0c700c730801a4ff0ff308841c2f10003a8bf43f00042",
+      "new": "99f8de3300290ad40246a4b1c62403b10134002901d1a2420dd922460be042423cb133b911f1010f02d1c62a00d802b9c62242f00042"
+    },
+    {
+      "version": "2.7.0.7",
+      "filename": "APP_2D15P_V2.7_260826.bin",
+      "app_sha256": "fed8ad465ea4b03370342d5186a91cd24f975e3b012c104a3a91c984a61f9bcf",
+      "patched_app_sha256": "27204c274e2f448d24f24b51159f20c5456aa18f111659033b6e9004dfafea2a",
+      "bin_sha256": "f35ff1a06f6b295d22b8982c58bb6fc8a02228ff8927e32790f21219e11433ae",
+      "bin_offset": 20694,
+      "app_offset": 16598,
+      "old": "002c18bf01240246d0f1c70075eb0100b8bf012515ea04001cbf0021c7226ff0c700c730801a4ff0ff308841c2f10003a8bf43f00042",
+      "new": "99f8de3300290ad40246a4b1c62403b10134002901d1a2420dd922460be042423cb133b911f1010f02d1c62a00d802b9c62242f00042"
+    }
+  ]
+}

@@ -124,9 +124,9 @@ def eval_subcircuit(target_signals, state, le_by_f, le_by_fx, le_map, ripple_col
         resolve(t)
     return vals
 
-def simulate_v07_spi_and_dds():
+def simulate_v07_spi_and_dds(rom=None, cycles=68, ftw=0x02000000):
     ffs, les, le_by_f, le_by_fx, le_map = load_v07_netlist()
-    sine_rom = load_sine_rom()
+    sine_rom = load_sine_rom() if rom is None else rom
 
     # --- PART A: Simulate ACTUAL v07 SPI RX shift reg + cmd reg + 0x10..0x13 FTW + 0x15 amplitude ---
     shift_q = ['x22y6.Q4','x9y17.Q5','x9y17.Q4','x7y52.Q6','x7y52.Q7','x15y49.Q2','x17y45.Q2','x15y49.Q3']
@@ -197,7 +197,7 @@ def simulate_v07_spi_and_dds():
     latched_amp = sum(st[q] << i for i, q in enumerate(amp_ffs))
 
     # Test 2: Send a fast tuning word FTW = 0x02000000 (2^25 -> 64 samples/period of 2^31!) via 0x10..0x13 + amp 0xFF!
-    for addr, val in [(0x10, 0x00), (0x11, 0x00), (0x12, 0x00), (0x13, 0x02), (0x15, 0xFF)]:
+    for addr, val in [(0x10+i, b) for i,b in enumerate(ftw.to_bytes(4,'little'))]+[(0x15,0xff)]:
         spi_write_16bit(addr, val)
     latched_ftw_fast = sum(st[q] << i for i, q in enumerate(ftw_ffs))
     latched_amp_ff = sum(st[q] << i for i, q in enumerate(amp_ffs))
@@ -222,7 +222,7 @@ def simulate_v07_spi_and_dds():
 
     dds_samples = []
     phase_ok = True
-    for cyc in range(68):
+    for cyc in range(cycles):
         # Compute ROM output from previous cycle's ADDRA[12:3]
         rom_addr = sum(st[q] << i for i, q in enumerate(addra_ffs))
         rom_val = sine_rom[rom_addr]
@@ -258,6 +258,7 @@ def simulate_v07_spi_and_dds():
         sine_64pt_trough=trough,
         sine_64pt_max_err_vs_ideal=max_err,
         sample_points=dds_samples[2:18],
+        **({'trace':dds_samples} if rom is not None else {}),
     )
 
 if __name__ == '__main__':

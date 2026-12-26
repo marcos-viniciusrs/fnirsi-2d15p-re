@@ -1,0 +1,867 @@
+
+-- Running command `read_verilog patches/acquisition/peak.v; synth_anlogic -top peak4; stat; write_json patches/acquisition/peak4.json' --
+
+1. Executing Verilog-2005 frontend: patches/acquisition/peak.v
+Parsing Verilog input from `patches/acquisition/peak.v' to AST representation.
+Generating RTLIL representation for module `\peak'.
+Generating RTLIL representation for module `\peak4'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH_ANLOGIC pass.
+
+2.1. Executing Verilog-2005 frontend: /share/anlogic/cells_sim.v
+Parsing Verilog input from `/share/anlogic/cells_sim.v' to AST representation.
+Generating RTLIL representation for module `\AL_MAP_SEQ'.
+Generating RTLIL representation for module `\AL_MAP_LUT1'.
+Generating RTLIL representation for module `\AL_MAP_LUT2'.
+Generating RTLIL representation for module `\AL_MAP_LUT3'.
+Generating RTLIL representation for module `\AL_MAP_LUT4'.
+Generating RTLIL representation for module `\AL_MAP_LUT5'.
+Generating RTLIL representation for module `\AL_MAP_LUT6'.
+Generating RTLIL representation for module `\AL_MAP_ALU2B'.
+Generating RTLIL representation for module `\AL_MAP_ADDER'.
+Successfully finished Verilog frontend.
+
+2.2. Executing Verilog-2005 frontend: /share/anlogic/eagle_bb.v
+Parsing Verilog input from `/share/anlogic/eagle_bb.v' to AST representation.
+Generating RTLIL representation for module `\EG_LOGIC_BUF'.
+Generating RTLIL representation for module `\EG_LOGIC_BUFG'.
+Generating RTLIL representation for module `\EG_LOGIC_BUFIO'.
+Generating RTLIL representation for module `\EG_LOGIC_BUFGMUX'.
+Generating RTLIL representation for module `\EG_LOGIC_MBOOT'.
+Generating RTLIL representation for module `\EG_LOGIC_DNA'.
+Generating RTLIL representation for module `\EG_LOGIC_GCTRL'.
+Generating RTLIL representation for module `\EG_LOGIC_GSRN'.
+Generating RTLIL representation for module `\EG_LOGIC_CCLK'.
+Generating RTLIL representation for module `\EG_LOGIC_IDELAY'.
+Generating RTLIL representation for module `\EG_LOGIC_IDDR'.
+Generating RTLIL representation for module `\EG_LOGIC_ODDR'.
+Generating RTLIL representation for module `\EG_LOGIC_IDDRx2'.
+Generating RTLIL representation for module `\EG_LOGIC_ODELAY'.
+Generating RTLIL representation for module `\EG_LOGIC_ODDRx2'.
+Generating RTLIL representation for module `\EG_LOGIC_ODDRx2l'.
+Generating RTLIL representation for module `\EG_LOGIC_FIFO'.
+Generating RTLIL representation for module `\EG_LOGIC_DRAM'.
+Generating RTLIL representation for module `\EG_LOGIC_DRAM16X4'.
+Generating RTLIL representation for module `\EG_LOGIC_MULT'.
+Generating RTLIL representation for module `\EG_LOGIC_SEQ_DIV'.
+Generating RTLIL representation for module `\EG_PHY_BRAM'.
+Generating RTLIL representation for module `\EG_PHY_BRAM32K'.
+Generating RTLIL representation for module `\EG_PHY_FIFO'.
+Generating RTLIL representation for module `\EG_PHY_MULT18'.
+Generating RTLIL representation for module `\EG_PHY_GCLK'.
+Generating RTLIL representation for module `\EG_PHY_IOCLK'.
+Generating RTLIL representation for module `\EG_PHY_CLKDIV'.
+Generating RTLIL representation for module `\EG_PHY_CONFIG'.
+Generating RTLIL representation for module `\EG_PHY_OSC'.
+Generating RTLIL representation for module `\EG_PHY_PWRMNT'.
+Generating RTLIL representation for module `\EG_PHY_DDR_8M_16'.
+Generating RTLIL representation for module `\EG_PHY_SDRAM_2M_32'.
+Generating RTLIL representation for module `\EG_PHY_PAD'.
+Generating RTLIL representation for module `\EG_PHY_MSLICE'.
+Generating RTLIL representation for module `\EG_PHY_LSLICE'.
+Generating RTLIL representation for module `\EG_PHY_PLL'.
+Generating RTLIL representation for module `\EG_LOGIC_BRAM'.
+Generating RTLIL representation for module `\EG_PHY_ADC'.
+Successfully finished Verilog frontend.
+
+2.3. Executing HIERARCHY pass (managing design hierarchy).
+
+2.3.1. Analyzing design hierarchy..
+Top module:  \peak4
+Used module:     \peak
+
+2.3.2. Analyzing design hierarchy..
+Top module:  \peak4
+Used module:     \peak
+Removed 0 unused modules.
+Mapping positional arguments of cell peak4.channel[3].p (peak).
+Mapping positional arguments of cell peak4.channel[2].p (peak).
+Mapping positional arguments of cell peak4.channel[1].p (peak).
+Mapping positional arguments of cell peak4.channel[0].p (peak).
+
+2.4. Executing PROC pass (convert processes to netlists).
+
+2.4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $patches/acquisition/peak.v:8$proc$9 in module peak.
+Removed a total of 0 dead cases.
+
+2.4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+2.4.4. Executing PROC_INIT pass (extract init attributes).
+
+2.4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~3 debug messages>
+
+2.4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\peak.$patches/acquisition/peak.v:8$proc$9'.
+     1/6: $0\ready[0:0]
+     2/6: $0\hi[7:0]
+     3/6: $0\lo[7:0]
+     4/6: $0\active[0:0]
+     5/6: $0\maximum[7:0]
+     6/6: $0\minimum[7:0]
+
+2.4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\peak.\ready' using process `\peak.$patches/acquisition/peak.v:8$proc$9'.
+  created $dff cell `$procdff$45' with positive edge clock.
+Creating register for signal `\peak.\minimum' using process `\peak.$patches/acquisition/peak.v:8$proc$9'.
+  created $dff cell `$procdff$46' with positive edge clock.
+Creating register for signal `\peak.\maximum' using process `\peak.$patches/acquisition/peak.v:8$proc$9'.
+  created $dff cell `$procdff$47' with positive edge clock.
+Creating register for signal `\peak.\active' using process `\peak.$patches/acquisition/peak.v:8$proc$9'.
+  created $dff cell `$procdff$48' with positive edge clock.
+Creating register for signal `\peak.\lo' using process `\peak.$patches/acquisition/peak.v:8$proc$9'.
+  created $dff cell `$procdff$49' with positive edge clock.
+Creating register for signal `\peak.\hi' using process `\peak.$patches/acquisition/peak.v:8$proc$9'.
+  created $dff cell `$procdff$50' with positive edge clock.
+
+2.4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\peak.$patches/acquisition/peak.v:8$proc$9'.
+Removing empty process `peak.$patches/acquisition/peak.v:8$proc$9'.
+Cleaned up 3 empty switches.
+
+2.4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+Optimizing module peak.
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module peak4...
+Checking module peak...
+Found and reported 0 problems.
+
+2.6. Executing FLATTEN pass (flatten design).
+Deleting now unused module peak.
+<suppressed ~4 debug messages>
+
+2.7. Executing TRIBUF pass.
+
+2.8. Executing DEMINOUT pass (demote inout ports to input or output).
+
+2.9. Executing SYNTH pass.
+
+2.9.1. Executing PROC pass (convert processes to netlists).
+
+2.9.1.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.9.1.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.9.1.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.9.1.4. Executing PROC_INIT pass (extract init attributes).
+
+2.9.1.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.9.1.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.9.1.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.9.1.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.9.1.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.9.1.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.9.1.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.9.1.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.3. Executing CHECK pass (checking for obvious problems).
+Checking module peak4...
+Found and reported 0 problems.
+
+2.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+Removed 0 unused cells and 85 unused wires.
+<suppressed ~1 debug messages>
+
+2.9.5. Executing OPT pass (performing simple optimizations).
+
+2.9.5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 121 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Computing hashes of 111 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+<suppressed ~30 debug messages>
+Removed a total of 10 cells.
+
+2.9.5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \peak4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~108 debug messages>
+
+2.9.5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \peak4.
+Performed a total of 0 changes.
+
+2.9.5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 111 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Computing hashes of 108 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Computing hashes of 105 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+2.9.5.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+Removed 0 unused cells and 13 unused wires.
+<suppressed ~1 debug messages>
+
+2.9.5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+<suppressed ~1 debug messages>
+
+2.9.5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \peak4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~102 debug messages>
+
+2.9.5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \peak4.
+Performed a total of 0 changes.
+
+2.9.5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 104 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.9.5.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.9.5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.5.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9.6. Executing FSM pass (extract and optimize FSM).
+
+2.9.6.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.9.6.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.9.6.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.9.6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.9.6.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.9.6.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.9.6.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.9.6.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.9.7. Executing OPT pass (performing simple optimizations).
+
+2.9.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 104 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.9.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \peak4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~102 debug messages>
+
+2.9.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \peak4.
+Performed a total of 0 changes.
+
+2.9.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 104 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.9.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\channel[0].p.$procdff$50 ($dff) from module peak4 (D = \channel[0].p.high_next, Q = \channel[0].p.hi).
+Adding EN signal on $flatten\channel[0].p.$procdff$49 ($dff) from module peak4 (D = \channel[0].p.low_next, Q = \channel[0].p.lo).
+Adding SRST signal on $flatten\channel[0].p.$procdff$48 ($dff) from module peak4 (D = $flatten\channel[0].p.$procmux$26_Y, Q = \channel[0].p.active, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$65 ($sdff) from module peak4 (D = $flatten\channel[0].p.$patches/acquisition/peak.v:19$logic_not$11_Y, Q = \channel[0].p.active).
+Adding SRST signal on $flatten\channel[0].p.$procdff$47 ($dff) from module peak4 (D = $flatten\channel[0].p.$procmux$33_Y, Q = \channel[0].p.maximum, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$67 ($sdff) from module peak4 (D = \channel[0].p.high_next, Q = \channel[0].p.maximum).
+Adding SRST signal on $flatten\channel[0].p.$procdff$46 ($dff) from module peak4 (D = $flatten\channel[0].p.$procmux$40_Y, Q = \channel[0].p.minimum, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$71 ($sdff) from module peak4 (D = \channel[0].p.low_next, Q = \channel[0].p.minimum).
+Adding EN signal on $flatten\channel[1].p.$procdff$50 ($dff) from module peak4 (D = \channel[1].p.high_next, Q = \channel[1].p.hi).
+Adding EN signal on $flatten\channel[1].p.$procdff$49 ($dff) from module peak4 (D = \channel[1].p.low_next, Q = \channel[1].p.lo).
+Adding SRST signal on $flatten\channel[1].p.$procdff$48 ($dff) from module peak4 (D = $flatten\channel[1].p.$procmux$26_Y, Q = \channel[1].p.active, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$85 ($sdff) from module peak4 (D = $flatten\channel[0].p.$patches/acquisition/peak.v:19$logic_not$11_Y, Q = \channel[1].p.active).
+Adding SRST signal on $flatten\channel[1].p.$procdff$47 ($dff) from module peak4 (D = $flatten\channel[1].p.$procmux$33_Y, Q = \channel[1].p.maximum, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$87 ($sdff) from module peak4 (D = \channel[1].p.high_next, Q = \channel[1].p.maximum).
+Adding SRST signal on $flatten\channel[1].p.$procdff$46 ($dff) from module peak4 (D = $flatten\channel[1].p.$procmux$40_Y, Q = \channel[1].p.minimum, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$91 ($sdff) from module peak4 (D = \channel[1].p.low_next, Q = \channel[1].p.minimum).
+Adding EN signal on $flatten\channel[2].p.$procdff$50 ($dff) from module peak4 (D = \channel[2].p.high_next, Q = \channel[2].p.hi).
+Adding EN signal on $flatten\channel[2].p.$procdff$49 ($dff) from module peak4 (D = \channel[2].p.low_next, Q = \channel[2].p.lo).
+Adding SRST signal on $flatten\channel[2].p.$procdff$48 ($dff) from module peak4 (D = $flatten\channel[2].p.$procmux$26_Y, Q = \channel[2].p.active, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$105 ($sdff) from module peak4 (D = $flatten\channel[0].p.$patches/acquisition/peak.v:19$logic_not$11_Y, Q = \channel[2].p.active).
+Adding SRST signal on $flatten\channel[2].p.$procdff$47 ($dff) from module peak4 (D = $flatten\channel[2].p.$procmux$33_Y, Q = \channel[2].p.maximum, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$107 ($sdff) from module peak4 (D = \channel[2].p.high_next, Q = \channel[2].p.maximum).
+Adding SRST signal on $flatten\channel[2].p.$procdff$46 ($dff) from module peak4 (D = $flatten\channel[2].p.$procmux$40_Y, Q = \channel[2].p.minimum, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$111 ($sdff) from module peak4 (D = \channel[2].p.low_next, Q = \channel[2].p.minimum).
+Adding EN signal on $flatten\channel[3].p.$procdff$50 ($dff) from module peak4 (D = \channel[3].p.high_next, Q = \channel[3].p.hi).
+Adding EN signal on $flatten\channel[3].p.$procdff$49 ($dff) from module peak4 (D = \channel[3].p.low_next, Q = \channel[3].p.lo).
+Adding SRST signal on $flatten\channel[3].p.$procdff$48 ($dff) from module peak4 (D = $flatten\channel[3].p.$procmux$26_Y, Q = \channel[3].p.active, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$125 ($sdff) from module peak4 (D = $flatten\channel[0].p.$patches/acquisition/peak.v:19$logic_not$11_Y, Q = \channel[3].p.active).
+Adding SRST signal on $flatten\channel[3].p.$procdff$47 ($dff) from module peak4 (D = $flatten\channel[3].p.$procmux$33_Y, Q = \channel[3].p.maximum, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$127 ($sdff) from module peak4 (D = \channel[3].p.high_next, Q = \channel[3].p.maximum).
+Adding SRST signal on $flatten\channel[3].p.$procdff$46 ($dff) from module peak4 (D = $flatten\channel[3].p.$procmux$40_Y, Q = \channel[3].p.minimum, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$131 ($sdff) from module peak4 (D = \channel[3].p.low_next, Q = \channel[3].p.minimum).
+Adding SRST signal on $flatten\channel[3].p.$procdff$45 ($dff) from module peak4 (D = $flatten\channel[0].p.$patches/acquisition/peak.v:15$logic_and$10_Y, Q = \channel[3].p.ready, rval = 1'0).
+
+2.9.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+Removed 49 unused cells and 49 unused wires.
+<suppressed ~50 debug messages>
+
+2.9.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \peak4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+2.9.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \peak4.
+Performed a total of 0 changes.
+
+2.9.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 79 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Computing hashes of 62 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Computing hashes of 52 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+<suppressed ~81 debug messages>
+Removed a total of 27 cells.
+
+2.9.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+Removed 0 unused cells and 24 unused wires.
+<suppressed ~1 debug messages>
+
+2.9.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \peak4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+2.9.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \peak4.
+Performed a total of 0 changes.
+
+2.9.7.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 52 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.9.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.9.7.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.7.23. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9.8. Executing WREDUCE pass (reducing word size of cells).
+
+2.9.9. Executing PEEPOPT pass (run peephole optimizers).
+
+2.9.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.9.11. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module peak4:
+  creating $alu model for $flatten\channel[1].p.$patches/acquisition/peak.v:6$lt$2 ($lt): new $alu
+  creating $alu model for $flatten\channel[2].p.$patches/acquisition/peak.v:6$lt$2 ($lt): new $alu
+  creating $alu model for $flatten\channel[0].p.$patches/acquisition/peak.v:6$lt$2 ($lt): new $alu
+  creating $alu model for $flatten\channel[0].p.$patches/acquisition/peak.v:7$gt$6 ($gt): new $alu
+  creating $alu model for $flatten\channel[1].p.$patches/acquisition/peak.v:7$gt$6 ($gt): new $alu
+  creating $alu model for $flatten\channel[3].p.$patches/acquisition/peak.v:7$gt$6 ($gt): new $alu
+  creating $alu model for $flatten\channel[2].p.$patches/acquisition/peak.v:7$gt$6 ($gt): new $alu
+  creating $alu model for $flatten\channel[3].p.$patches/acquisition/peak.v:6$lt$2 ($lt): new $alu
+  creating $alu cell for $flatten\channel[3].p.$patches/acquisition/peak.v:6$lt$2: $auto$alumacc.cc:578:replace_alu$144
+  creating $alu cell for $flatten\channel[2].p.$patches/acquisition/peak.v:7$gt$6: $auto$alumacc.cc:578:replace_alu$149
+  creating $alu cell for $flatten\channel[3].p.$patches/acquisition/peak.v:7$gt$6: $auto$alumacc.cc:578:replace_alu$160
+  creating $alu cell for $flatten\channel[1].p.$patches/acquisition/peak.v:7$gt$6: $auto$alumacc.cc:578:replace_alu$171
+  creating $alu cell for $flatten\channel[0].p.$patches/acquisition/peak.v:7$gt$6: $auto$alumacc.cc:578:replace_alu$182
+  creating $alu cell for $flatten\channel[0].p.$patches/acquisition/peak.v:6$lt$2: $auto$alumacc.cc:578:replace_alu$193
+  creating $alu cell for $flatten\channel[2].p.$patches/acquisition/peak.v:6$lt$2: $auto$alumacc.cc:578:replace_alu$198
+  creating $alu cell for $flatten\channel[1].p.$patches/acquisition/peak.v:6$lt$2: $auto$alumacc.cc:578:replace_alu$203
+  created 8 $alu and 0 $macc cells.
+
+2.9.12. Executing SHARE pass (SAT-based resource sharing).
+
+2.9.13. Executing OPT pass (performing simple optimizations).
+
+2.9.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 72 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.9.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \peak4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+2.9.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \peak4.
+Performed a total of 0 changes.
+
+2.9.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 72 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.9.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~1 debug messages>
+
+2.9.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \peak4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+2.9.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \peak4.
+Performed a total of 0 changes.
+
+2.9.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 72 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.9.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.9.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.9.13.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9.14. Executing MEMORY pass.
+
+2.9.14.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.9.14.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.9.14.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.9.14.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.9.14.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.9.14.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.9.14.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.9.14.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.9.14.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.9.14.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.9.15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.10. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+
+2.11. Executing TECHMAP pass (map to technology primitives).
+
+2.11.1. Executing Verilog-2005 frontend: /share/anlogic/lutrams_map.v
+Parsing Verilog input from `/share/anlogic/lutrams_map.v' to AST representation.
+Generating RTLIL representation for module `$__ANLOGIC_DRAM16X4_'.
+Successfully finished Verilog frontend.
+
+2.11.2. Executing Verilog-2005 frontend: /share/anlogic/brams_map.v
+Parsing Verilog input from `/share/anlogic/brams_map.v' to AST representation.
+Generating RTLIL representation for module `$__ANLOGIC_BRAM_TDP_'.
+Generating RTLIL representation for module `$__ANLOGIC_BRAM_SDP_'.
+Generating RTLIL representation for module `$__ANLOGIC_BRAM32K_'.
+Successfully finished Verilog frontend.
+
+2.11.3. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~6 debug messages>
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 72 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.12.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.12.5. Finished fast OPT passes.
+
+2.13. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.14. Executing OPT pass (performing simple optimizations).
+
+2.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 72 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \peak4..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+2.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \peak4.
+Performed a total of 0 changes.
+
+2.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 72 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Removed a total of 0 cells.
+
+2.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+
+2.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.15. Executing TECHMAP pass (map to technology primitives).
+
+2.15.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.15.2. Executing Verilog-2005 frontend: /share/anlogic/arith_map.v
+Parsing Verilog input from `/share/anlogic/arith_map.v' to AST representation.
+Generating RTLIL representation for module `\_80_anlogic_alu'.
+Successfully finished Verilog frontend.
+
+2.15.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $sdffe.
+Using template $paramod$a1bc51c02ce12ac21eb18988e83292af48ed7d72\_80_anlogic_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $pos.
+No more expansions possible.
+<suppressed ~202 debug messages>
+
+2.16. Executing OPT pass (performing simple optimizations).
+
+2.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+<suppressed ~64 debug messages>
+
+2.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\peak4'.
+Computing hashes of 520 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+Computing hashes of 519 cells of `\peak4'.
+Finding duplicate cells in `\peak4'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.16.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.16.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \peak4..
+Removed 88 unused cells and 187 unused wires.
+<suppressed ~89 debug messages>
+
+2.16.5. Finished fast OPT passes.
+
+2.17. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+
+2.18. Executing TECHMAP pass (map to technology primitives).
+
+2.18.1. Executing Verilog-2005 frontend: /share/anlogic/cells_map.v
+Parsing Verilog input from `/share/anlogic/cells_map.v' to AST representation.
+Generating RTLIL representation for module `$_DFFE_PN0P_'.
+Generating RTLIL representation for module `$_DFFE_PN1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFFE_PN0P_'.
+Generating RTLIL representation for module `$_SDFFE_PN1P_'.
+Generating RTLIL representation for module `$_SDFFE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFE_PP1P_'.
+Generating RTLIL representation for module `$_DLATCH_NN0_'.
+Generating RTLIL representation for module `$_DLATCH_NN1_'.
+Generating RTLIL representation for module `$_DLATCH_NP0_'.
+Generating RTLIL representation for module `$_DLATCH_NP1_'.
+Successfully finished Verilog frontend.
+
+2.18.2. Continuing TECHMAP pass.
+Using template $_SDFFE_PP0P_ for cells of type $_SDFFE_PP0P_.
+No more expansions possible.
+<suppressed ~144 debug messages>
+
+2.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module peak4.
+
+2.20. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+2.21. Executing ABC9 pass.
+
+2.21.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.21.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.21.3. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module peak4.
+Found 0 SCCs.
+
+2.21.4. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.21.5. Executing TECHMAP pass (map to technology primitives).
+
+2.21.5.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.21.5.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~126 debug messages>
+
+2.21.6. Executing OPT pass (performing simple optimizations).
+
+2.21.6.1. Executing OPT_EXPR pass (perform const folding).
+
+2.21.6.2. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+2.21.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Removed 0 multiplexer ports.
+
+2.21.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+Performed a total of 0 changes.
+
+2.21.6.5. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+2.21.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.21.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+
+2.21.6.8. Executing OPT_EXPR pass (perform const folding).
+
+2.21.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.21.7. Executing TECHMAP pass (map to technology primitives).
+
+2.21.7.1. Executing Verilog-2005 frontend: /share/abc9_map.v
+Parsing Verilog input from `/share/abc9_map.v' to AST representation.
+Lexer warning: The SystemVerilog keyword `bit' (at /share/abc9_map.v:35) is not recognized unless read_verilog is called with -sv!
+Generating RTLIL representation for module `$__ABC9_BARRIER_MAP'.
+Successfully finished Verilog frontend.
+
+2.21.7.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+2.21.8. Executing Verilog-2005 frontend: /share/abc9_model.v
+Parsing Verilog input from `/share/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ABC9_DELAY'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__DFF_N__$abc9_flop'.
+Generating RTLIL representation for module `$__DFF_P__$abc9_flop'.
+Successfully finished Verilog frontend.
+
+2.21.9. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.21.10. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~2 debug messages>
+
+2.21.11. Executing AIGMAP pass (map logic to AIG).
+Module peak4: replaced 108 cells with 720 new cells, skipped 323 cells.
+  replaced 3 cell types:
+      64 $_MUX_
+      12 $_OR_
+      32 $_XOR_
+  not replaced 5 cell types:
+      30 $_AND_
+      79 $_NOT_
+       4 $scopeinfo
+      80 AL_MAP_ADDER
+     130 AL_MAP_SEQ
+
+2.21.11.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.21.11.2. Executing XAIGER2 backend.
+<suppressed ~220 debug messages>
+Extracted 657 AND gates and 0 wires from module `peak4' to a netlist network with 326 inputs and 720 outputs.
+
+2.21.11.3. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+2.21.11.4. Executing ABC9.
+Running ABC command: "/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1

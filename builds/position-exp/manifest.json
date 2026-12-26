@@ -1,0 +1,28 @@
+{
+  "patches": [
+    {
+      "id": "MCU-POS-198-EXP",
+      "version": "2.7.0.7",
+      "source_sha256": "f35ff1a06f6b295d22b8982c58bb6fc8a02228ff8927e32790f21219e11433ae",
+      "file": "2D15P_V2.7.0.7_260826.bin",
+      "evidence": "patches/mcu/position.csv",
+      "dependencies": [],
+      "patches": [
+        {
+          "offset": "0x50d6",
+          "find": "002c18bf01240246d0f1c70075eb0100b8bf012515ea04001cbf0021c7226ff0c700c730801a4ff0ff308841c2f10003a8bf43f00042",
+          "replace": "99f8de3300290ad40246a4b1c62403b10134002901d1a2420dd922460be042423cb133b911f1010f02d1c62a00d802b9c62242f00042",
+          "note": "Limite 0x1A–0x1D",
+          "xor": "99d4c68c010d0892d2b763b1b3cf02b1b98b010c143ba64211662267ccc22db2fbb1f48991eb4efffde14e6bc22902ba6e9d01000000"
+        }
+      ],
+      "result_sha256": "f2d2964555555c1e217e9a5d0bc6334e9fba2f894fbd66b226e91876507ab2ed",
+      "crc32_original": "B43E8C2D",
+      "crc32_result": "2598543D",
+      "fpga_sha256": "649514789c54f67a9e58729072d1eab9498e9bbb73b5e4b9199739ae1fd36dfa",
+      "integrity": []
+    }
+  ],
+  "sha256": "f2d2964555555c1e217e9a5d0bc6334e9fba2f894fbd66b226e91876507ab2ed",
+  "zip_sha256": "8c9b777456a2b6aeda9e147ae3447efc121218f5e55b8857dd8da4b89c18104c"
+}

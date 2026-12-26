@@ -1,0 +1,27 @@
+PASS        2511 janelas
+patches/acquisition/peak_tb.v:48: $finish called at 551906 (1s)
+<suppressed ~2 debug messages>
+
+2.21.11. Executing AIGMAP pass (map logic to AIG).
+Module peak4: replaced 108 cells with 720 new cells, skipped 323 cells.
+  replaced 3 cell types:
+      64 $_MUX_
+      12 $_OR_
+      32 $_XOR_
+  not replaced 5 cell types:
+      30 $_AND_
+      79 $_NOT_
+       4 $scopeinfo
+      80 AL_MAP_ADDER
+     130 AL_MAP_SEQ
+
+2.21.11.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.21.11.2. Executing XAIGER2 backend.
+<suppressed ~220 debug messages>
+Extracted 657 AND gates and 0 wires from module `peak4' to a netlist network with 326 inputs and 720 outputs.
+
+2.21.11.3. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+2.21.11.4. Executing ABC9.
+Running ABC command: "/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1

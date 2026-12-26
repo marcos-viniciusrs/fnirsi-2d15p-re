@@ -1,0 +1,2 @@
+PASS 512 casos de SPI 05 nos dois caminhos, aplicação e reversão
+PASS 510 comparações dos demais seletores com RAM sintética

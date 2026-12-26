@@ -1,0 +1,23 @@
+{
+  "id": "DDS-FTW-CAL",
+  "version": "2.7.0.7",
+  "source_sha256": "f35ff1a06f6b295d22b8982c58bb6fc8a02228ff8927e32790f21219e11433ae",
+  "file": "2D15P_V2.7.0.7_260826.bin",
+  "evidence": "reports/registradores.csv, reports/tabela_barramentos.md, emula\u00e7\u00e3o de SPI 0x10",
+  "dependencies": [],
+  "patches": [
+    {
+      "offset": "0x4cf0",
+      "find": "676d2e2867c16d40",
+      "replace": "0000000065cd6d40",
+      "note": "Divisor float64 de frequ\u00eancia",
+      "xor": "676d2e28020c0000"
+    }
+  ],
+  "result_sha256": "42e9bf5052a1543e464c031edafd7371bb84fff0613b3492ebffea4472b71669",
+  "crc32_original": "B43E8C2D",
+  "crc32_result": "FE0FD3AA",
+  "fpga_sha256": "649514789c54f67a9e58729072d1eab9498e9bbb73b5e4b9199739ae1fd36dfa",
+  "integrity": [],
+  "clock_hz": 62500000
+}

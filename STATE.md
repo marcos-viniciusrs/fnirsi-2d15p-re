@@ -2,6 +2,38 @@
 
 Estado de origem em `checkpoints/00-STATE-inicial.md`. Última rodada no topo. Ver `reports/evidencias.md` para as medidas prévias.
 
+## 36-FW · Portabilidade de patches MCU para 2.0 e 2.6 · 2026-12-26 06:11 UTC
+
+Gerei seis pacotes adicionais, com trigger, posição e sintonia em variantes separadas de cada revisão. Confirmei a reversão byte a byte, a cópia integral da FPGA v0.7, os ZIPs e os hashes. O total é de sete imagens 2.7 e seis para revisões anteriores.
+
+- Arquivos — patches/mcu/port.py, builds/legacy/, reports/{legacy.csv,status_firmware.md}, logs/35-ports.log, patches/README.md
+- Limites — A validação é local. A compatibilidade física depende da revisão do instrumento e do bootloader. O patch dos extremos é uma mitigação e a correção de Normal altera uma rota.
+- Próxima ação — Priorizar confirmação do modelo e recuperação da unidade. Rastrear aplicação da profundidade no MCU e o pipeline do display.
+
+## 35-FW · Override de Normal, profundidade e comparação Thumb · 2026-12-26 06:09 UTC
+
+Gerei a sétima variante normal-fpga-exp com 3 PIPs e LUT 0.LUT1 em x26y53. A correção restringe o override a Auto. Foram 128 combinações, 1.536 ciclos e verificação integral das diferenças de rotas. Identifiquei S+0 como profundidade 10K/100K/1M e confirmei em 252 execuções que só 0x01 muda nos caminhos testados. A FPGA registra apenas os cinco bits baixos. Os onze comandos comparados em 2.0, 2.6 e 2.7 coincidem no cenário emulado.
+
+- Arquivos — patches/trigger/{normal_fpga,normal_test,route_normal}.py, patches/mcu/{depth,depth_sweep,diff}.py, builds/normal-fpga-exp/, reports/{desenvolvimento,bancada}.md, logs/35-*
+- Limites — Roteamento e temporização dependem de verificação no equipamento. A captura posterior ao evento ainda tem condicionantes. A seleção de profundidade pode ter efeitos locais no MCU. Alguns seletores da varredura não retornaram.
+- Próxima ação — Verificar a persistência do display, rastrear consumidores de S+0 e confrontar as medições físicas do equipamento com o modelo.
+
+## 34-FW · Correção de posição em FPGA e rastreio de aquisição · 2026-12-26 06:05 UTC
+
+A variante FPGA-POS-SIGN altera oito bits de INIT em x29y65 e mantém o limite de 199 com sinal atualizado. Passou em 2.240 casos. Seis pacotes completos conferidos com reversão exata e 256 seletores emulados por variante. Editor DDS aprovado no Chromium. Mapeei Auto/Normal/Single, 21 FFs de captura de evento, quatro pares de bytes dos contadores e 803 bytes após a captura de imagem. Peak Detect de quatro entradas simulado em 2.511 janelas e sintetizado com Yosys.
+
+- Arquivos — patches/README.md, patches/position_fpga.py, patches/acquisition/, patches/trigger/, builds/, reports/{bancada,desenvolvimento}.md, reports/{builds,registradores_v34}.csv, logs/34-*
+- Limites — Sem teste físico. Bootloader, calibração, estado de Roll, profundidade, temporização e caminhos de display em aberto. Peak Detect isolado. Não combinar as duas alternativas de posição.
+- Próxima ação — Rastrear o ramo de persistência em Normal e o mapeamento da profundidade no MCU. Cruzar a janela dos contadores com medições reais e testar a recuperação antes de gravação.
+
+## 33-FW · Reconstrução dos pacotes 2.7.0.7 e patches experimentais · 2026-12-26 05:54 UTC
+
+Retomada em 32-GIT. Gerei cinco BIN completos, ZIP, APP e FPGA em builds/. Testei os 1.377 CRCs e reversão exata. DDS-13 troca a ROM ED002B e produz razão H3/H1 de 0,50006 em 1.024 endereços simulados. DDS-FTW-CAL altera o divisor em 0x4CF0 e foi emulado em 18 casos. O ajuste de posição e o limite de trigger são experimentais. A busca de saturação em uma única saída de LUT rejeitou 24 candidatas.
+
+- Arquivos — patches/{firmware,assemble}.py, patches/{dds,mcu,trigger}/, builds/, logs/33-*, reports/relatos.md
+- Limites — Aceitação do atualizador e comportamento físico pendentes. Clock DDS nominal de 62,5 MHz. O clamp de trigger altera limiares nas extremidades e o de posição reduz o limite em uma unidade. O primeiro conjunto de imagens de posição foi substituído e arquivado.
+- Próxima ação — Conferir composição, rastrear x27y59.Q6, aprofundar a decimação e preparar procedimentos físicos.
+
 ## 32-GIT · Versionamento Git, revisão do README e publicação no GitHub · 2026-12-26 02:20 UTC
 
 Repositório Git inicializado na branch `main` com `.gitignore` dedicado (preservando os 12 originais, fotos 4K em `repositories/frames/`, firmwares, banco SQLite, netlists, RTL, relatórios e projetos KiCad; excluindo `.venv/`, caches/locks do KiCad, binários `vendor/TD/` e clones externos reproduzíveis via `checkpoints/repositories.json`). `README.md` reescrito com panorama arquitetural completo até a R29/Rodada 31, métricas de cobertura, instruções de reprodução e limites abertos.

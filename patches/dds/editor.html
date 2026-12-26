@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FNIRSI 2D15P · Editor DDS</title>
+<style>
+body{background:#eef3f6;color:#152c3d;max-width:1050px;margin:auto;padding:1.3rem;font:16px system-ui}
+main{background:white;border:1px solid #cad8e0;border-radius:12px;padding:20px}
+h1{font-size:1.55rem} canvas{width:100%;height:auto;touch-action:none;cursor:crosshair}
+section{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:12px 0}
+label{display:grid;gap:5px;font-size:.9rem} button,input,select{font:inherit;border:1px solid #8ca6bb;background:#fff;color:inherit;border-radius:6px;padding:.5rem}
+button{cursor:pointer;background:#126366;color:white}button:hover{background:#0b4b4d}
+input[type=number]{width:6rem} #status{font-variant-numeric:tabular-nums} code{overflow-wrap:anywhere}
+</style>
+<main>
+<h1>Editor DDS · ED 0x002B</h1>
+<section>
+<label>Forma<select id="shape"><option value="tones">Harmônicas</option><option value="triangle">Triangular</option><option value="chirp">Chirp periódico</option></select></label>
+<label>Harmônica e peso<input id="tones" value="1:1,3:0.5"></label>
+<label>Fase (°)<input type="number" id="phase" value="0"></label>
+<label>Centro<input type="number" id="center" value="127"></label>
+<label>Pico<input type="number" id="peak" value="127" min="0"></label>
+<button id="generate">Gerar</button>
+</section>
+<canvas id="plot" width="1024" height="320" aria-label="Forma de onda. Arraste para editar amostras."></canvas>
+<p id="status" role="status"></p>
+<section>
+<label>Índice<input id="index" type="number" min="0" max="1023" value="0"></label>
+<label>Amplitude<input id="value" type="number" min="0" max="255" value="127"></label>
+<button id="edit">Alterar amostra</button>
+<button id="undo">Desfazer</button>
+<button id="restore">Seno original</button>
+</section>
+<section>
+<label>Importar CSV ou HEX<input type="file" id="file" accept=".csv,.hex"></label>
+<button id="csv">Salvar CSV</button><button id="hex">Salvar HEX</button>
+</section>
+<p>Arraste no gráfico para editar. Para gerar o BIN e o ZIP a partir do CSV salvo, execute na raiz do projeto</p>
+<code>python patches/dds/editor.py import builds/minha-onda --table onda.csv</code>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const canvas=el("plot"), ctx=canvas.getContext("2d")
+const sine=()=>Array.from({length:1024},(_,i)=>Math.round(127+127*Math.sin(2*Math.PI*i/1024)))
+let samples=sine(),history=[],last=null
+function render(){
+  ctx.fillStyle="#102c39";ctx.fillRect(0,0,1024,320)
+  ctx.strokeStyle="#3c5864";ctx.beginPath()
+  for(let i=0;i<=1024;i+=128){ctx.moveTo(i,0);ctx.lineTo(i,320)}
+  for(let i=0;i<=320;i+=40){ctx.moveTo(0,i);ctx.lineTo(1024,i)}
+  ctx.stroke();ctx.beginPath();ctx.strokeStyle="#69e4c4";ctx.lineWidth=2
+  samples.forEach((v,i)=>ctx.lineTo(i,316-v*312/255));ctx.stroke()
+  el("status").textContent="1.024 amostras · mínimo "+Math.min(...samples)+" · máximo "+Math.max(...samples)+" · média "+(samples.reduce((a,b)=>a+b,0)/1024).toFixed(2)
+}
+function save(){history.push(samples.slice());if(history.length>30)history.shift()}
+function replace(values){
+  if(values.length!==1024||values.some(x=>!Number.isInteger(x)||x<0||x>255))throw Error("Use 1.024 amplitudes inteiras entre 0 e 255.")
+  save();samples=values;render()
+}
+function guarded(fn){return async()=>{try{await fn()}catch(e){el("status").textContent=e.message}}}
+el("generate").onclick=guarded(()=>{
+  const terms=el("tones").value.split(",").map(x=>x.split(":").map(Number))
+  const total=terms.reduce((s,t)=>s+Math.abs(t[1]),0)
+  const kind=el("shape").value
+  if(kind==="tones"&&(!total||terms.some(([n,a])=>!Number.isInteger(n)||n<1||n>511||!Number.isFinite(a))))throw Error("Use pares como 1:1,3:0.5")
+  const peak=Number(el("peak").value),center=Number(el("center").value)
+  if(peak<0||!Number.isInteger(peak)||!Number.isInteger(center))throw Error("Centro e pico devem ser inteiros.")
+  replace(samples.map((_,i)=>{
+    const t=((i/1024+Number(el("phase").value)/360)%1+1)%1
+    const v=kind==="triangle"?1-4*Math.abs(t-.5):kind==="chirp"?Math.sin(2*Math.PI*(t+7*t*t)):terms.reduce((s,[n,a])=>s+a*Math.sin(2*Math.PI*n*t),0)/total
+    return Math.round(center+peak*v)
+  }))
+})
+el("restore").onclick=()=>replace(sine())
+el("undo").onclick=()=>{if(history.length){samples=history.pop();render()}}
+el("edit").onclick=guarded(()=>{
+  const n=Number(el("index").value),v=Number(el("value").value)
+  if(!Number.isInteger(n)||n<0||n>1023)throw Error("Índice fora do intervalo.")
+  const next=samples.slice();next[n]=v;replace(next)
+})
+function draw(e){
+  const box=canvas.getBoundingClientRect()
+  const x=Math.max(0,Math.min(1023,Math.floor(1024*(e.clientX-box.left)/box.width)))
+  const y=Math.max(0,Math.min(255,Math.round(255*(316-320*(e.clientY-box.top)/box.height)/312)))
+  if(last&&last.x!==x)for(let i=Math.min(x,last.x);i<=Math.max(x,last.x);i++)samples[i]=Math.round(last.y+(i-last.x)*(y-last.y)/(x-last.x))
+  samples[x]=y;last={x,y};el("index").value=x;el("value").value=y;render()
+}
+canvas.onpointerdown=e=>{save();canvas.setPointerCapture(e.pointerId);draw(e)}
+canvas.onpointermove=e=>{if(last)draw(e)}
+canvas.onlostpointercapture=()=>last=null
+el("file").onchange=guarded(async()=>{
+  const file=el("file").files[0],lines=(await file.text()).trim().split(/\r?\n/)
+  if(file.name.toLowerCase().endsWith(".hex"))replace(lines.map(line=>/^[0-9a-f]{1,3}$/i.test(line)?parseInt(line,16):NaN))
+  else{
+    if(lines.shift()!=="indice,amplitude")throw Error("Cabeçalho esperado indice,amplitude")
+    replace(lines.map((line,i)=>{const [index,value]=line.split(",");return index==String(i)&&/^[0-9]+$/.test(value)?Number(value):NaN}))
+  }
+})
+function download(ext,data){
+  const a=document.createElement("a");a.download="onda."+ext;a.href=URL.createObjectURL(new Blob([data],{type:"text/plain"}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+el("csv").onclick=()=>download("csv","indice,amplitude\n"+samples.map((v,i)=>i+","+v).join("\n")+"\n")
+el("hex").onclick=()=>download("hex",samples.map(v=>v.toString(16).padStart(3,"0")).join("\n")+"\n")
+render()
+</script>
+</html>

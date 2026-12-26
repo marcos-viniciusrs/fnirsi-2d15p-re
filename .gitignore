@@ -22,3 +22,8 @@ fp-info-cache
 # Preserva repositories/frames/ com as 35 fotografias 4K originais da PCB
 /repositories/*
 !/repositories/frames/
+
+# Artefatos intermediários da primeira montagem e executáveis de teste
+/checkpoints/33-primeira/
+/patches/acquisition/test.vvp
+/patches/trigger/TRG-05-CLAMP-27.bin

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/marcos/Projetos/FNIRSI_2D15P_RE/patches/dds/test.py", line 22, in <module>
+    amps=[abs(sum(v*math.exp(-math.tau*1j*k*i/1024) for i,v in enumerate(rom)))/512 for k in range(1,6)]
+              ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/marcos/Projetos/FNIRSI_2D15P_RE/patches/dds/test.py", line 22, in <genexpr>
+    amps=[abs(sum(v*math.exp(-math.tau*1j*k*i/1024) for i,v in enumerate(rom)))/512 for k in range(1,6)]
+                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: must be real number, not complex

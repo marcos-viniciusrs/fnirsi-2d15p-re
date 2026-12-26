@@ -1,0 +1,3 @@
+Ordem TX [0, 6, 5, 7, 1, 3, 2, 4]
+Counter({('0x28', 'L225'): 8, ('0x29', 'L225'): 8, ('0x2a', 'L211'): 8, ('0x2b', 'L211'): 8, ('0x35', 'L160'): 8, ('0x36', 'L160'): 8, ('0x37', 'L177'): 8, ('0x38', 'L177'): 8})
+64 bits em ordem MSB-first, quatro meios-contadores

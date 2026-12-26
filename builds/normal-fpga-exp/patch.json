@@ -1,0 +1,145 @@
+{
+  "id": "FPGA-NORMAL-EXP",
+  "version": "2.7.0.7",
+  "source_sha256": "f35ff1a06f6b295d22b8982c58bb6fc8a02228ff8927e32790f21219e11433ae",
+  "file": "2D15P_V2.7.0.7_260826.bin",
+  "evidence": "patches/trigger/modes.csv, architecture/wire_fit.csv, reconstruction/v07/refined/switches.csv",
+  "dependencies": [],
+  "patches": [
+    {
+      "offset": "0xcdc00",
+      "find": "01",
+      "replace": "41",
+      "note": "Normal x26y53.F1",
+      "xor": "40"
+    },
+    {
+      "offset": "0xcddee",
+      "find": "08",
+      "replace": "48",
+      "note": "Normal x26y53.F1",
+      "xor": "40"
+    },
+    {
+      "offset": "0xceb7f",
+      "find": "00",
+      "replace": "20",
+      "note": "Normal x26y53.F1",
+      "xor": "20"
+    },
+    {
+      "offset": "0xcef5b",
+      "find": "40",
+      "replace": "60",
+      "note": "Normal x26y53.F1",
+      "xor": "20"
+    },
+    {
+      "offset": "0xcfed0",
+      "find": "f0",
+      "replace": "30",
+      "note": "Normal x26y53.F1",
+      "xor": "c0"
+    },
+    {
+      "offset": "0xd7a3c",
+      "find": "40",
+      "replace": "50",
+      "note": "Normal x26y53.F1",
+      "xor": "10"
+    },
+    {
+      "offset": "0xd7c2a",
+      "find": "00",
+      "replace": "04",
+      "note": "Normal x26y53.F1",
+      "xor": "04"
+    }
+  ],
+  "result_sha256": "7b821ef03b8d18c1728b3c550a47cc27202f703a38ac1e42888efa267f782a3b",
+  "crc32_original": "B43E8C2D",
+  "crc32_result": "BCCA68B0",
+  "fpga_sha256": "8cbc688aeb4d05f727b733d55816ae15e9d5f79a7bb8974c7cdd2dc1633d5601",
+  "integrity": [
+    {
+      "offset": "0xcdd7c",
+      "find": "a681",
+      "replace": "58de",
+      "note": "CRC-16/BUYPASS",
+      "xor": "fe5f"
+    },
+    {
+      "offset": "0xcdf6a",
+      "find": "4b17",
+      "replace": "b548",
+      "note": "CRC-16/BUYPASS",
+      "xor": "fe5f"
+    },
+    {
+      "offset": "0xcecec",
+      "find": "2e89",
+      "replace": "f369",
+      "note": "CRC-16/BUYPASS",
+      "xor": "dde0"
+    },
+    {
+      "offset": "0xcf0c8",
+      "find": "b335",
+      "replace": "6ed5",
+      "note": "CRC-16/BUYPASS",
+      "xor": "dde0"
+    },
+    {
+      "offset": "0xd0038",
+      "find": "a9b4",
+      "replace": "4e6c",
+      "note": "CRC-16/BUYPASS",
+      "xor": "e7d8"
+    },
+    {
+      "offset": "0xd7bb8",
+      "find": "3135",
+      "replace": "aea1",
+      "note": "CRC-16/BUYPASS",
+      "xor": "9f94"
+    },
+    {
+      "offset": "0xd7da6",
+      "find": "f912",
+      "replace": "def7",
+      "note": "CRC-16/BUYPASS",
+      "xor": "27e5"
+    }
+  ],
+  "lut_changes": [
+    {
+      "site": "x26y53",
+      "bank": "0.LUT1",
+      "old": "000F",
+      "new": "0005"
+    }
+  ],
+  "new_pips": [
+    [
+      26,
+      53,
+      "A1",
+      "S2END7",
+      20
+    ],
+    [
+      26,
+      55,
+      "S2BEG7",
+      "W6MID7",
+      5
+    ],
+    [
+      29,
+      55,
+      "W6BEG7",
+      "N6END7",
+      132
+    ]
+  ]
+}

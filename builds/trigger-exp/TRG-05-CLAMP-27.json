@@ -1,0 +1,32 @@
+{
+  "id": "TRG-05-CLAMP-27",
+  "version": "2.7.0.7",
+  "source_sha256": "f35ff1a06f6b295d22b8982c58bb6fc8a02228ff8927e32790f21219e11433ae",
+  "file": "2D15P_V2.7.0.7_260826.bin",
+  "evidence": [
+    "reports/aquisicao_trigger.md",
+    "patches/trigger/test.log"
+  ],
+  "dependencies": [],
+  "patches": [
+    {
+      "offset": "0x49fa",
+      "find": "45f8040c2868000709d4286800075cbf28685fea007002d428680007f2d555f8040c",
+      "replace": "082838bf0820f72888bff72045f8040c28680007fcd555f8040c00bf00bf00bf00bf",
+      "note": "Limite 0x05",
+      "xor": "4dd03cb32048f72f816bdf4845ff58b300005fedfca5572c2c6400b8f26a554704b3"
+    },
+    {
+      "offset": "0x5998",
+      "find": "45f8040c2868000709d4286800075cbf28685fea007002d428680007f2d555f8040c",
+      "replace": "082838bf0820f72888bff72045f8040c28680007fcd555f8040c00bf00bf00bf00bf",
+      "note": "Limite 0x05",
+      "xor": "4dd03cb32048f72f816bdf4845ff58b300005fedfca5572c2c6400b8f26a554704b3"
+    }
+  ],
+  "result_sha256": "5d276f0a259a70f397bf531e39d643dfc45a2b5a943dd8ee51bf5e63dbc157b0",
+  "crc32_original": "B43E8C2D",
+  "crc32_result": "35EC0C0B",
+  "fpga_sha256": "649514789c54f67a9e58729072d1eab9498e9bbb73b5e4b9199739ae1fd36dfa",
+  "integrity": []
+}

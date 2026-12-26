@@ -1,0 +1,26 @@
+{
+  "id": "trigger",
+  "version": "2.6.0.7",
+  "source_sha256": "bb2347b031c76956508b3a1e8062d7f7ac6cd86941f19d9dad0b1994eb471e30",
+  "sha256": "34c1bd168e6936898fd4903bdf4b1924b44d8cc26d8c8e7db6c6e4481a55ead1",
+  "crc32_original": "3A9FD8B6",
+  "crc32_result": "DEF7C775",
+  "patches": [
+    {
+      "offset": "0x49ea",
+      "find": "45f8040c2868000709d4286800075cbf28685fea007002d428680007f2d555f8040c",
+      "replace": "082838bf0820f72888bff72045f8040c28680007fcd555f8040c00bf00bf00bf00bf",
+      "note": "TRG-05-CLAMP",
+      "xor": "4dd03cb32048f72f816bdf4845ff58b300005fedfca5572c2c6400b8f26a554704b3"
+    },
+    {
+      "offset": "0x5988",
+      "find": "45f8040c2868000709d4286800075cbf28685fea007002d428680007f2d555f8040c",
+      "replace": "082838bf0820f72888bff72045f8040c28680007fcd555f8040c00bf00bf00bf00bf",
+      "note": "TRG-05-CLAMP",
+      "xor": "4dd03cb32048f72f816bdf4845ff58b300005fedfca5572c2c6400b8f26a554704b3"
+    }
+  ],
+  "fpga_sha256": "649514789c54f67a9e58729072d1eab9498e9bbb73b5e4b9199739ae1fd36dfa",
+  "zip_sha256": "125fdb536d58444af575948ce2f0f54d8ed885526f4f5212c09588a08d46dab8"
+}

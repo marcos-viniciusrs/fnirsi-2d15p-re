@@ -1,0 +1,29 @@
+{
+  "id": "TRG-05-CLAMP-27",
+  "version": "2.7.0.7",
+  "dependency": "BIN original",
+  "source_sha256": "f35ff1a06f6b295d22b8982c58bb6fc8a02228ff8927e32790f21219e11433ae",
+  "result_sha256": "5d276f0a259a70f397bf531e39d643dfc45a2b5a943dd8ee51bf5e63dbc157b0",
+  "evidence": [
+    "reports/aquisicao_trigger.md",
+    "patches/trigger/test.log"
+  ],
+  "effect": "SPI 0x05 limitado a 8..247 em ambos os caminhos",
+  "lut_changes": [],
+  "regions": [
+    {
+      "bin_offset": "0x49fa",
+      "va": "0x159fa",
+      "original": "45f8040c2868000709d4286800075cbf28685fea007002d428680007f2d555f8040c",
+      "patched": "082838bf0820f72888bff72045f8040c28680007fcd555f8040c00bf00bf00bf00bf",
+      "xor": "4dd03cb32048f72f816bdf4845ff58b300005fedfca5572c2c6400b8f26a554704b3"
+    },
+    {
+      "bin_offset": "0x5998",
+      "va": "0x16998",
+      "original": "45f8040c2868000709d4286800075cbf28685fea007002d428680007f2d555f8040c",
+      "patched": "082838bf0820f72888bff72045f8040c28680007fcd555f8040c00bf00bf00bf00bf",
+      "xor": "4dd03cb32048f72f816bdf4845ff58b300005fedfca5572c2c6400b8f26a554704b3"
+    }
+  ]
+}

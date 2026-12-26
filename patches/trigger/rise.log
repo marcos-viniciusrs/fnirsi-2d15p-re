@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/marcos/Projetos/FNIRSI_2D15P_RE/patches/trigger/rise.py", line 17, in <module>
+    assert (out&mask)==(desired&mask)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,10 @@
+Origem (29, 49, 'N6BEG7') trocas 3 [(26, 53, 'A1', 'S2END7', 20), (26, 55, 'S2BEG7', 'W6MID7', 5), (29, 55, 'W6BEG7', 'N6END7', 132)]
+14475 14476 [{'tile': 2152, 'x': 26, 'y': 53, 'slice': 1, 'bank': 'LUT', 'idx': 1, 'init': '0005', 'support': 'ACD', 'function': 'AND_lit'}] []
+Traceback (most recent call last):
+  File "/home/marcos/Projetos/FNIRSI_2D15P_RE/patches/trigger/normal_fpga.py", line 72, in <module>
+    if __name__=='__main__':run()
+                            ~~~^^
+  File "/home/marcos/Projetos/FNIRSI_2D15P_RE/patches/trigger/normal_fpga.py", line 49, in run
+    assert len(before)==len(after)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

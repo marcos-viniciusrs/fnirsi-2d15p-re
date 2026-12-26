@@ -1,0 +1,6 @@
+Thumb [('2.0.0.7', 226), ('2.6.0.7', 226), ('2.7.0.7', 229)]
+2.0.0.7 2.6.0.7 Counter({'unmatched_old': 92, 'unmatched_new': 92, 'exact': 76, 'similar': 41, 'normalized': 17})
+2.6.0.7 2.7.0.7 Counter({'unmatched_new': 99, 'unmatched_old': 96, 'exact': 72, 'similar': 42, 'normalized': 16})
+2.0.0.7 0x14e68
+2.6.0.7 0x14e68
+2.7.0.7 0x14e68

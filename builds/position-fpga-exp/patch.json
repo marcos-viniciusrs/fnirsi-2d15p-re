@@ -1,0 +1,86 @@
+{
+  "id": "FPGA-POS-SIGN",
+  "version": "2.7.0.7",
+  "source_sha256": "f35ff1a06f6b295d22b8982c58bb6fc8a02228ff8927e32790f21219e11433ae",
+  "file": "2D15P_V2.7.0.7_260826.bin",
+  "evidence": "tools/position.py, reconstruction/v07/spi_position.csv",
+  "dependencies": [],
+  "patches": [
+    {
+      "offset": "0xdac28",
+      "find": "b5",
+      "replace": "d7",
+      "note": "x29y65 LUTF0/LUTG0",
+      "xor": "62"
+    },
+    {
+      "offset": "0xdae16",
+      "find": "b5",
+      "replace": "d7",
+      "note": "x29y65 LUTF0/LUTG0",
+      "xor": "62"
+    },
+    {
+      "offset": "0xdb004",
+      "find": "52",
+      "replace": "50",
+      "note": "x29y65 LUTF0/LUTG0",
+      "xor": "02"
+    },
+    {
+      "offset": "0xdb1f2",
+      "find": "52",
+      "replace": "50",
+      "note": "x29y65 LUTF0/LUTG0",
+      "xor": "02"
+    }
+  ],
+  "result_sha256": "4e455c0c7ae7d84406e45e669e76ed4bd14024c8313b0bddf105c4a8254c45cd",
+  "crc32_original": "B43E8C2D",
+  "crc32_result": "D6B23C90",
+  "fpga_sha256": "bf7dd6041f53bf739cc768af655fb19e982112ac3ef6c0bb2c5112a6334ab792",
+  "integrity": [
+    {
+      "offset": "0xdade4",
+      "find": "15ff",
+      "replace": "5e94",
+      "note": "CRC-16/BUYPASS",
+      "xor": "4b6b"
+    },
+    {
+      "offset": "0xdafd2",
+      "find": "1d29",
+      "replace": "5642",
+      "note": "CRC-16/BUYPASS",
+      "xor": "4b6b"
+    },
+    {
+      "offset": "0xdb1c0",
+      "find": "2258",
+      "replace": "9f78",
+      "note": "CRC-16/BUYPASS",
+      "xor": "bd20"
+    },
+    {
+      "offset": "0xdb3ae",
+      "find": "c387",
+      "replace": "7ea7",
+      "note": "CRC-16/BUYPASS",
+      "xor": "bd20"
+    }
+  ],
+  "lut_changes": [
+    {
+      "site": "x29y65",
+      "bank": "2.LUTF0",
+      "old": "CCF0",
+      "new": "F0F0"
+    },
+    {
+      "site": "x29y65",
+      "bank": "2.LUTG0",
+      "old": "CCF0",
+      "new": "F0F0"
+    }
+  ]
+}

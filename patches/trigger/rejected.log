@@ -1,0 +1,3 @@
+REJEITADA: 1964 divergências na subida, 23 na descida
+T=0, modo 00: 249 originalmente, 121 na mutação, 0 na saturação
+[{'offset': '0x893ef', 'find': 'a9', 'replace': 'a8', 'note': 'x7y56.1.LUT0', 'xor': '01'}] [{'offset': '0x8956c', 'find': '7c38', 'replace': '854e', 'note': 'CRC-16/BUYPASS', 'xor': 'f976'}]
