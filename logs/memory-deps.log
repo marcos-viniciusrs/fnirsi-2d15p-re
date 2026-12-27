@@ -1,0 +1,6 @@
+Resolved 1 package in 372ms
+Downloading z3-solver (38.5MiB)
+ Downloaded z3-solver
+Prepared 1 package in 2.90s
+Installed 1 package in 113ms
+ + z3-solver==5.5.0.0

@@ -14,3 +14,5 @@
 | Novas funções | Edição de formas de onda, chirp e multitone | Modulação dinâmica, FFT, SCPI, protocolos, filtros, Bode e exportação bruta pendentes |
 
 As 13 imagens são experimentais. Os hashes e resultados de validação estão em [builds.csv](builds.csv) e [legacy.csv](legacy.csv). Consulte [procedimentos de teste](bancada.md) e [detalhes técnicos](desenvolvimento.md).
+
+[Rodadas 37–43](navigation.md) detalham o mapa DQ, os índices, os testes de profundidade e a divergência de um ciclo no display.

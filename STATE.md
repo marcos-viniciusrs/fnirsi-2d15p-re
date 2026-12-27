@@ -2,6 +2,55 @@
 
 Estado de origem em `checkpoints/00-STATE-inicial.md`. Última rodada no topo. Ver `reports/evidencias.md` para as medidas prévias.
 
+## 43-RTL · Modelo de índices e consolidação · 2026-12-26 BRT
+
+O modelo comportamental do despacho MCU reproduziu 756 pares de palavras observadas em Unicorn, 117 vetores distintos em Icarus. Consolidei os barramentos, o rastreio do menu e a divergência de fase em reports/navigation.md. Sem gravação ou geração de pacotes. Equivalência fora dos vetores não demonstrada.
+
+- Arquivos — verilog/mcu_indices.v, patches/navigation/test_rtl.py, logs/43-rtl.log, checkpoints/37–43
+- Próxima ação — Investigar x36y0.A0 e o estado de CS com referências de IOB e testar a janela 15–22 contra outro registrador conhecido. Seguir a origem de A[27] e os limites de endereço do controlador da SDRAM.
+
+## 42-BUS · Extensão de sinal e ensaio do anel · 2026-12-26 BRT
+
+Na janela 15–22 de MISO, 0x8C–8F têm 28 fontes distintas e x27y41.Q5 ocupa os bits 27–31. 0x90–93 têm 21 fontes e zeros acima. As escritas 94 e 98 têm 21 FFs cada. Atualizei o modelo da soma para truncar a 32 bits antes da redução. Emulei o rascunho ring.s anterior apenas em memória. Em 216 pares, 191 diferem do despacho 2.7. Os três módulos são parâmetros de teste. Não há tamanho de anel confirmado nem novo pacote.
+
+- Arquivos — patches/memory/pipeline/index_bus.{py,csv}, patches/navigation/{check_ring.py,ring_check.csv}, logs/42-*
+- Próxima ação — Reproduzir o modelo do MCU em RTL e conferir com os vetores observados.
+
+## 41-IDX · Limites da aritmética original · 2026-12-26 BRT
+
+540 casos em 2.0/2.6/2.7. A diferença recebe no máximo 41 incrementos de 50.000 e a soma no máximo 40 reduções. A=B=0 resulta em 49.999 e 0. A=50.000 e B=0 produz 0 e 49.999. A=2.050.001 e B=0 produz 0xFFFFFFFE e 50.000 fora de Roll. São estímulos sintéticos, sem prova de alcance normal. Nenhuma dependência da profundidade nesses casos.
+
+- Arquivos — patches/navigation/indices.{py,csv}, logs/41-index.log
+- Próxima ação — Identificar os bits repetidos de 0x8C e testar extensão de sinal.
+
+## 40-NAV · Profundidade nas três APPs · 2026-12-26 BRT
+
+Localizei e executei nove manipuladores. Na 2.7, 0x38B20, 0x38A90 e 0x38A00 escrevem 0, 1 e 2 em S+0 e solicitam 0x01 na fila simulada. Em 270 execuções de escala e deslocamento não houve leitura de S+0 nem mudança por profundidade nas filas, eventos, posição ou base resultante. Análise linear de referências incompleta para ponteiros indiretos. RTOS e UI interceptados.
+
+- Arquivos — patches/navigation/{probe,depth_trace}.py, depth_{refs,nav}.csv, logs/40-depth.log
+- Próxima ação — Delimitar o cálculo de índices e a largura efetiva dos dois operandos.
+
+## 39-TX · Linha da FPGA até a RAM emulada · 2026-12-26 BRT
+
+Simulei 79 FFs com RAM sintética e seleção ativa. Os 6.400 bits aparecem na LUT x34y32.F7 a partir do ciclo 15 (base zero). O MCU consome a partir do ciclo 16. Nos três ensaios as 400 palavras divergem sem ajuste. Atraso hipotético de um bit recupera todas. Endereço inicial 22 para latências 1/2, 21 para 3. Não apliquei correção ao modelo físico. 0x5B–5F sem carga TX no cenário.
+
+- Arquivos — patches/memory/pipeline/{spi,tx_line}.py, tx_line.csv no mesmo diretório, logs/39-tx.log
+- Próxima ação — Rever estágio de saída do IOB, bordas e inicialização por CS. Medir uso de S+0.
+
+## 38-LCD · Primeira linha 0x5A · 2026-12-26 BRT
+
+Nas APPs 2.0, 2.6 e 2.7 a injeção de índices BE após dois bytes descartados reproduziu RAM16[0x80080000 + 2*x] = palavra[(x+4) mod 400] em 1.200 destinos. Medida em RAM emulada até a borda do laço, só para a primeira linha.
+
+- Arquivos — patches/navigation/line.{py,csv}, logs/38-line.log
+- Próxima ação — Medir latência e fase da saída TX no modelo v0.7.
+
+## 37-DQ · Numeração das vias da SDRAM interna · 2026-12-26 BRT
+
+Retomei os arquivos sem registro da rodada anterior. Cruzei 160 observações TD com lanes.csv. Os 32 pads formam uma bijeção. Os octetos lógicos 0A, 1A, 0B e 1B começam respectivamente em DQ16, DQ0, DQ24 e DQ8, sem inversão dentro do octeto. Índices TD transferidos por posição, sem afirmar CH1/CH2 físicos.
+
+- Arquivos — patches/sdram/io/reference.csv, patches/memory/pipeline/dq_map.{py,csv}, logs/37-dq.log
+- Próxima ação — Seguir a linha de imagem no MCU e na FPGA.
+
 ## 36-FW · Portabilidade de patches MCU para 2.0 e 2.6 · 2026-12-26 06:11 UTC
 
 Gerei seis pacotes adicionais, com trigger, posição e sintonia em variantes separadas de cada revisão. Confirmei a reversão byte a byte, a cópia integral da FPGA v0.7, os ZIPs e os hashes. O total é de sete imagens 2.7 e seis para revisões anteriores.

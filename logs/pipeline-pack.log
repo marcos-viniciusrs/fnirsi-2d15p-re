@@ -1,0 +1,3 @@
+32 CE → DQ serial paths, each +7 CLK0 FF, 32 paired returns and FIFO inputs, 16 final muxes at DQ_B
+L098 30 bits. Ready after 2^29 CLK0 rising edges from zero
+372 paths tested with stock 0x8A dispatcher after L098

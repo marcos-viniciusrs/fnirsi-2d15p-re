@@ -1,0 +1,4 @@
+delay 1 first bit 15 RAM byte 22 raw mismatches 400
+delay 2 first bit 15 RAM byte 22 raw mismatches 400
+delay 3 first bit 15 RAM byte 21 raw mismatches 400
+79 FF; 0x5B..5F sem carga TX no estado simulado
